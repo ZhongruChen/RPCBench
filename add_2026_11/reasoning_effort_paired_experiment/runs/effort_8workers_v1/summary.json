@@ -1,0 +1,79 @@
+{
+  "completed_at": "2026-11-17T16:14:37.995938+08:00",
+  "successful_answers": 1600,
+  "target": 1600,
+  "workers": {
+    "low_1": {
+      "state": "complete",
+      "pid": 26692,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T15:41:10.659490+08:00",
+      "exit_code": 0
+    },
+    "low_2": {
+      "state": "complete",
+      "pid": 38100,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T15:41:15.608454+08:00",
+      "exit_code": 0
+    },
+    "medium_1": {
+      "state": "complete",
+      "pid": 31172,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T15:46:24.483013+08:00",
+      "exit_code": 0
+    },
+    "medium_2": {
+      "state": "complete",
+      "pid": 39092,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T16:05:41.374813+08:00",
+      "exit_code": 1
+    },
+    "high_1": {
+      "state": "complete",
+      "pid": 47536,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T15:56:20.877069+08:00",
+      "exit_code": 0
+    },
+    "high_2": {
+      "state": "complete",
+      "pid": 45652,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T16:00:58.034022+08:00",
+      "exit_code": 0
+    },
+    "xhigh_1": {
+      "state": "complete",
+      "pid": 35136,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T16:14:36.135675+08:00",
+      "exit_code": 0
+    },
+    "xhigh_2": {
+      "state": "complete",
+      "pid": 38224,
+      "target": 200,
+      "success_count": 200,
+      "failed_this_run": 0,
+      "updated_at": "2026-11-17T16:13:06.861540+08:00",
+      "exit_code": 0
+    }
+  }
+}

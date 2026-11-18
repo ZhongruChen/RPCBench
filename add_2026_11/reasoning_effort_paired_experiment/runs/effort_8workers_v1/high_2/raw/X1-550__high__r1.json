@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170715453975075938268d9d6URDOO7JK",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899746,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The following Diana Gabaldon works are **under 500 pages**:\n\n- **Lord John and the Hand of Devils** — 302 pages  \n- **Lord John and the Private Matter** — 305 pages  \n- **Lord John and the Brotherhood of the Blade** — 494 pages  \n\nHowever, the provided listings do **not include font-size information**, so I can’t verify whether any of these editions use a font of at least 12 points. Font size is edition-specific, so you would need to check the publisher’s specifications or a physical/e-book preview. **The Fiery Cross**, at 979 pages, does not meet the page-length requirement."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5471,
+    "completion_tokens": 321,
+    "total_tokens": 5792,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 5471,
+    "output_tokens": 321,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

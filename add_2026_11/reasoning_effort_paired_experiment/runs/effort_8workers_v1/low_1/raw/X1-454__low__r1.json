@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714534167061388268d9d6fmrN78Rv",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899694,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The available information doesn’t specify the font size for either edition, so I can’t confirm that either uses at least 12-point type. Font size may also vary by edition and printing.\n\nIf readability is the deciding factor, look for a **large-print edition** or check the specific ISBN’s product details. For subject matter, choose **Steve Jobs** if you want a nonfiction biography of an influential figure; choose **The Red Tent** for an immersive fictionalized account of biblical-era history."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2274,
+    "completion_tokens": 188,
+    "total_tokens": 2462,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2274,
+    "output_tokens": 188,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

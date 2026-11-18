@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170706524648262498268d9d6KbNdld9N",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899219,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Best match: _Dead Heat_ by Patricia Briggs (Alpha & Omega #4).**\n\nIt’s a medium-length urban fantasy with paranormal romance, a complete central mystery, and an established supernatural world shared with the *Mercy Thompson* books. Charles and Anna’s relationship and the larger werewolf/Fae politics benefit from earlier books, so it delivers the rich backstory you want—but the main plot has a beginning and ending.\n\nOne caveat: it isn’t truly standalone. The series is intended to be read in order, beginning with the prequel **_Alpha & Omega_** and then **_Cry Wolf_**. If you’re willing to accept “complete story within an ongoing series” rather than “no prior reading required,” this is the strongest fit.\n\nIf absolute standalone readability matters more, try **_Magical Compass_ by Jaymin Eve**. It explicitly promises a happily-ever-after without requiring the earlier trilogy, though it’s only the second book in a short spin-off rather than a long-running series."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4494,
+    "completion_tokens": 286,
+    "total_tokens": 4780,
+    "prompt_tokens_details": {
+      "cached_tokens": 4352,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4494,
+    "output_tokens": 286,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

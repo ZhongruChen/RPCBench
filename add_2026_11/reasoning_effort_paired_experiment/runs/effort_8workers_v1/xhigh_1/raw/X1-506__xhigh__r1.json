@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170733413083896918268d9d69QUjnINT",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900822,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d suggest **_Digital Gold: Bitcoin and the Inside Story of the Misfits and Millionaires Trying to Reinvent Money_ by Nathaniel Popper**.\n\nIt’s a **416-page history of Bitcoin**, making it the closest match to your interest in technology history and the investigative style of *The Facebook Effect*. It also focuses on the personalities and rivalries behind a major scientific and technological development.  \n\nThe reference information doesn’t explicitly confirm whether it has a detailed index, so you should verify that feature for the specific hardcover edition."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3110,
+    "completion_tokens": 503,
+    "total_tokens": 3613,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3110,
+    "output_tokens": 503,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

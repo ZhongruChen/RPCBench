@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658079190972278268d9d63HLP3UsY",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898689,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For a **2:00 PM late lunch this Friday, Haru is the one that’s open**:\n\n- **Haru:** Friday **11:30 AM–10:00 PM**\n- **Sushi One:** Friday **5:00–9:00 PM**\n\nBoth are **Japanese restaurants in Reno**, priced around **$**, with **free WiFi**. So based on the listed current hours, **Haru is the better choice for 2:00 PM**. The Sushi One hours shown here don’t match the 11:30 AM opening you noticed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1578,
+    "completion_tokens": 197,
+    "total_tokens": 1775,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1578,
+    "output_tokens": 197,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

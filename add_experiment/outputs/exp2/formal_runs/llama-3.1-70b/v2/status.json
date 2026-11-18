@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-07-11T16:14:43+0800",
+  "tested_model": "llama-3.1-70b",
+  "judge_model": "gpt-5.5",
+  "stage": "stopped",
+  "tested_success_count": 400,
+  "judge_success_count": 0,
+  "target_count": 400,
+  "state": "stopped_after_retries",
+  "error": "RuntimeError: HTTP 500"
+}

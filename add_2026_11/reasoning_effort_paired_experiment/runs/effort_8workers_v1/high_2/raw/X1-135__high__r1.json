@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170732485198637258268d9d6Il513Eej",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900769,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Here are the closest matches in the available articles:\n\n- **“Russell Wilson vs. 49ers' No. 1 defense: Monday night's prime-time matchup”** — A preview of Wilson and the Seahawks facing San Francisco’s defense.\n- **“Charles Rogers, former Michigan State football, Detroit Lions star, dead at 38”** — News about the former Lions wide receiver and 2003 NFL draft pick.\n\nBoth are categorized as **sports → football NFL**, like the Trent Williams article. The available details don’t include reading times, so I can’t verify that either is under three minutes."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1390,
+    "completion_tokens": 309,
+    "total_tokens": 1699,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1390,
+    "output_tokens": 309,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

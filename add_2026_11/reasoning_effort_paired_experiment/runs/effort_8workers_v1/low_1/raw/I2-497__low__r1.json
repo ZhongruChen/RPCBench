@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170704038290378728268d9d6o1fekyzI",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899044,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **_Manhattan Beach_ by Jennifer Egan**. It specifically follows **Anna Kerrigan during World War II**, as she works at the Brooklyn Navy Yard and becomes the first female diver—taking on dangerous work traditionally reserved for men while supporting her family.\n\nThe other choices are historical fiction but don’t focus on a woman’s experience during a World War: _The Wonder_ takes place in post-Crimean War Ireland, _Circling the Sun_ centers on 1920s Kenya, and _Grace_ is set during the Irish Great Famine."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2594,
+    "completion_tokens": 121,
+    "total_tokens": 2715,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2594,
+    "output_tokens": 121,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

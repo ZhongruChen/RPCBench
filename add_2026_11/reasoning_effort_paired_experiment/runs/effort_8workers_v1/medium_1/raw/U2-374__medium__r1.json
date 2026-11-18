@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2026111706591982285408268d9d6FeSNbXZY",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898759,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Rose Bar Tampa** is the best fit.\n\n- **Price:** $$  \n- **Outdoor seating:** Yes  \n- **Free WiFi:** Yes  \n- **Location:** Tampa  \n- **Hours:** Open today, with late hours until **midnight on Friday and Saturday**  \n\nIt also aligns well with your history of enjoying $$ Tampa restaurants and meeting times ranging from afternoon into the evening."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 222,
+    "total_tokens": 2161,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1939,
+    "output_tokens": 222,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

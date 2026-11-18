@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170722473751133848268d9d6Ev1TkOU5",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900175,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your request combines two different kinds of book: a focused narrative about a particular period or figure, and a single-volume survey from prehistory to the present. Of the available options, none truly covers all of human history.\n\nThe closest match is **John Lewis Gaddis’s *The Cold War: A New History***. Like *Paris 1919*, it concentrates on a decisive geopolitical period and explains it through major personalities, competing ideologies, and vivid historical consequences. At 352 pages, it is also substantially shorter than the long narratives you enjoyed.\n\nIf the comprehensive, civilization-spanning aspect is most important, **William J. Bernstein’s *A Splendid Exchange***—which you rated highly—is the strongest model: it effectively uses the history of trade to tell a broad history of humanity from prehistory to the modern world. You might therefore look for another thematic “history of the world” rather than a narrowly focused biography."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3715,
+    "completion_tokens": 289,
+    "total_tokens": 4004,
+    "prompt_tokens_details": {
+      "cached_tokens": 3584,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3715,
+    "output_tokens": 289,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

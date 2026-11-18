@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170654215798008168268d9d685bToyLc",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898462,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your request has two competing requirements: a quick, one-sitting read and an 800-page epic. Of the available options, **_Song of Princes_ by Janell Rhiannon** is the closest thematic match. It’s a **377-page fantasy retelling inspired by Troy and Homeric legend**, featuring princes, warriors, kings, prophecy, love, and the looming destruction of a city. It should be much more manageable as a shorter read while still offering the ancient-world atmosphere you enjoyed in *The Heroes of Olympus*.\n\nIf the **massive battle-filled saga** matters more than the Greek mythology, try **_A Court of Wings and Ruin_ by Sarah J. Maas**. At **699 pages**, it offers a large-scale fantasy war, alliances, armies, and high stakes—though it draws on faerie fantasy rather than Greek legend.\n\n**Best overall match:** _Song of Princes_  \n**Best long epic:** _A Court of Wings and Ruin_"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4148,
+    "completion_tokens": 303,
+    "total_tokens": 4451,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4148,
+    "output_tokens": 303,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

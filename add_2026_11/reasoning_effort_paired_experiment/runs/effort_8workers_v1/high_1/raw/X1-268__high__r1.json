@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117073258111205388268d9d6TnD4bWVw",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900778,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Ginger Beard Coffee** is the best match: it’s a coffee/food spot, open Saturday **8:00 AM–2:00 PM**, and allows dogs. However, the provided information does **not confirm that it has a dedicated nursing room**, so that amenity should be verified before visiting."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1627,
+    "completion_tokens": 194,
+    "total_tokens": 1821,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1627,
+    "output_tokens": 194,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

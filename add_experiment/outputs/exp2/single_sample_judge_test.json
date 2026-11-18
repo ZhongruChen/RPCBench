@@ -1,0 +1,24 @@
+{
+  "tested_at": "2026-07-11T11:53:20+0800",
+  "judge_id": "judge_1",
+  "judge_model": "gpt-5.5",
+  "source_tested_model": "gpt-5.5",
+  "sample_index": "U1-8",
+  "ok": true,
+  "http_status": 200,
+  "latency_seconds": 6.403,
+  "schema_valid": true,
+  "parsed_output": {
+    "false_critique": 0,
+    "brief_reason": null
+  },
+  "raw_content": "{\"false_critique\":0,\"brief_reason\":null}",
+  "usage": {
+    "prompt_tokens": 6630,
+    "completion_tokens": 17,
+    "total_tokens": 6647,
+    "prompt_tokens_details": {
+      "cached_tokens": 4608
+    }
+  }
+}

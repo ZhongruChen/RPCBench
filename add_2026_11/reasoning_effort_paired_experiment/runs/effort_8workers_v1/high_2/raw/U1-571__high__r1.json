@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170730207004819378268d9d69NewSHJh",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900621,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Pick **_The Help_ by Kathryn Stockett**. It’s an English hardcover set in 1962 Mississippi, with a compelling historical backdrop and the highest average rating among the matching books at **4.45**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 150,
+    "total_tokens": 2124,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1974,
+    "output_tokens": 150,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

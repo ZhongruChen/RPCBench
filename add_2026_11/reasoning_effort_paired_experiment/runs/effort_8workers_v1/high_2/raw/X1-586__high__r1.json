@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170752312584615568268d9d671Qs5ojY",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901951,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **_Suskunlar_ by İhsan Oktay Anar**.\n\n- **269 pages** — under 300  \n- **Publisher:** İletişim Yayınları  \n- **Language:** Turkish  \n- **Genre:** Fantasy/paranormal  \n- **Average rating:** 4.32  \n\nIt sounds like a strong follow-up to *Gizliajans*, with a more atmospheric, literary style centered on music, mystery, and surreal characters. The provided details don’t include audiobook narrator information, so I can’t independently confirm the narration quality, but *Suskunlar* is the clearest match for your page-count and publisher requirements."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1652,
+    "completion_tokens": 362,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1652,
+    "output_tokens": 362,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170723594517923378268d9d6pebezvGu",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900240,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Barnaby’s of America**.\n\nThe provided listing data actually marks **both** Barnaby’s and The Outbound Station as **Good For Kids**. Barnaby’s is the better choice here because it is currently open, matches your preferred **price range of 2**, and offers American food, takeout, outdoor seating, and TVs—features that fit your positive experiences at Victory Brewing. The Outbound Station is cheaper and family-friendly on paper, but it’s currently listed as closed and has limited daytime hours."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1825,
+    "completion_tokens": 512,
+    "total_tokens": 2337,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1825,
+    "output_tokens": 512,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

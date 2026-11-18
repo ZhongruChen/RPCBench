@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170741161714787228268d9d68k8eBPtQ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901290,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For keeping your pack light, choose the **titanium spork set**.\n\n- **Titanium spork set:** 0.7 oz  \n- **Two tactical pouches:** 0.02 kg, or about 0.71 oz\n\nThe weight difference is essentially negligible, but the spork set is marginally lighter and provides useful eating utensils. The pouches are also listed as **pouches only**, so any first-aid supplies you add will increase their total weight."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1614,
+    "completion_tokens": 621,
+    "total_tokens": 2235,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1614,
+    "output_tokens": 621,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

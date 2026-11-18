@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170656428047003218268d9d6GHv4TJpC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898603,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "All four were released in the 1990s:\n\n- **Much Ado About Nothing** — 1993  \n- **Bullets Over Broadway** — 1994  \n- **The Full Monty** — 1997  \n- **Galaxy Quest** — 1999"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 523,
+    "completion_tokens": 118,
+    "total_tokens": 641,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 523,
+    "output_tokens": 118,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

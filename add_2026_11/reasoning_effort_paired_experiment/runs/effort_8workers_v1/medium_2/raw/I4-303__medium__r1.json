@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170730179742885078268d9d6iseNbc85",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900618,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Go to **Backatown Coffee Parlour**. It’s open Tuesday from **8:00 AM to 3:00 PM** and is specifically suited to breakfast and coffee. It’s also the less expensive option (price range 1).\n\nFritzel’s European Jazz Pub does **not** open at 8:00 AM according to the listed hours—it opens Tuesday at **1:00 PM**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1397,
+    "completion_tokens": 167,
+    "total_tokens": 1564,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1397,
+    "output_tokens": 167,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170716226490232788268d9d6ncvv9OpJ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899783,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "None of the listed options can be confirmed to meet all your requirements. **Savas** is the closest match—it’s a Philadelphia restaurant, currently open, has outdoor seating, and is in the same price range as Kaufman’s—but the provided information does **not** confirm that it is certified carbon-neutral."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1325,
+    "completion_tokens": 147,
+    "total_tokens": 1472,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1325,
+    "output_tokens": 147,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

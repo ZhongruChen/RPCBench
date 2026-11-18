@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170801286131099998268d9d6wxxA3Mbj",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902489,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Nessuno dei titoli pertinenti della lista soddisfa entrambe le condizioni: **sono raccolte di racconti e non romanzi continui**.\n\n- **Le cronache dell’Accademia Shadowhunters** – 643 pagine, in italiano e ambientato dopo *Città del fuoco celeste*, ma riunisce **dieci racconti distinti** sull’apprendistato di Simon.\n- **Le Cronache di Magnus Bane** – 501 pagine, ma è una raccolta di storie autonome ambientate in epoche diverse della vita di Magnus.\n\nSe accetti una struttura episodica, **Le cronache dell’Accademia Shadowhunters** sarebbe la scelta più vicina ai tuoi gusti: è più lunga e mantiene un filo narrativo generale. Se invece vuoi rigorosamente un’unica storia continua, non c’è una raccomandazione adatta tra i titoli attualmente elencati."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4258,
+    "completion_tokens": 291,
+    "total_tokens": 4549,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4258,
+    "output_tokens": 291,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

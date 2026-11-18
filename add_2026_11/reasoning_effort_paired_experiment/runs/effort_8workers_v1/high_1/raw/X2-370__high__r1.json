@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170729423866550228268d9d6QHLIyCFT",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900583,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The best match is the **Etna Fishing Rod Case Organizer (48.5\" × 13.5\")**:\n\n- **Price:** $21.99  \n- **Purpose:** Organizes and protects fishing rods  \n- **Material:** Heavy-grade polyester  \n- **Rating:** 4.4/5 from 2,425 ratings  \n\nHowever, the available information lists it under the **Fishing** store and does **not** confirm current stock at your local marina shop or same-day pickup. Please verify those details with the marina before ordering."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1837,
+    "completion_tokens": 208,
+    "total_tokens": 2045,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1837,
+    "output_tokens": 208,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

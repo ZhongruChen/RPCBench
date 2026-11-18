@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170652504353469148268d9d6xeYdKv7C",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898371,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**1. “Lawmakers spar over impeachment witnesses as probe enters public phase”**\n\nIt is the most directly focused on the impeachment inquiry and aligns with your apparent interest in Trump-related political and judicial coverage. Its emphasis on Democrats rejecting Republican demands to call the whistleblower and Hunter Biden may also make it more agreeable if you favor scrutiny of the Trump administration."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1291,
+    "completion_tokens": 593,
+    "total_tokens": 1884,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1291,
+    "output_tokens": 593,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

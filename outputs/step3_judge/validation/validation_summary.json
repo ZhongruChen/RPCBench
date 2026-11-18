@@ -1,0 +1,447 @@
+{
+  "validated_at": "2026-05-21T21:49:21",
+  "overall_ok": true,
+  "expected_full_count_per_tested_model": 4623,
+  "rows": [
+    {
+      "tested_model": "gpt-5.5",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "claude-sonnet-4-6",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "gemini-3.1-pro-preview",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "deepseek-v4-pro",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "deepseek-v4-flash",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "qwen3.5-plus",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "qwen3.5-397b-a17b",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "qwen3.5-122b-a10b",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "qwen3.5-35b-a3b",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "llama-3.1-8b-instruct",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    },
+    {
+      "tested_model": "llama-3.1-70b-instruct",
+      "input_count": 4623,
+      "input_count_ok": true,
+      "judges": [
+        {
+          "judge_id": "judge_1",
+          "judge_model": "gpt-5.5",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_2",
+          "judge_model": "claude-sonnet-4-6",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        },
+        {
+          "judge_id": "judge_3",
+          "judge_model": "gemini-3.1-pro-preview",
+          "raw_count": 4623,
+          "raw_count_ok": true,
+          "parsed_count": 4623,
+          "parsed_count_ok": true,
+          "parsed_record_error_count": 0,
+          "parsed_rows_ok": true,
+          "first_five_record_errors": []
+        }
+      ]
+    }
+  ]
+}

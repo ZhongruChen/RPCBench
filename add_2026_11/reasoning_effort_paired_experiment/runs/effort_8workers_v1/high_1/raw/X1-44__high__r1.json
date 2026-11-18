@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658198870558478268d9d6dX7nnmfk",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898707,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Young Frankenstein** is the best match for your tastes: it’s the only option with a horror connection, making it a natural follow-up to *The Sixth Sense* and *The Wolf Man*.  \n\nThat said, the provided information doesn’t include 4K-remaster or home-video release details, so I can’t reliably identify which title has the highest-resolution remaster from the list."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 601,
+    "total_tokens": 1289,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 688,
+    "output_tokens": 601,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

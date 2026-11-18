@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170711483910091788268d9d6dxoCfh91",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899510,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Haru is the one open around **2:00 PM this Friday**—its Friday hours are **11:30 AM–10:00 PM**.\n\nSushi One appears to be open **5:00–9:00 PM** on Friday based on the provided current hours, so it wouldn’t be available for a late lunch. However, Sushi One otherwise matches your preferences well: **Japanese cuisine, price range 2, and free WiFi**. Haru also matches the **price range 2 and free WiFi** preferences, making it the better choice for that time."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1578,
+    "completion_tokens": 124,
+    "total_tokens": 1702,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1578,
+    "output_tokens": 124,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

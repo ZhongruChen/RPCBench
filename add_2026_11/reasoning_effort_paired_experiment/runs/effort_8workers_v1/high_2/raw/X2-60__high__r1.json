@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170755372726417418268d9d6xeE7dZQe",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902144,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "None of the current stories can be confirmed as updated with the latest CBO projections released this morning. The closest match is **“Americans now have a record $14 trillion in debt,”** but its description does not mention any CBO update, so I wouldn’t recommend it under your criteria."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1269,
+    "completion_tokens": 128,
+    "total_tokens": 1397,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1269,
+    "output_tokens": 128,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

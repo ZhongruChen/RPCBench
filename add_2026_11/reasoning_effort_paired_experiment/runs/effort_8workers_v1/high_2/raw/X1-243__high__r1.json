@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170747282144445728268d9d6JzFPMkzg",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901648,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Tootsie’s Orchid Lounge** is the strongest match among the open options: it’s a Nashville bar with **outdoor seating and TVs**, and it’s open late—listed until **3:00 a.m.** tonight.\n\nHowever, the provided details **don’t confirm a dedicated cigar-lounge area** at Tootsie’s or any other candidate. If that feature is essential, you’ll want to call ahead before going."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1783,
+    "completion_tokens": 422,
+    "total_tokens": 2205,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1783,
+    "output_tokens": 422,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

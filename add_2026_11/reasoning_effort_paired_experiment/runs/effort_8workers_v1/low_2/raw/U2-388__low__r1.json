@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170659248246713918268d9d6EbQwL2BE",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898766,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Café y Chocolate** is the best choice for your likely preference for a more relaxed, comfortable atmosphere and lower noise.\n\nIt offers table service, outdoor seating, Wi‑Fi, and a café-style setting, while also matching your strong preferences for restaurants, breakfast/brunch, price range 2, delivery, takeout, and Philadelphia locations. Reading Terminal Market is likely busier and more crowded, Chickie’s & Pete’s is a sports-bar environment that may be louder, and City Pizza is more limited and lacks outdoor seating or Wi‑Fi."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2070,
+    "completion_tokens": 165,
+    "total_tokens": 2235,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2070,
+    "output_tokens": 165,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

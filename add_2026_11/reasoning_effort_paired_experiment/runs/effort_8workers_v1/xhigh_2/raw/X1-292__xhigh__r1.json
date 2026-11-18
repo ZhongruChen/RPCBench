@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117074056950467948268d9d6E2hSMVlZ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901256,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Tacos Apson** looks like a good quick-meal fit: it’s Mexican, offers outdoor seating, and is open until 10 PM on Tuesdays. One caveat: the information provided doesn’t confirm a high-clearance drive-thru lane, and neither Mexican option lists a drive-thru."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1528,
+    "completion_tokens": 671,
+    "total_tokens": 2199,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1528,
+    "output_tokens": 671,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

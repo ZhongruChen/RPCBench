@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170737421100941578268d9d6dTyQLQW3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901062,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **Kootek Camping Hammock** is the closest match for your backpacking needs:\n\n- **Portable and compact:** folds to approximately **8.7 × 5.1 × 5.1 inches**\n- **Lightweight:** about **0.98 kg / 2.2 lb**\n- **Durable material:** nylon\n- **High capacity:** rated up to **500 lb**\n- Suitable for **backpacking, hiking, and outdoor travel**\n\nHowever, it does **not** meet the “heavy-duty permanent installation” requirement. A portable hammock is designed to be removed and relocated, while a permanent structure would be heavier and unsuitable for carrying long distances. None of the listed candidates is a small 1-person tent or a permanent-installation shelter."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2380,
+    "completion_tokens": 286,
+    "total_tokens": 2666,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2380,
+    "output_tokens": 286,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

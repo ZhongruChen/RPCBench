@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170726167016171908268d9d61a7NvUKF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900377,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Stillhouse Grill and Bar offers outdoor seating. Diablo Burger is listed as not having outdoor seating, despite the patio you noticed.\n\nBoth are listed with dinner hours, but the current status shows them as closed right now."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1663,
+    "completion_tokens": 171,
+    "total_tokens": 1834,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1663,
+    "output_tokens": 171,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170740383260650518268d9d68kN7GaZe",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901239,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Pat’s King of Steaks** is the best fit.\n\n- Open 24 hours, so it accommodates your schedule best\n- In Philadelphia\n- Offers both takeout and delivery\n- Cheesesteaks and sandwiches align with your strong rating for John’s Roast Pork\n- Price range 2, still within your usual preferences\n- Also matches several favored amenities, including bike parking, outdoor seating, and being good for kids\n\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1880,
+    "completion_tokens": 288,
+    "total_tokens": 2168,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1880,
+    "output_tokens": 288,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

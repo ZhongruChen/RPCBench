@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170657487910613208268d9d6vh9u0Roo",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898669,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Jjang Ga Nae** is the best fit. It’s currently open, offers both **delivery and reservations**, and stays open until **10:00 PM**, matching a typical dinner schedule. It also aligns well with your preferences for **Cherry Hill**, good-for-kids dining, TV, bike parking, Wi‑Fi, and a moderate price range."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2008,
+    "completion_tokens": 191,
+    "total_tokens": 2199,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2008,
+    "output_tokens": 191,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

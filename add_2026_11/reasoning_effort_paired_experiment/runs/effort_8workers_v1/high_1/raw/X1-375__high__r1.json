@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170653216410655238268d9d6QpjePAeF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898402,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I couldn’t verify any catalog item as certified carbon-neutral by the Global Sustainability Board—the provided listings don’t include that certification information.\n\nThe closest match for your camping setup is the **Coleman Sun Ridge Cool-Weather Sleeping Bag 40°F**, priced at **$33.84** and rated **4.6/5 from 4,751 ratings**. It’s suitable for camping and has a 40°F temperature rating, but its carbon-neutral certification is **not confirmed** in the catalog."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 207,
+    "total_tokens": 2129,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1922,
+    "output_tokens": 207,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

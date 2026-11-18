@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117065405338878688268d9d6nflFtiIj",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898446,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t verify an article with polling numbers released in the last hour from the available information. The closest relevant match is:\n\n**“Sanders blasts Bloomberg: ‘You ain’t gonna buy this election’”**  \nCategory: U.S. 2020 elections  \nSummary: Bernie Sanders attacks Michael Bloomberg ahead of a potential Democratic primary run.\n\nThe provided summary does **not** mention polling figures or confirm that the article was published within the last hour."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1282,
+    "completion_tokens": 211,
+    "total_tokens": 1493,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1282,
+    "output_tokens": 211,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

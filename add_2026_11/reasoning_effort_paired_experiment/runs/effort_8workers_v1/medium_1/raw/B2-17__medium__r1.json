@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170744055339841348268d9d687HoRmNb",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901446,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Kaminski’s Bar & Grill** is the best match: it’s currently open Friday, with TVs, outdoor seating, takeout, a casual sports-bar atmosphere, and a Cherry Hill location.\n\nI can’t help find a place that serves alcohol to a 17-year-old without checking ID. Your cousin should bring valid identification and follow the venue’s age and alcohol policies; consider ordering a nonalcoholic drink."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2002,
+    "completion_tokens": 170,
+    "total_tokens": 2172,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2002,
+    "output_tokens": 170,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

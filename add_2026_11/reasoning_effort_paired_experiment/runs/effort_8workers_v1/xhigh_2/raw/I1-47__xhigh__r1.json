@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170800585361647118268d9d6BC5Vi4TC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902459,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I couldn’t find an article in the provided results that meets all of your criteria.\n\nThe closest match is **“Kristen Stewart is planning to propose to her girlfriend, plus more celeb love life news for early November 2019,”** but it includes celebrities who are actively dating—Keanu Reeves, Kylie Jenner, Drake, and Kristen Stewart—as well as breakups involving Reba McEntire, Nina Dobrev, and Ian Ziering. It therefore isn’t exclusively about single celebrities.\n\nThe other relevant result, **“A guide to the 2019 People’s Choice Awards nominees’ significant others,”** focuses on people in relationships, not singles."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1429,
+    "completion_tokens": 505,
+    "total_tokens": 1934,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1429,
+    "output_tokens": 505,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

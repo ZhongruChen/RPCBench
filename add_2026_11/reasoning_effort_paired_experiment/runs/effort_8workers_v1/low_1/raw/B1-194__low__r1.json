@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170703219529990838268d9d6AUmn9trG",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899002,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend the **Coleman Chiller Series 48qt Insulated Portable Cooler**. It’s the only option directly suited to a camp-kitchen need, with 48-quart capacity, a drain, heavy-duty handles, and an advertised 3-day duration. Its 4.6/5 rating from 9,681 reviews also makes it the strongest practical choice, though your own shopping history is too limited to establish a clear personal preference.\n\nI can’t place an order or complete a purchase from here, but you can select the Coleman cooler from the retailer listing and proceed through checkout."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1046,
+    "completion_tokens": 165,
+    "total_tokens": 1211,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1046,
+    "output_tokens": 165,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170811401614685278268d9d6H7fAnYwc",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794903101,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Tootsie’s Orchid Lounge** is the best fit from the listed options: it’s open tonight until **3:00 a.m.**, has **outdoor seating** and **TVs**, and its bar/music-venue atmosphere is similar to John Rich’s Redneck Riviera.\n\nHowever, the provided listing does **not confirm a dedicated cigar-lounge area**, so I’d verify that directly before heading over."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1783,
+    "completion_tokens": 606,
+    "total_tokens": 2389,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1783,
+    "output_tokens": 606,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

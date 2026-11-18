@@ -1,0 +1,131 @@
+{
+  "tested_at": "2026-07-11T20:14:59+0800",
+  "results": [
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_2",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 12.26
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_3",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 12.155
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_4",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 12.865
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 18.573
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_6",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 12.634
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_7",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 12.15
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_8",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 11.88
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_9",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 11.881
+    },
+    {
+      "model": "qwen3.5-plus",
+      "worker_id": "worker_10",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 13.365
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_2",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 12.15
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_3",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 15.687
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_4",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 11.879
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 11.081
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_6",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 14.306
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_7",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 12.179
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_8",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 15.683
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_9",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 15.096
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "worker_id": "worker_10",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 17.722
+    }
+  ]
+}

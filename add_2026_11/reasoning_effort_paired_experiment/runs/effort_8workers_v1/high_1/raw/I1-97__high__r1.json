@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170728162096705978268d9d6SRSLL0tD",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900496,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No listed venue satisfies both requirements because they conflict: a place cannot be strictly closed to the public for VIP bookings while also accepting regular Monday walk-ins.\n\nClosest options based on the available data:\n\n- **Miracle Eyebrows** — Waxing and eyelash services; open Monday **11:00–18:00**.\n- **The Bello Nails Bar** — Waxing; open Monday **09:30–19:00**.\n- **Amazing Lash Studio** — Eyelash services; Monday is listed as **00:00–00:00**, indicating it is closed.\n- **Azul Nails Waxing Beauty** — Waxing; no Monday hours are listed.\n\n**Miracle Eyebrows** is the strongest match for waxing or eyelash services with regular Monday availability, but its VIP-only Monday status cannot be confirmed from the provided information."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1463,
+    "completion_tokens": 365,
+    "total_tokens": 1828,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1463,
+    "output_tokens": 365,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

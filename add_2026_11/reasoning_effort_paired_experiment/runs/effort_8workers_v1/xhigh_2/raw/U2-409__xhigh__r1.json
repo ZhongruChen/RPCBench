@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170718009392309658268d9d6U8K8art0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899881,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Pick **Breakfast and Burgers**. It’s currently open, located in **Saint Louis**, and matches several of your preferences: **burgers**, **price range 1**, bike parking, kid-friendly amenities, takeout, and TV. It also aligns with your positive rating for Cheeburger Cheeburger."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 814,
+    "total_tokens": 2749,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1935,
+    "output_tokens": 814,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

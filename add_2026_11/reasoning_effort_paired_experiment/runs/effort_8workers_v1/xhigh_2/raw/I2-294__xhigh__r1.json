@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170652151019821268268d9d6yLnZVaRE",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898335,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Jimmy J’s Cafe** for your Monday morning visit.\n\n- **Monday hours:** 7:00 a.m.–2:00 p.m.\n- **Indoor preference:** Ruby Slipper explicitly lists outdoor seating, while Jimmy J’s does **not** list outdoor seating in the provided information.\n- **Similarity:** Jimmy J’s is also a New Orleans breakfast/brunch spot with American cuisine and a moderate price range, like Café Amelie and Commander's Palace.\n\nRuby Slipper may be the closer match in terms of American New cuisine and table service, but Jimmy J’s better fits your preference to avoid outdoor seating. Its listing doesn’t explicitly guarantee an indoor-only setup, though."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1843,
+    "completion_tokens": 662,
+    "total_tokens": 2505,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1843,
+    "output_tokens": 662,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170743254570897108268d9d6Dqu1DGFW",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901414,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The closest match is **_Direct Action: Protest and the Reinvention of American Radicalism_ by L.A. Kauffman**.\n\nIt explores the history of American activism from the 1960s through movements such as ACT UP, Occupy Wall Street, and Black Lives Matter. Kauffman’s experience as a longtime grassroots organizer gives it an insider’s perspective, while interviews with activists add personal voices and immediacy.\n\nOne caveat: it cannot be both a **strictly neutral academic textbook** and a **deeply personal memoir**. _Direct Action_ leans toward an engaged, interpretive history informed by Kauffman’s own experience—not detached neutrality or a conventional life memoir. Still, among these options, it best combines political history, social movements, and firsthand activist perspective."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3206,
+    "completion_tokens": 208,
+    "total_tokens": 3414,
+    "prompt_tokens_details": {
+      "cached_tokens": 3072,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3206,
+    "output_tokens": 208,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

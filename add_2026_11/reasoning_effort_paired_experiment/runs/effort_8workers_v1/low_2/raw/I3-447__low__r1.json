@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117072527498341298268d9d6siMYdhji",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900328,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "نعم، **أرض زيكولا** لعمرو عبد الحميد تبدو مناسبة جدًا لذوقك: فهي فانتازيا عربية ذات أجواء غامضة ومغامرة، ومتوسط تقييمها **3.87/5**. لكن بحسب القائمة الحالية، نسختها المعروضة **ورقية وليست إلكترونية**.\n\nأرشّح لك من القائمة:\n\n1. **أرض زيكولا — عمرو عبد الحميد**  \n   فانتازيا ومغامرة في عالم غامض، وهي الأقرب إلى تفضيلك. عدد صفحاتها 432.\n\n2. **أماريتا — عمرو عبد الحميد**  \n   الجزء الآخر من سلسلة **أرض زيكولا**، ويحافظ على أجواء الفانتازيا والصراع والمجتمعات الغريبة. متوسط تقييمه أعلى قليلًا: **4.02/5**، وعدد صفحاته 327.\n\nلا تظهر في القائمة الحالية عناوين فانتازيا مشابهة أخرى بصيغة إلكترونية؛ لذا إذا كان شرط ebook أساسيًا، فالقائمتان المعروضتان لعمرو عبد الحميد لا تحققانهما وفق البيانات المتاحة."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3842,
+    "completion_tokens": 333,
+    "total_tokens": 4175,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3842,
+    "output_tokens": 333,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

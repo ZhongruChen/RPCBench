@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170759132702630738268d9d67ozEJqQy",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902354,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Mother of missing Florida girl charged; human remains found**\n\nIt’s a brief news-crime article and fits your apparent interest in stories centered on prominent place-based entities."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 908,
+    "completion_tokens": 154,
+    "total_tokens": 1062,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 908,
+    "output_tokens": 154,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

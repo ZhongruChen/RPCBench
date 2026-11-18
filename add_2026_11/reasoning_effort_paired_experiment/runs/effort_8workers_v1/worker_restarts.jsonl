@@ -1,0 +1,1 @@
+{"worker": "medium_2", "replacement_pid": 39092, "restarted_at": "2026-11-17T15:10:35.924894+08:00", "reason": "Windows PermissionError replacing status file; local write retries added", "already_saved_successes": 22}

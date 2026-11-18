@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170758396245530808268d9d6DvY8wVCl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902321,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "A full-length 1990s movie won’t fit into a 5-minute break. For later, **Backdraft (1991)** is the best match: it combines action and drama and aligns closely with your strong rating for *Clear and Present Danger*."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 147,
+    "total_tokens": 803,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 656,
+    "output_tokens": 147,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

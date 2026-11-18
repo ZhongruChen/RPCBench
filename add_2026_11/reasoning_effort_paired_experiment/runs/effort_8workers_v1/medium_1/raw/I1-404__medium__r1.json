@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170740011342044778268d9d6CHNTsx3G",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901214,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**How to Save a Life by Emma Scott** is the closest match among the available options. It’s a **274-page paranormal-tinged romance** explicitly described as a **complete standalone**, making it a quick weekend read. It features a mysterious, intuitive love interest and a heightened blend of romance, secrets, and reality-blurring elements that may appeal to a *Twilight* reader.\n\nOne caveat: it is **not the concluding volume of a long-running series**—it stands alone, though it’s associated with the short *Dreamcatcher* series. The other relevant option, **Breaking Dawn**, is the true conclusion to the *Twilight* series but is much longer at **756 pages** and isn’t standalone-friendly. Also note that *How to Save a Life* contains mature subject matter, including domestic violence and references to sexual abuse."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2014,
+    "completion_tokens": 293,
+    "total_tokens": 2307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2014,
+    "output_tokens": 293,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

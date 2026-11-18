@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170741542628884078268d9d6RMExmvI4",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901315,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d pick **“Rep. Ilhan Omar is accused of ‘dog whistle’ anti-Semitism after she posts tweet…”** — it’s the closest match to your recent interest in political news."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1202,
+    "completion_tokens": 124,
+    "total_tokens": 1326,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1202,
+    "output_tokens": 124,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

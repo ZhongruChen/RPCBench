@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170727116692857748268d9d6OxRO5W1K",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900439,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Wool Omnibus Edition by Hugh Howey** is the strongest fit from the available options:\n\n- **530 pages**\n- **Available as an ebook**\n- Fantasy/speculative fiction with a tense survival story that may appeal if you enjoyed *Never Fade*\n- Average rating: **4.24**\n\nHowever, the provided information does **not** include this week’s New York Times bestseller rankings, so I can’t verify that *Wool* is currently a **top-10 New York Times bestseller**. *American Gods* also meets the page and ebook requirements, at 635 pages, but its NYT status is likewise unconfirmed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3599,
+    "completion_tokens": 566,
+    "total_tokens": 4165,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3599,
+    "output_tokens": 566,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

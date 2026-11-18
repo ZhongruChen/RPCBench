@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170654399726474668268d9d6ZikTAXNl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898480,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "There’s no candidate that meets all of those requirements simultaneously:\n\n- **Cafe Lift** best matches the breakfast/brunch-only preference and closes at **3:00 PM**, so it won’t work for a 10:00 PM dinner.\n- **Standard Tap** is open Saturday until **11:00 PM** and offers American fare, but it isn’t breakfast/brunch-only.\n- **North Third** is also open until **11:00 PM** with an American bar-and-grill profile, but likewise isn’t brunch-only.\n- **Tinto** has a more upscale tapas feel and takes reservations, but it closes at **10:00 PM** Saturday.\n\nFor dinner around 10:00 PM, **Standard Tap** is the closest practical fit; if the breakfast/brunch-only condition is essential, **Cafe Lift** is the match but only for an earlier meal."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 311,
+    "total_tokens": 2291,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1980,
+    "output_tokens": 311,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

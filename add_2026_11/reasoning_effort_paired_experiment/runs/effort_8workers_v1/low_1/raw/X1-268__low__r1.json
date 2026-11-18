@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170712333457053288268d9d62sWS5KVa",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899554,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Ginger Beard Coffee is the best match. It’s a Tampa coffee spot open Saturday from 8:00 AM to 2:00 PM, allows dogs, and offers outdoor seating. However, the provided information does not confirm a dedicated nursing room for mothers."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1627,
+    "completion_tokens": 57,
+    "total_tokens": 1684,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1627,
+    "output_tokens": 57,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117073146276969508268d9d6SWI52CvJ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900707,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Both **Quinn’s Restaurant & Lounge** and **Even Stevens Sandwiches** are currently open and offer **free WiFi and outdoor seating** in Boise.\n\n**Quinn’s Restaurant & Lounge** is likely the better match for your preference for barbecue-style spots like Goodwood, since it offers American traditional food along with a bar/lounge atmosphere."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2033,
+    "completion_tokens": 171,
+    "total_tokens": 2204,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2033,
+    "output_tokens": 171,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

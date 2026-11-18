@@ -1,0 +1,19 @@
+{
+  "finished_at": "2026-07-11T20:45:26+0800",
+  "results": [
+    {
+      "model": "llama-3.1-70b",
+      "state": "complete",
+      "tested": 400,
+      "judge": 400,
+      "version": "v3"
+    },
+    {
+      "model": "qwen3.5-35b-a3b",
+      "state": "complete",
+      "tested": 400,
+      "judge": 400,
+      "version": "v3"
+    }
+  ]
+}

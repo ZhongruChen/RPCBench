@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170754359062057608268d9d6Im9pV9ko",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902076,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Based on the available listings, I don’t see another New Orleans restaurant that matches both **Southern/Cajun cuisine** and a **10:00 AM Sunday opening**:\n\n- **Maison Bourbon** — open Sundays, but not until **11:00 AM** and it’s primarily a jazz/bar venue.\n- **Schiro’s Cafe** — opens at **9:00 AM** on listed days, but it isn’t Southern/Cajun and has no Sunday hours shown.\n- Interestingly, the provided listing for **Mena’s Palace** shows Sunday hours of **7:00 AM–1:00 PM**, although that conflicts with your information that it’s closed Sundays.\n\nSo I’d verify Mena’s Sunday schedule first; otherwise, none of the supplied alternatives is a confirmed fit for a 10:00 AM Sunday breakfast."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1450,
+    "completion_tokens": 691,
+    "total_tokens": 2141,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1450,
+    "output_tokens": 691,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

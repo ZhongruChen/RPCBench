@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170703052024354858268d9d6OFsgE6UP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899000,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Based on the visible options, I’d recommend:\n\n1. **TiTo Titanium Spork** — best match for your BRS titanium stove  \n   - Titanium construction  \n   - Only **18 g**  \n   - Camp-kitchen item suitable for a lightweight setup  \n   - Average rating: **4.6/5** from 41 ratings  \n   - Store: TiTo Titanium  \n\n2. **HydraPak Seeker 3L Collapsible Water Storage** — best if water capacity is the priority  \n   - Collapsible **3 L** reservoir  \n   - **87 g**  \n   - BPA- and PVC-free  \n   - Includes a screw cap and nylon storage bag  \n   - Price shown: **$30**  \n   - Average rating: **4.6/5** from 387 ratings  \n\nThe **TiTo spork** is the closest material match to your stove, while the **HydraPak Seeker** is the more useful overnight water-storage option. The provided information does not confirm current stock or location-specific overnight delivery, so you’ll need to verify those at checkout."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2724,
+    "completion_tokens": 634,
+    "total_tokens": 3358,
+    "prompt_tokens_details": {
+      "cached_tokens": 2560,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2724,
+    "output_tokens": 634,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

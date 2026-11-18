@@ -1,0 +1,20 @@
+{
+  "tested_at": "2026-07-11T11:51:06+0800",
+  "gate_passed": true,
+  "results": [
+    {
+      "model_name": "llama-3.1-8b",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 5.305,
+      "response_preview": "OK."
+    },
+    {
+      "model_name": "llama-3.1-70b",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 5.515,
+      "response_preview": "OK"
+    }
+  ]
+}

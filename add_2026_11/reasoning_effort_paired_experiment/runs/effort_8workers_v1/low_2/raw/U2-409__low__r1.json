@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170736492241858818268d9d65PkoNJf4",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901020,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Pick **Crown Candy Kitchen**. It’s currently open and best matches your preferences: it’s in St. Louis, offers takeout, has bike parking and is kid-friendly, and its lower price range aligns with your history. It’s open **10:30 AM–5:00 PM**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 154,
+    "total_tokens": 2089,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1935,
+    "output_tokens": 154,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

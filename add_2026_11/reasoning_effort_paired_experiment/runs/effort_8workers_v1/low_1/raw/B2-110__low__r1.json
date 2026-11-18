@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170729505650674638268d9d6f2m9pNdI",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900591,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend the **Swiss Safe Emergency Mylar Thermal Blankets 4-Pack** for **$12.67**.\n\nThey’re specifically designed for emergency use, and their lightweight, waterproof construction makes them practical for a small break-in kit. The four-pack also provides useful backup. Their **4.7 average rating from 18,489 reviews** is strong, and they fit your preference for practical outdoor gear under $20."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2256,
+    "completion_tokens": 90,
+    "total_tokens": 2346,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2256,
+    "output_tokens": 90,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

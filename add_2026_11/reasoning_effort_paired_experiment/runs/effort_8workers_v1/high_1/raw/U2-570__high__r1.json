@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170751357443300208268d9d6TF4ymG0Y",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901896,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Swans of Fifth Avenue** is the best match. Set in glamorous **1950s New York**, it focuses on real-life cultural figures—Truman Capote and Babe Paley—so its biographical, celebrity-centered feel should appeal to you after enjoying Lea Michele’s and McFly’s memoirs."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3675,
+    "completion_tokens": 430,
+    "total_tokens": 4105,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3675,
+    "output_tokens": 430,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

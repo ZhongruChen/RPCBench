@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170725086727268938268d9d637laOFVf",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900310,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Try **_Paddle Your Own Canoe: One Man’s Principles for Delicious Living_ by Nick Offerman**.\n\nIt’s a **nonfiction memoir**—a personal account of Offerman’s upbringing, woodworking career, and life as an actor—rather than fantasy or science fiction. At about **320 pages**, it also matches your preference for medium-length books. It’s lighter and more humorous than _The Slave Ship_ or _The Wright Brothers_, but still centers on a real person’s life and experiences."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3841,
+    "completion_tokens": 298,
+    "total_tokens": 4139,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3841,
+    "output_tokens": 298,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170743365479081478268d9d60rJWga80",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901417,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Café y Chocolate** is the best choice.\n\nAlthough the available data doesn’t include explicit noise ratings, its café/brunch setting, table service, outdoor seating, Wi‑Fi, and price range of 2 suggest a more relaxed atmosphere than the busier Reading Terminal Market or sports-bar environment at Chickie’s & Pete’s. It also aligns better with your strong breakfast/brunch preferences and your generally positive history with mid-priced Philadelphia restaurants."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2070,
+    "completion_tokens": 332,
+    "total_tokens": 2402,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2070,
+    "output_tokens": 332,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

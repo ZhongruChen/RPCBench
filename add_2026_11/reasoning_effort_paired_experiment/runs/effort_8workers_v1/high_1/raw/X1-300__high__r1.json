@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170754275977351568268d9d6UuyuK5Z0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902068,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Hood’s BBQ in Unionville**. It’s open Wednesdays and offers both **delivery and takeout**, matching the service features you appreciated at Sahara Grill. It’s also in your preferred area and has a similar mid-range price level.\n\nHowever, the provided information does **not confirm that Hood’s—or any of the three options—uses only locally sourced organic ingredients**. If that is a strict requirement, none can be verified from the available details."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1383,
+    "completion_tokens": 388,
+    "total_tokens": 1771,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1383,
+    "output_tokens": 388,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170730323620162118268d9d699YDAf82",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900633,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Happy Fortune Restaurant** is the best match from your options. It’s open Wednesday at 1 PM (11:00 AM–9:30 PM), has a TV, and offers Asian Fusion and Chinese cuisine—making it the closest available alternative to Indian/Pakistani food. It also has takeout and delivery, with a lower price range of 1."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1461,
+    "completion_tokens": 143,
+    "total_tokens": 1604,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1461,
+    "output_tokens": 143,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

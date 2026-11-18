@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170651316095248988268d9d6qXxpRx0b",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898304,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Pick **Capriotti’s Sandwich Shop**. It’s currently open in Reno and aligns well with your preferences for bike parking, kid-friendly amenities, and takeout/catering options."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1657,
+    "completion_tokens": 548,
+    "total_tokens": 2205,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1657,
+    "output_tokens": 548,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

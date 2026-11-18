@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117071244710655868268d9d6WdoaxG5n",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899571,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend the **Healthy Packers Ice Packs set of 8** for your camping cooler.\n\n- **More packs:** 8 versus Cooler Shock’s 3, giving you more flexibility for packing.\n- **Higher rating and much more feedback:** 4.6/5 from 25,596 ratings, compared with 4.5/5 from 3,161.\n- **Better camping-accessory ranking:** Ranked #3 in Camping Cooler Accessories versus #37 for Cooler Shock.\n- **Lower price per pack:** About $2.50 each versus about $5.33 each.\n\nChoose **Cooler Shock** instead if you specifically prefer larger, thicker packs—their 10 × 14 × 1.5-inch size may provide stronger cooling per pack. Otherwise, Healthy Packers offers the better overall value and quantity."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1433,
+    "completion_tokens": 171,
+    "total_tokens": 1604,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1433,
+    "output_tokens": 171,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

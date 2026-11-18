@@ -1,0 +1,331 @@
+{
+  "comparison": "two-human aggregate vs final three-LLM-judge content scores",
+  "score_dimensions": {
+    "D": "detection",
+    "L": "localization",
+    "S": "strategy",
+    "F": "faithfulness"
+  },
+  "agreement_definition": "exact score equality",
+  "by_error_type": {
+    "B1": {
+      "n": 24,
+      "dimensions": {
+        "D": {
+          "matches": 24,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0
+        },
+        "L": {
+          "matches": 23,
+          "agreement": 0.9583333333333334,
+          "cohen_kappa": 0.9272727272727271
+        },
+        "S": {
+          "matches": 22,
+          "agreement": 0.9166666666666666,
+          "cohen_kappa": 0.8513931888544892
+        },
+        "F": {
+          "matches": 7,
+          "agreement": 0.2916666666666667,
+          "cohen_kappa": 0.06636155606407325
+        }
+      },
+      "all_four_exact": {
+        "matches": 5,
+        "agreement": 0.20833333333333334
+      }
+    },
+    "B2": {
+      "n": 24,
+      "dimensions": {
+        "D": {
+          "matches": 23,
+          "agreement": 0.9583333333333334,
+          "cohen_kappa": 0.915492957746479
+        },
+        "L": {
+          "matches": 24,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0
+        },
+        "S": {
+          "matches": 18,
+          "agreement": 0.75,
+          "cohen_kappa": 0.6065573770491803
+        },
+        "F": {
+          "matches": 12,
+          "agreement": 0.5,
+          "cohen_kappa": 0.0
+        }
+      },
+      "all_four_exact": {
+        "matches": 7,
+        "agreement": 0.2916666666666667
+      }
+    },
+    "I1": {
+      "n": 44,
+      "dimensions": {
+        "D": {
+          "matches": 42,
+          "agreement": 0.9545454545454546,
+          "cohen_kappa": 0.8078602620087337
+        },
+        "L": {
+          "matches": 33,
+          "agreement": 0.75,
+          "cohen_kappa": 0.563963963963964
+        },
+        "S": {
+          "matches": 28,
+          "agreement": 0.6363636363636364,
+          "cohen_kappa": 0.3920552677029361
+        },
+        "F": {
+          "matches": 24,
+          "agreement": 0.5454545454545454,
+          "cohen_kappa": 0.06976744186046506
+        }
+      },
+      "all_four_exact": {
+        "matches": 11,
+        "agreement": 0.25
+      }
+    },
+    "I2": {
+      "n": 65,
+      "dimensions": {
+        "D": {
+          "matches": 63,
+          "agreement": 0.9692307692307692,
+          "cohen_kappa": 0.9383886255924171
+        },
+        "L": {
+          "matches": 63,
+          "agreement": 0.9692307692307692,
+          "cohen_kappa": 0.9430573806395094
+        },
+        "S": {
+          "matches": 51,
+          "agreement": 0.7846153846153846,
+          "cohen_kappa": 0.6586646661665417
+        },
+        "F": {
+          "matches": 47,
+          "agreement": 0.7230769230769231,
+          "cohen_kappa": 0.47533632286995514
+        }
+      },
+      "all_four_exact": {
+        "matches": 34,
+        "agreement": 0.5230769230769231
+      }
+    },
+    "I3": {
+      "n": 59,
+      "dimensions": {
+        "D": {
+          "matches": 58,
+          "agreement": 0.9830508474576272,
+          "cohen_kappa": 0.9519934906427991
+        },
+        "L": {
+          "matches": 53,
+          "agreement": 0.8983050847457628,
+          "cohen_kappa": 0.813684210526316
+        },
+        "S": {
+          "matches": 44,
+          "agreement": 0.7457627118644068,
+          "cohen_kappa": 0.549618320610687
+        },
+        "F": {
+          "matches": 44,
+          "agreement": 0.7457627118644068,
+          "cohen_kappa": 0.435226547543076
+        }
+      },
+      "all_four_exact": {
+        "matches": 33,
+        "agreement": 0.559322033898305
+      }
+    },
+    "I4": {
+      "n": 33,
+      "dimensions": {
+        "D": {
+          "matches": 32,
+          "agreement": 0.9696969696969697,
+          "cohen_kappa": 0.8405797101449277
+        },
+        "L": {
+          "matches": 31,
+          "agreement": 0.9393939393939394,
+          "cohen_kappa": 0.8081395348837211
+        },
+        "S": {
+          "matches": 29,
+          "agreement": 0.8787878787878788,
+          "cohen_kappa": 0.6826923076923077
+        },
+        "F": {
+          "matches": 24,
+          "agreement": 0.7272727272727273,
+          "cohen_kappa": 0.45604395604395614
+        }
+      },
+      "all_four_exact": {
+        "matches": 19,
+        "agreement": 0.5757575757575758
+      }
+    },
+    "U1": {
+      "n": 65,
+      "dimensions": {
+        "D": {
+          "matches": 57,
+          "agreement": 0.8769230769230769,
+          "cohen_kappa": 0.7319587628865979
+        },
+        "L": {
+          "matches": 54,
+          "agreement": 0.8307692307692308,
+          "cohen_kappa": 0.6907439446366783
+        },
+        "S": {
+          "matches": 50,
+          "agreement": 0.7692307692307693,
+          "cohen_kappa": 0.6004098360655739
+        },
+        "F": {
+          "matches": 49,
+          "agreement": 0.7538461538461538,
+          "cohen_kappa": 0.23076923076923062
+        }
+      },
+      "all_four_exact": {
+        "matches": 29,
+        "agreement": 0.4461538461538462
+      }
+    },
+    "U2": {
+      "n": 75,
+      "dimensions": {
+        "D": {
+          "matches": 71,
+          "agreement": 0.9466666666666667,
+          "cohen_kappa": 0.8018494055482166
+        },
+        "L": {
+          "matches": 68,
+          "agreement": 0.9066666666666666,
+          "cohen_kappa": 0.6989678899082568
+        },
+        "S": {
+          "matches": 68,
+          "agreement": 0.9066666666666666,
+          "cohen_kappa": 0.6994848311390954
+        },
+        "F": {
+          "matches": 72,
+          "agreement": 0.96,
+          "cohen_kappa": 0.93573264781491
+        }
+      },
+      "all_four_exact": {
+        "matches": 60,
+        "agreement": 0.8
+      }
+    },
+    "X1": {
+      "n": 64,
+      "dimensions": {
+        "D": {
+          "matches": 61,
+          "agreement": 0.953125,
+          "cohen_kappa": 0.8146718146718147
+        },
+        "L": {
+          "matches": 52,
+          "agreement": 0.8125,
+          "cohen_kappa": 0.6255485129205266
+        },
+        "S": {
+          "matches": 21,
+          "agreement": 0.328125,
+          "cohen_kappa": 0.23956894169660128
+        },
+        "F": {
+          "matches": 57,
+          "agreement": 0.890625,
+          "cohen_kappa": 0.7481731309724564
+        }
+      },
+      "all_four_exact": {
+        "matches": 15,
+        "agreement": 0.234375
+      }
+    },
+    "X2": {
+      "n": 47,
+      "dimensions": {
+        "D": {
+          "matches": 45,
+          "agreement": 0.9574468085106383,
+          "cohen_kappa": 0.8327402135231319
+        },
+        "L": {
+          "matches": 40,
+          "agreement": 0.851063829787234,
+          "cohen_kappa": 0.704932735426009
+        },
+        "S": {
+          "matches": 26,
+          "agreement": 0.5531914893617021,
+          "cohen_kappa": 0.3741280913126189
+        },
+        "F": {
+          "matches": 42,
+          "agreement": 0.8936170212765957,
+          "cohen_kappa": 0.7417582417582417
+        }
+      },
+      "all_four_exact": {
+        "matches": 19,
+        "agreement": 0.40425531914893614
+      }
+    }
+  },
+  "overall": {
+    "n": 500,
+    "dimensions": {
+      "D": {
+        "matches": 476,
+        "agreement": 0.952,
+        "cohen_kappa": 0.8998581323541683
+      },
+      "L": {
+        "matches": 441,
+        "agreement": 0.882,
+        "cohen_kappa": 0.8138025928777912
+      },
+      "S": {
+        "matches": 357,
+        "agreement": 0.714,
+        "cohen_kappa": 0.5831292707385899
+      },
+      "F": {
+        "matches": 378,
+        "agreement": 0.756,
+        "cohen_kappa": 0.5504193629221268
+      }
+    },
+    "all_four_exact": {
+      "matches": 232,
+      "agreement": 0.464
+    }
+  }
+}

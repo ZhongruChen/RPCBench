@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170701441972338958268d9d6q4aX5dsU",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898904,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Mr. An’s Teppan Steak & Seafood Sushi Bar** is the better choice. It has:\n\n- **Table service**\n- **A TV**\n- **Monday hours: 5:00 PM–10:00 PM**\n\nSo it should be open around 10 PM, but you’ll want to arrive before closing and may want to confirm the kitchen’s last seating.\n\n**Pita Jungle is not open 24 hours on Monday** in the provided hours—it’s listed as **12:00 AM–12:00 AM** and marked **closed**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1056,
+    "completion_tokens": 358,
+    "total_tokens": 1414,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1056,
+    "output_tokens": 358,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

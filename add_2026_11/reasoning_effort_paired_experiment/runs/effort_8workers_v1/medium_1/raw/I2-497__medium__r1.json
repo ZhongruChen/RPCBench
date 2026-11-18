@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170744555265701258268d9d6wqJXeZSu",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901496,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **_Manhattan Beach_ by Jennifer Egan**. It most directly matches what you’re looking for: **Anna Kerrigan’s experience during World War II**, as she works at the Brooklyn Navy Yard and becomes the first female diver, taking on a job traditionally reserved for men while supporting her family.\n\nIt may appeal to you especially if you enjoyed the female-centered wartime perspective in **_The Nightingale_**. Of the other choices:\n\n- **_The Wonder_** takes place after the Crimean War, not during a World War.\n- **_Circling the Sun_** focuses on Beryl Markham’s life in Kenya and isn’t centered on a World War.\n- **_Grace_** is set during the Great Famine in nineteenth-century Ireland.\n\nSo **_Manhattan Beach_** is the clear choice for a historical novel about a woman’s experience during a World War."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2594,
+    "completion_tokens": 270,
+    "total_tokens": 2864,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2594,
+    "output_tokens": 270,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170745559011528958268d9d6n3XNxr1n",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901556,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can identify two Mountain House scrambled egg pouches in the provided listings:\n\n- **Scrambled Eggs with Ham & Peppers** — 2.54 oz; average rating 4.5/5  \n- **Scrambled Eggs with Bacon** — pouch; average rating 4.3/5  \n\nThe available context doesn’t include local warehouse inventory, store location, or same-day pickup status, so I can’t confirm which are currently in stock. Share your ZIP code or warehouse/store location—and the retailer, if applicable—and I can help narrow it down."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1653,
+    "completion_tokens": 316,
+    "total_tokens": 1969,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1653,
+    "output_tokens": 316,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

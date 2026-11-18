@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170651123591408528268d9d64UYgmRl3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898273,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Based on the current-status data, **Eldorado Resort Casino is open right now**, while **Tivoli Gardens is marked closed**. Although Tivoli’s hours show `00:00–00:00` every day, its explicit “Is open” status is **false**.\n\nSo, between the two, **Eldorado Resort Casino is the safer choice for an open option**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1356,
+    "completion_tokens": 324,
+    "total_tokens": 1680,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1356,
+    "output_tokens": 324,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

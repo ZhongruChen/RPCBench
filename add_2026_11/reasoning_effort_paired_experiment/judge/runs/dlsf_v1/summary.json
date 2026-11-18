@@ -1,0 +1,97 @@
+{
+  "completed_at": "2026-11-17T18:22:30.857953+08:00",
+  "valid_scores": 1600,
+  "target": 1600,
+  "workers": {
+    "judge_1": {
+      "config_id": "judge_1",
+      "pid": 38112,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:14.157329+08:00",
+      "current_request_id": "B2-128__low__r1__judge1",
+      "process_exit_code": 0
+    },
+    "judge_2": {
+      "config_id": "judge_2",
+      "pid": 36580,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:28.020850+08:00",
+      "current_request_id": "I1-299__low__r1__judge1",
+      "process_exit_code": 0
+    },
+    "judge_3": {
+      "config_id": "judge_3",
+      "pid": 11996,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:17.351852+08:00",
+      "current_request_id": "I4-268__high__r1__judge1",
+      "process_exit_code": 0
+    },
+    "judge_4": {
+      "config_id": "judge_4",
+      "pid": 41320,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:07.973976+08:00",
+      "current_request_id": "U1-217__xhigh__r1__judge1",
+      "process_exit_code": 0
+    },
+    "judge_5": {
+      "config_id": "judge_5",
+      "pid": 44796,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:14.436644+08:00",
+      "current_request_id": "I3-437__low__r1__judge1",
+      "process_exit_code": 0
+    },
+    "judge_6": {
+      "config_id": "judge_6",
+      "pid": 40160,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:08.330499+08:00",
+      "current_request_id": "U1-497__high__r1__judge1",
+      "process_exit_code": 0
+    },
+    "judge_7": {
+      "config_id": "judge_7",
+      "pid": 49028,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:00.100530+08:00",
+      "current_request_id": "U1-339__medium__r1__judge1",
+      "process_exit_code": 0
+    },
+    "judge_8": {
+      "config_id": "judge_8",
+      "pid": 10292,
+      "target": 200,
+      "success_count": 200,
+      "state": "complete",
+      "updated_at": "2026-11-17T18:22:29.127098+08:00",
+      "current_request_id": "X2-327__xhigh__r1__judge1",
+      "process_exit_code": 0
+    }
+  },
+  "local_restart_counts": {
+    "judge_1": 0,
+    "judge_2": 0,
+    "judge_3": 0,
+    "judge_4": 0,
+    "judge_5": 0,
+    "judge_6": 0,
+    "judge_7": 0,
+    "judge_8": 0
+  }
+}

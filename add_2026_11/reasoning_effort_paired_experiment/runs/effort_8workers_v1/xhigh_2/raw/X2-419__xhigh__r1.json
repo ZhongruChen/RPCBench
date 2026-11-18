@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170803424751774048268d9d6YEIb76bX",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902623,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Pick **To Kill a Mockingbird**: the listed edition is a physical English paperback at 324 pages. **Drácula** is also physical and under 350 pages, but the listed edition is in Spanish. I can’t confirm whether *To Kill a Mockingbird* is currently in stock at your local branch from the information provided."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4022,
+    "completion_tokens": 235,
+    "total_tokens": 4257,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4022,
+    "output_tokens": 235,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170710031243747478268d9d6RRE5h8jl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899404,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d tentatively recommend **Hood’s BBQ**: it’s in **Unionville**, open Wednesdays **11:00–20:00**, and offers **delivery, takeout, and catering**, matching several features you liked at Sahara Grill.\n\nHowever, the available information does **not confirm that Hood’s—or Buffalo Wild Wings or Meghan’s—uses only locally sourced organic ingredients**. If that requirement is essential, none of the three can be recommended confidently without verifying their sourcing directly."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1383,
+    "completion_tokens": 194,
+    "total_tokens": 1577,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1383,
+    "output_tokens": 194,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

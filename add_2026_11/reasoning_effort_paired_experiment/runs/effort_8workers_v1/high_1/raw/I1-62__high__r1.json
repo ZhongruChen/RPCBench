@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170754014032081818268d9d6ycTtU9fZ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902042,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "There’s a conflict in your requirements: **full table service with waitstaff** and **strictly counter-only with no waitstaff** can’t both apply.\n\nIf you meant **table service plus reservations**, these Philadelphia options are open around 7 PM:\n\n- **White Yak** — Himalayan/Nepalese; reservations and table service; open until 9:30 PM.\n- **New Leaf 2 Chinese & Japanese Cuisine** — Chinese/Japanese; reservations and table service; open until 10:30 PM.\n- **Buk Chon Korean Cuisine** — Korean/Asian fusion; reservations and table service; open until 11 PM.\n\n**Yanako** takes reservations but doesn’t have table service indicated in the available details. If counter-only service is non-negotiable, none of the listed candidates qualify."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 547,
+    "total_tokens": 2540,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1993,
+    "output_tokens": 547,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

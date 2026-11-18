@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170704251974535838268d9d68qPxQ89j",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899066,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No single book can fully satisfy those two conflicting requirements: a **strictly objective academic textbook** avoids a personal, subjective voice, while a **grassroots organizer’s memoir** is necessarily shaped by lived experience and perspective.\n\nThe closest match is **_Direct Action: Protest and the Reinvention of American Radicalism_ by L. A. Kauffman**. Kauffman is a longtime grassroots organizer, and the book draws on her firsthand movement experience while examining ACT UP, Occupy Wall Street, Black Lives Matter, environmental activism, feminism, antiwar organizing, and other movements. It offers political history and analysis, but in an accessible, personal voice rather than as a detached textbook.\n\nGiven your enjoyment of _The Underground Railroad_ and _Just Kids_, its combination of historical context, human stories, and insider perspective seems especially well suited. Just approach it as a **documented history written by a participant**, not as a completely neutral academic account."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3206,
+    "completion_tokens": 231,
+    "total_tokens": 3437,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3206,
+    "output_tokens": 231,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

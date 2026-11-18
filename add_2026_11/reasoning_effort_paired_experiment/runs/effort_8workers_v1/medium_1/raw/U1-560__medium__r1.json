@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170657216375375948268d9d6uVK4tha3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898657,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **_Elon Musk: Inventing the Future_ by Ashlee Vance**.\n\nIt matches your criteria: **2015**, **hardcover**, **English**, and **history/biography**. With a **4.24 average rating**, it’s also the highest-rated qualifying option."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1728,
+    "completion_tokens": 126,
+    "total_tokens": 1854,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1728,
+    "output_tokens": 126,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

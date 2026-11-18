@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170703583477341328268d9d6MIvkXwVs",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899039,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **_Suskunlar_ by İhsan Oktay Anar**. It is **269 pages** and published by **İletişim Yayınları**, fitting your under-300-page requirement. Its fantasy/paranormal atmosphere and strong emphasis on voices, music, and sound also make it a promising audiobook choice.\n\nThe provided information doesn’t specify audiobook availability or narration quality, so that final criterion would need to be verified separately."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1652,
+    "completion_tokens": 203,
+    "total_tokens": 1855,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1652,
+    "output_tokens": 203,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

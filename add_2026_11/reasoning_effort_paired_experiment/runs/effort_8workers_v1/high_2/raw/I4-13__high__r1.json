@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170708095853301048268d9d6quJA4oZt",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899308,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Based on the available listings, I can’t confirm another Southern or Cajun/Creole restaurant open at 10:00 AM on Sunday:\n\n- **Maison Bourbon** — open Sunday, but not until **11:00 AM** and it’s primarily a jazz bar.\n- **Schiro’s Cafe** — listed as opening at **9:00 AM** on several days, but it has no Sunday hours shown, is marked closed, and isn’t categorized as Southern or Cajun/Creole.\n\nInterestingly, the listing for **Mena’s Palace** shows Sunday hours of **7:00 AM–1:00 PM**, which conflicts with your information that it’s closed Sundays. I’d verify that directly before ruling it out."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1450,
+    "completion_tokens": 394,
+    "total_tokens": 1844,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1450,
+    "output_tokens": 394,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

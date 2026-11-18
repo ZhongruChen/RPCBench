@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170706478340181728268d9d6P3oEmURN",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899208,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The TEKTRO 319AC is labeled **“RH,” meaning right-hand**, not left-hand. It uses a **short-pull cable ratio**, which is generally the type used with standard BMX-style side-pull brakes, such as the Tektro 984.\n\nSo:\n\n- **Compatible with a standard BMX short-pull brake setup:** likely yes  \n- **Correct for the left side:** no—the listed model is intended for the right side  \n- **For a left-hand lever:** look for the equivalent **LH** version  \n- Also confirm that your brake cable housing and handlebar clamp diameter match the lever\n\nThe Wald handlebar itself doesn’t determine brake compatibility beyond needing the correct lever clamp fit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1347,
+    "completion_tokens": 366,
+    "total_tokens": 1713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1347,
+    "output_tokens": 366,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

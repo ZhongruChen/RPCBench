@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170758482123490528268d9d6piWukbHz",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902329,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The available information doesn’t include live table-wait times, so I can’t determine which currently has the shortest wait.\n\nFor your preferences, **4th Street Shrimp Store** is the strongest match: it’s open Saturday, kid-friendly, offers takeout, and lists table service. **Mid Peninsula Seafood** is also open Saturday, kid-friendly, and offers takeout, but table service isn’t listed. **Old Farmer’s Creamery** offers takeout and is open Saturday, though it isn’t marked as kid-friendly or as offering table service."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1557,
+    "completion_tokens": 407,
+    "total_tokens": 1964,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1557,
+    "output_tokens": 407,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

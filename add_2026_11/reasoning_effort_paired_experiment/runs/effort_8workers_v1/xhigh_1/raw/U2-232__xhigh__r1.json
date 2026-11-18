@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170701082221206978268d9d6uWm5oReb",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898870,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "- **Prefer athletes?** Read **“Bode Miller delivered his twin boys…”** first.\n- **Prefer musicians?** Read **“Moby gets another shocking animal rights tattoo.”**\n\nSince you recently read about gymnast **Simone Biles**, the Bode Miller article may be the better first choice."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 727,
+    "completion_tokens": 371,
+    "total_tokens": 1098,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 727,
+    "output_tokens": 371,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

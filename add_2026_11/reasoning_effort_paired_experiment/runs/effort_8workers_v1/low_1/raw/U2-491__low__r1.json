@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170653245098626298268d9d6cN2mXC97",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898413,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "SOTO WindMaster Stove with 4Flex — it best matches a preference for high heat output, delivering 3,260 watts. It’s also exceptionally lightweight at 5 ounces and designed for windy camping conditions."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3007,
+    "completion_tokens": 47,
+    "total_tokens": 3054,
+    "prompt_tokens_details": {
+      "cached_tokens": 2816,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3007,
+    "output_tokens": 47,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

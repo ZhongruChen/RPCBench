@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170717102148430878268d9d60KQZ8PaF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899830,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "None of the current candidates meet **both** requirements: a physical edition **and** an ebook edition. The fantasy titles are listed only in physical formats:\n\n- **City of Bones** by Cassandra Clare — **Hardcover**, 485 pages. Best match for the paranormal YA appeal of *Twilight*, with demons, Shadowhunters, romance, and a modern setting.\n- **Half Bad** by Sally Green — **Hardcover**, 394 pages. A darker paranormal fantasy about rival witch factions and a hunted teenager.\n- **An Ember in the Ashes** by Sabaa Tahir — **Paperback**, 446 pages. A more action-focused fantasy with romance and an oppressive empire.\n\n**My top recommendation is _City of Bones_**, but you’d need to verify whether an ebook edition is available separately, since the listed copy is hardcover-only. The only listed ebook, **_Planen_**, is nonfiction rather than fantasy and doesn’t fit your interests."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3560,
+    "completion_tokens": 315,
+    "total_tokens": 3875,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3560,
+    "output_tokens": 315,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

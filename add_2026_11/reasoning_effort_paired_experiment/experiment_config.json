@@ -1,0 +1,17 @@
+{
+  "experiment_id": "rpcbench_reasoning_effort_20261117",
+  "source_repository": "E:/RPCBench-main/RPCBench-main",
+  "sample_size": 400,
+  "sampling_seed": 20261117,
+  "request_order_seed": 20261118,
+  "stratification": ["error_type", "dataset"],
+  "quota_method": "proportional_largest_remainder_with_nonempty_cell_minimum_one",
+  "reasoning_efforts": ["low", "medium", "high", "xhigh"],
+  "workers_per_effort": 2,
+  "worker_assignment": "round_robin_by_selection_index",
+  "repetitions_per_sample_per_effort": 1,
+  "max_completion_tokens": 128000,
+  "model_input_source": "original_step1_corrupted_query_messages",
+  "sampling_output_directory": "sampling",
+  "api_config": "api_config_local.json"
+}

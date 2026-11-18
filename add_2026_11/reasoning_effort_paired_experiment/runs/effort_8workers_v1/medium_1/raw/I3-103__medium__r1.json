@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170741459223516528268d9d6xxrkgbdH",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901306,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Renata’s Kitchen** would be the better choice for watching a game while eating outside. It explicitly offers both **outdoor seating and a TV**, along with free Wi‑Fi and a broader restaurant setup. It’s also open until **10 p.m.**, making it more suitable for evening games.\n\nCedar Park Cafe has a TV, but the available information lists **outdoor seating as unavailable**, despite your note that both offer it. It also closes by **3–3:30 p.m.**, so it would mainly work for a daytime game."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1859,
+    "completion_tokens": 171,
+    "total_tokens": 2030,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1859,
+    "output_tokens": 171,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

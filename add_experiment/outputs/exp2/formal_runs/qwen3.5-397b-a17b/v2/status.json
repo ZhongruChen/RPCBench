@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-07-11T20:26:30+0800",
+  "tested_model": "qwen3.5-397b-a17b",
+  "stage": "tested",
+  "tested_success_count": 400,
+  "judge_success_count": 0,
+  "target_count": 400,
+  "state": "clean_complete_pending_judge",
+  "error": null
+}

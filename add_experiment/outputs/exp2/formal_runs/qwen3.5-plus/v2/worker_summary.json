@@ -1,0 +1,55 @@
+{
+  "model": "qwen3.5-plus",
+  "results": [
+    {
+      "worker_id": "worker_1",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_10",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_2",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_3",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_4",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_5",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_6",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_7",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_8",
+      "state": "complete",
+      "count": 9
+    },
+    {
+      "worker_id": "worker_9",
+      "state": "complete",
+      "count": 9
+    }
+  ]
+}

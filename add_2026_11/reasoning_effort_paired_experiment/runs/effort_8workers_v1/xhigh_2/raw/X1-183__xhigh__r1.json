@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170803549591573488268d9d6wXA6aeVb",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902635,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Here’s What It Means If You Have Ridges on Your Nails** — a health/medical article about nail ridges and whether they may indicate an underlying condition. It has a reading time of **under three minutes**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1195,
+    "completion_tokens": 217,
+    "total_tokens": 1412,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1195,
+    "output_tokens": 217,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

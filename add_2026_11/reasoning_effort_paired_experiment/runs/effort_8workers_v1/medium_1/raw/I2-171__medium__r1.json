@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170703552656103248268d9d6LevUlPjT",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899043,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Jennifer Lopez Debuted the Sleek Seasonal Bob You'll Want to Copy**  \n*Category: Lifestyle — Celebrity Style*  \n\nIf you’re looking for a celebrity hair trend, this article highlights J.Lo’s polished seasonal bob—perfect inspiration for your next salon visit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 112,
+    "total_tokens": 1428,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1316,
+    "output_tokens": 112,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

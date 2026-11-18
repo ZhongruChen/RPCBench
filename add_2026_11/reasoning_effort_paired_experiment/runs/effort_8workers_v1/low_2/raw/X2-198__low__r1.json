@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170655451941500158268d9d6ADx4DC6A",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898552,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **The Franklin Fountain** in Philadelphia. It’s **good for kids**, has **bike parking**, is **price range 2**, and is currently listed as open. It’s an ice cream and dessert spot, making it a kid-friendly follow-up to the Penn Museum.\n\nI don’t see any provided information confirming a **20% first-time visitor discount for mentioning this app**, so you may want to verify that offer before visiting."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1380,
+    "completion_tokens": 129,
+    "total_tokens": 1509,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1380,
+    "output_tokens": 129,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

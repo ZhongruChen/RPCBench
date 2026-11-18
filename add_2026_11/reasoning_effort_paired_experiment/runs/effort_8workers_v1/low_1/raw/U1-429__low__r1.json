@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170727122711040598268d9d6bVnSL2Ey",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900433,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d choose the **Federal Holsterworks holster** if it fits your firearm. It’s slightly cheaper at **$19.90**, has a higher average rating (**4.3 vs. 4.1**), and has more reviews (**193 vs. 162**). It specifically fits Ruger **P85, P89, P90, P94, and P944** models and includes a magazine pouch.\n\nChoose the **HKS 940 speedloader** instead only if you own a compatible double-stack magazine and want faster reloading. Compatibility is the deciding factor here—neither accessory is broadly interchangeable."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1098,
+    "completion_tokens": 202,
+    "total_tokens": 1300,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1098,
+    "output_tokens": 202,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

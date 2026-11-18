@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658024174132458268d9d6E9p2EWqg",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898692,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes—this Rio Beach folding chair looks like a good fit for your camping trip:\n\n- **Portable:** Built-in backpack straps and a storage pouch make it easy to carry.\n- **Comfort:** Includes armrests and a polyester seat; it’s designed for relaxing and camping.\n- **Capacity:** Supports up to **250 lb**.\n- **Construction:** Alloy-steel frame with a foldable design.\n- **Price and feedback:** Listed at **$45.01**, with a **4.2/5 average from 12,995 ratings**.\n\nHowever, the provided product details **do not state that the fabric is flame-retardant or certified for flame resistance**. I wouldn’t assume it is safe near an open campfire. Check the manufacturer’s labeling or contact Rio Brands for certification details, and keep the chair well away from flames and sparks."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2037,
+    "completion_tokens": 312,
+    "total_tokens": 2349,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2037,
+    "output_tokens": 312,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170755564480678398268d9d6cl0S8r6Q",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902157,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Knife of Dreams** by Robert Jordan (*The Wheel of Time*, #11) is the best match.\n\n- **Next after:** *Crossroads of Twilight* (#10)\n- **Length:** 860 pages\n- **Published:** 2006\n- **Story:** Continues both Rand’s struggle with the Seanchan and Perrin’s alliance with them while searching for Faile.\n- **Format listed:** Mass-market paperback\n\nThe provided listing doesn’t explicitly confirm the printed Seanchan Empire map, so you should verify the exact physical edition—but *Knife of Dreams* meets the other criteria and is the natural next book."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5947,
+    "completion_tokens": 442,
+    "total_tokens": 6389,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 5947,
+    "output_tokens": 442,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

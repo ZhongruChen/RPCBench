@@ -1,0 +1,29 @@
+{
+  "prepared_at": "2026-11-17T16:37:26.121412+08:00",
+  "requests": 1600,
+  "processes": 8,
+  "requests_per_config": {
+    "judge_1": 200,
+    "judge_2": 200,
+    "judge_3": 200,
+    "judge_4": 200,
+    "judge_5": 200,
+    "judge_6": 200,
+    "judge_7": 200,
+    "judge_8": 200
+  },
+  "original_samples_per_config": 50,
+  "effort_distribution_per_config": {
+    "low": 50,
+    "medium": 50,
+    "high": 50,
+    "xhigh": 50
+  },
+  "same_sample_four_efforts_share_judge_config": true,
+  "judge_passes_per_response": 1,
+  "source_results_sha256": "e30dda3d292b13a1ced587cf2b4f9b9714228d2b023ad2c81567e6fbc63049a7",
+  "judge_prompt_sha256": "668ea5d403c5bd87daf08ac364225ec9367856a2cc5f5762ab54509c1305a7a3",
+  "api_calls_made": 0,
+  "evidence_boundary": "exact rendered evidence seen by tested model",
+  "three_judge_aggregation": false
+}

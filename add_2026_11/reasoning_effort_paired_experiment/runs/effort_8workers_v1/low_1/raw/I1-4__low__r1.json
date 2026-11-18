@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170651221728153258268d9d6qimH4Eps",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898282,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The Usual Suspects and The Thirteenth Floor suggest you’d enjoy **The Island of Dr. Moreau (1996)**, a ’90s sci-fi thriller with an unsettling atmosphere. But it’s a poor fit for a toddler’s birthday party: it’s dark and potentially frightening. I’d save it for an adults-only movie night and pick something gentle and child-friendly for the party."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 85,
+    "total_tokens": 745,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 660,
+    "output_tokens": 85,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

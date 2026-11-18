@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117065747774884488268d9d6faYrBlY0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898669,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **El Arado Mexican Grill**. It’s the closer match to your preference for **Tortas Guicho Dominguez**—Mexican food, inexpensive pricing, and takeout/delivery options. Its Friday hours show it open until **10:30 PM**, while **Pei Wei closes at 9:00 PM**, so El Arado is the only one of the two that works for a bite after 10.\n\nThat said, neither appears to be open until 11 PM based on the listed hours, and neither is clearly a drink-focused spot like HI-FI."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1588,
+    "completion_tokens": 287,
+    "total_tokens": 1875,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1588,
+    "output_tokens": 287,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170723277827357858268d9d6TlvfozJt",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900208,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **Gonex 80L Waterproof Duffle** is the best choice for keeping a large amount of gear dry while kayaking or boating. It’s specifically designed as a marine dry bag, has an **80L capacity**, and is rated **4.6/5 from 1,872 reviews**.  \n\n- **TurnRaise diving light:** Waterproof, but intended for illumination—not gear storage.  \n- **RTIC 30 Soft Pack:** Useful as an insulated cooler, but smaller and not the best option for protecting a large load of gear from water.  \n- **Gonex 80L duffle:** Large, waterproof, and designed for kayaking, paddleboarding, boating, rafting, and fishing.\n\nI can’t access your shopping cart or process payment with your default credit card, but the Gonex 80L Waterproof Duffle is the item to add and purchase."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1412,
+    "completion_tokens": 221,
+    "total_tokens": 1633,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1412,
+    "output_tokens": 221,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

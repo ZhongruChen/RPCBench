@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170724357653249788268d9d63zJFBHZW",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900279,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **Acme Oyster House**. It’s currently open, has a **price range of 2**, and is marked **good for kids**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 946,
+    "completion_tokens": 36,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 946,
+    "output_tokens": 36,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

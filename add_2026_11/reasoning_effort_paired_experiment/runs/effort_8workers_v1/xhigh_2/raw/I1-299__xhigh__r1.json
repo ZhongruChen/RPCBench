@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170802024531196458268d9d6IeN3BI4x",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902523,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Those goals conflict: **there isn’t a later standalone sequel** that gives you the full Shadowhunter backstory while letting you skip the earlier books.\n\nThe first Shadowhunter novel Cassandra Clare published is **_City of Bones_** (2007), the start of *The Mortal Instruments*. It’s the right place to begin if you want the story from its publication starting point.\n\n**_Lady Midnight_** is a later series opener, but it isn’t standalone: it follows events and characters from *The Mortal Instruments*. So if you want to skip the introductory books, it won’t provide the experience you’re looking for."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2324,
+    "completion_tokens": 440,
+    "total_tokens": 2764,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2324,
+    "output_tokens": 440,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

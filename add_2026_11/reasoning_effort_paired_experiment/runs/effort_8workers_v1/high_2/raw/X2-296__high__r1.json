@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170729018792199098268d9d67X1gaV3F",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900542,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "### REDCAMP Closed Cell Foam Camping Sleeping Pad\n\n- **Size:** 72 × 22 × 0.75 in  \n- **Material:** IXPE closed-cell foam  \n- **Style:** Lightweight, folding pad  \n- **Water resistance:** Waterproof  \n- **Color:** Royal Blue, 1 pack  \n- **Weight:** 1.1 lb  \n- **Price:** $37.99  \n- **Rating:** 4.4/5 from 1,060 ratings  \n- **Store/brand:** REDCAMP  \n\nAt **0.75 inches thick**, it is thicker than your previously disliked 0.5-inch Wakeman mat.\n\nI can’t confirm from the provided information whether it is currently stocked at the **Seattle warehouse** or eligible for **same-day pickup**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1723,
+    "completion_tokens": 289,
+    "total_tokens": 2012,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1723,
+    "output_tokens": 289,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

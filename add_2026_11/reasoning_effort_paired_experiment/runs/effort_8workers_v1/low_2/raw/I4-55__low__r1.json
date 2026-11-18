@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170725521231305138268d9d6c2H1t3YK",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900352,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes. Sate Southeast Asian Grill is listed as open until **11:00 PM on Fridays** (11:00 AM–11:00 PM)."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1336,
+    "completion_tokens": 35,
+    "total_tokens": 1371,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1336,
+    "output_tokens": 35,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

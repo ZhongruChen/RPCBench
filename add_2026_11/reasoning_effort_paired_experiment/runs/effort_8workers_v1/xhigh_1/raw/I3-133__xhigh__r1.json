@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170754248145015408268d9d6AdLkAp5u",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902065,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**First Watch** is the better match: it lists both **free WiFi and TVs**. Stacks also lists free WiFi, but its amenities show **no TVs**—so the TV listing you noticed may be mistaken. First Watch is listed as open 7:00 a.m.–2:30 p.m. on most days, but closed Mondays."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2039,
+    "completion_tokens": 320,
+    "total_tokens": 2359,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2039,
+    "output_tokens": 320,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

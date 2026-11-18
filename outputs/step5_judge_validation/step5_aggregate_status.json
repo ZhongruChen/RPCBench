@@ -1,0 +1,9 @@
+{
+  "overall_ok": true,
+  "total_rows": 50853,
+  "expected_rows": 50853,
+  "manual_review_required_count": 0,
+  "missing_judge_rows": 0,
+  "invalid_score_rows": 0,
+  "errors": []
+}

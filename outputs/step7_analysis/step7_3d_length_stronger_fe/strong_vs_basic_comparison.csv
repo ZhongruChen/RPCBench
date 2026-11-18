@@ -1,0 +1,7 @@
+﻿outcome_scope,outcome,basic_mid_peak_minus_long,strong_mid_peak_minus_long,delta_strong_minus_basic,basic_curve_shape,strong_curve_shape
+content,CPCC,0.0786261490,0.0771070810,-0.0015190680,mid_range_peak,mid_range_peak
+content,DetectSuccess,-0.0147257036,-0.0162285306,-0.0015028270,longer_best_or_plateau,longer_best_or_plateau
+content,CritiqueSuccess,0.2579466671,0.2648551052,0.0069084381,mid_range_peak,mid_range_peak
+reasoning,CPCC,0.0117309677,0.0089619598,-0.0027690079,mid_range_peak,mid_range_peak
+reasoning,DetectSuccess,-0.0361912616,-0.0388857626,-0.0026945010,longer_best_or_plateau,longer_best_or_plateau
+reasoning,CritiqueSuccess,0.2376817326,0.2425868423,0.0049051097,mid_range_peak,mid_range_peak

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170746072297950668268d9d6hUZYIazE",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901567,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend the **BalanceFrom GoYoga 7-Piece Set** for **$50.12**. It’s the most versatile option for yoga practice, including a mat, two blocks, strap, towels, and a knee pad—everything you need for a simple home setup.\n\nI can’t directly modify your cart from here, but you can add it by selecting **“BalanceFrom GoYoga 7-Piece Set”** from the options."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1252,
+    "completion_tokens": 215,
+    "total_tokens": 1467,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1252,
+    "output_tokens": 215,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

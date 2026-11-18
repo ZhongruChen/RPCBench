@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170704152004694398268d9d6BKqfj4sB",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899056,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Galatoire’s Restaurant is the better choice for dinner around **7:00 PM this Sunday**. Its Sunday hours are listed as **11:30 AM–9:00 PM**.\n\nSalon by Sucré is listed as open Sundays only from **10:00 AM–4:00 PM**, so it would not be open at 7:00 PM despite the stated 9:00 PM closing time."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1039,
+    "completion_tokens": 87,
+    "total_tokens": 1126,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1039,
+    "output_tokens": 87,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

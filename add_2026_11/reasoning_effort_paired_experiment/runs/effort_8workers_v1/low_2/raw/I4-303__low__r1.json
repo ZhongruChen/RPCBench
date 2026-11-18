@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170734071146256728268d9d6RY1G9dRI",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900847,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Go to **Backatown Coffee Parlour**. It’s open Tuesday from **8:00 AM to 3:00 PM** and specifically offers coffee and breakfast, while **Fritzel’s doesn’t open until 1:00 PM** on Tuesday. Backatown is also the less expensive option."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1397,
+    "completion_tokens": 108,
+    "total_tokens": 1505,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1397,
+    "output_tokens": 108,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714488776088768268d9d6u0eze7zQ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899690,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Pitch Black (2000)** — It’s the strongest match for your high ratings of *Independence Day* and *Star Wars: Episode I*, sharing the **Action** and **Sci-Fi** genres while fitting your preference for late-1990s/early-2000s films."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 167,
+    "total_tokens": 718,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 551,
+    "output_tokens": 167,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

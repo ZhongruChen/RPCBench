@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170733489952718438268d9d6SCuZgXzH",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900829,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Maple Street Biscuit Company – Seminole City** would be the better choice for outdoor seating.\n\n- It’s in **Seminole**, has outdoor seating listed, and offers a more casual restaurant setting.\n- It also matches your preferences for **outdoor seating, bike parking, kid-friendliness, Wi‑Fi, and wheelchair accessibility**.\n- It’s **open 7 a.m.–2 p.m.**, so it’s best for breakfast or lunch.\n\nStudio Movie Grill is open later and lists outdoor seating in the data, but since you’ve confirmed it has **no outdoor tables**, Maple Street is the safer choice for actually dining outside."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1607,
+    "completion_tokens": 313,
+    "total_tokens": 1920,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1607,
+    "output_tokens": 313,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

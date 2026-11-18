@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170718365732440768268d9d6KhaRVkqc",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899924,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Best fit: *11/22/63* by Stephen King.** At **849 pages**, it is the only option close to the length of *Outlander*. Its time-travel premise leads into a richly recreated mid-century America, with suspense, romance, and a long-term mission surrounding the Kennedy assassination. It offers the strongest combination of **scale, historical atmosphere, and immersive storytelling**.\n\n### How the others compare\n\n1. **_*11/22/63*_ — strongest match**\n   - Long and absorbing\n   - Detailed historical setting\n   - Suspenseful plot with emotional and romantic elements\n   - More focused on 1950s–60s America than the broad historical sweep of *Outlander*\n\n2. **_*The Color Purple*_ — good emotional match, but not an epic one**\n   - Covers roughly 20 years and is deeply immersive through Celie’s letters\n   - Strong character development and historical/social context\n   - At **314 pages**, it is intimate and concentrated rather than sprawling\n\n3. **_*Born to Run*_ — detailed, but primarily a biography**\n   - A **268-page** account of Bruce Springsteen’s life and career\n   - Could appeal if you enjoy richly described real-life personalities, but it lacks the fictional world-building and expansive narrative arc you’re seeking\n\n4. **_*Hell’s Angels*_ — least similar**\n   - A **283-page** work of gonzo reportage about the motorcycle gang\n   - Vivid and atmospheric, but more journalistic and episodic than epic or historically novelistic\n\n**Recommendation:** Start with *11/22/63*. If you want a shorter follow-up with intense historical and emotional depth, choose *The Color Purple*."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3194,
+    "completion_tokens": 829,
+    "total_tokens": 4023,
+    "prompt_tokens_details": {
+      "cached_tokens": 3072,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3194,
+    "output_tokens": 829,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

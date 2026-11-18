@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170802096034423378268d9d6uxI09jmA",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902537,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For heavy lifting, the **XMark FID XM-4419 is the better choice** based on the available specifications:\n\n- **XMark:** Rated for a **600 lb weight limit**, including your body weight and the weights being supported. It also has an alloy-steel frame and supports flat, incline, decline, and military-press positions.\n- **Weider Incline Bench:** Has an iron frame and a 5-year frame warranty, but the provided specifications do **not list a weight capacity**, making it difficult to confirm whether it can safely handle your combined weight and plates.\n\nBefore buying, calculate:\n\n**Your body weight + bar/plates + any load placed on the bench**\n\nKeep that total below the XMark’s 600 lb limit, and check the manufacturer’s manual for whether the limit applies to the combined load or has separate limits for the rack, bench, or attachments."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1231,
+    "completion_tokens": 259,
+    "total_tokens": 1490,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1231,
+    "output_tokens": 259,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

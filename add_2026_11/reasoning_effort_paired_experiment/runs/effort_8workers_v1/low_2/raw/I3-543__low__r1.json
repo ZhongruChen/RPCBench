@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170718196643918618268d9d6Hq1PpUy3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899907,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes, with a qualification. *The Bones of Plenty* fits your interest in history through its vivid portrayal of the Great Depression and the rural crisis of the 1920s–30s. It explores how drought, poverty, failed banks, and displacement affected ordinary farming families, giving the period a strong social and human dimension.\n\nHowever, it is a historical novel rather than a firsthand historical account like *Homage to Catalonia*. Also, the catalog information lists it at about **452 pages**, not 150, so it may not be the quick read you expect. If you’re open to fiction that brings a historical era to life, it looks like a promising choice; if you specifically want nonfiction history, *Changes in the Land* or *A Distant Mirror* would be more direct matches, though both are longer and more analytical."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1361,
+    "completion_tokens": 231,
+    "total_tokens": 1592,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1361,
+    "output_tokens": 231,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

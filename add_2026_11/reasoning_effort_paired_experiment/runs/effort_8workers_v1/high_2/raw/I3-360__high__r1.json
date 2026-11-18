@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170718495723367668268d9d6PewDsQbS",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899930,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "From the current list, there aren’t any other cardio or weightlifting products with a clearly stated high weight capacity:\n\n- **Concept2 RowErg** — Maximum weight recommendation: **500 lb**.\n- **Dark Iron Fitness Barbell Pad** — Listed weight limit: **400 lb**, not 800 lb based on the provided details.\n- **Everlast Double End Heavy Bag Anchor** — No load or weight capacity is specified, so it can’t be recommended for a particular user weight.\n- **Meister Hand Wrap Roller** — No weight-capacity rating; it’s a small manual accessory rather than load-bearing equipment.\n\nSo, the **Concept2 RowErg is the only other item with an explicitly high capacity**, while the Dark Iron pad is rated for 400 lb according to the listing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1447,
+    "completion_tokens": 339,
+    "total_tokens": 1786,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1447,
+    "output_tokens": 339,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

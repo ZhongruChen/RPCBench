@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170719147122094378268d9d6J5suP9hX",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899962,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**This Is The Moment A Senior Shelter Dog Knew He Was Safe** — a heartwarming good-news story about Jack, a senior shelter dog finding comfort and hope while awaiting adoption."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1267,
+    "completion_tokens": 157,
+    "total_tokens": 1424,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1267,
+    "output_tokens": 157,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

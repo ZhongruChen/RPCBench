@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170748109879913538268d9d6I9UE21v1",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901692,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **_Knife of Dreams_ (The Wheel of Time, #11)** by Robert Jordan.\n\n- **860 pages**\n- **Published in 2006**\n- Continues the stories of **Rand and Perrin**\n- Directly follows _Crossroads of Twilight_\n\nThe provided listing identifies the book and edition details, but it does not explicitly confirm the printed Seanchan Empire map in the front matter."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5947,
+    "completion_tokens": 606,
+    "total_tokens": 6553,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 5947,
+    "output_tokens": 606,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

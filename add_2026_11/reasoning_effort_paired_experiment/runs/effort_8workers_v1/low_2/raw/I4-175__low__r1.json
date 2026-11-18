@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170705349563984408268d9d6U4igXIwK",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899135,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Mr. An’s is the better match for a 10:00 PM Monday dinner:\n\n- **Mr. An’s Teppan Steak & Seafood Sushi Bar:** Open Monday **5:00–10:00 PM**, with **table service** and a **TV**.\n- **Pita Jungle:** Listed Monday as **12:00 AM–12:00 AM** and currently marked **closed**, so the claim that it’s open 24 hours isn’t supported by the available hours.\n\nAt exactly 10:00 PM, Mr. An’s may be closing, so arriving a little earlier would be safest."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1056,
+    "completion_tokens": 128,
+    "total_tokens": 1184,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1056,
+    "output_tokens": 128,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170651128351950178268d9d6WyQiceEM",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898274,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "A strictly delivery-only place wouldn’t allow walk-in takeout, so no candidate meets both requirements. The closest matches in West Chester are:\n\n- **Buddy’s Burgers Breasts & Fries** — delivery and takeout, price range $, bike parking, open until **9 PM or 3 AM depending on the day**.\n- **China King** — Chinese food, delivery and takeout, price range $, bike parking, open until **11 PM**.\n\nFor a quick pickup on your drive home, **China King** offers the later hours; **Buddy’s** is another inexpensive option."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 214,
+    "total_tokens": 1429,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1215,
+    "output_tokens": 214,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

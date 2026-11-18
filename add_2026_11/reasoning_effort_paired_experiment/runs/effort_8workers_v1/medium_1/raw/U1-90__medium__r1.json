@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170720128517383018268d9d6erBEGkfI",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900014,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Ilhan Omar blasts Pete King as an “Islamophobe” after he announces retirement: “Good riddance”**\n\nThis is a strong match for your interest in political news, covering a dispute between members of Congress and the 2020 election cycle."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1134,
+    "completion_tokens": 101,
+    "total_tokens": 1235,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1134,
+    "output_tokens": 101,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170655542565722708268d9d62GePO6cz",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898561,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **Stalwart 75-ST6016 Flip-Up Wall-Mount Bike Rack** is the closest match for your wall-storage need. It has:\n\n- Wall-mounted, fold-up design\n- EVA foam protection\n- Two shelves for accessories\n- 50 lb capacity\n- Lightweight construction\n- Strong average rating: **4.5/5 from 996 ratings**\n- Price: **$12.38**\n\nHowever, it is a garage/home storage rack—not a fully portable trail solution. For portability, the **LIVE4COOL Triangle Frame Bag** is a better fit, with a waterproof, abrasion-resistant design for carrying riding essentials, but it does not mount to a wall.\n\nSo, based on the available options, I’d choose the **Stalwart rack for home storage**, while noting that none of the listed products combines wall mounting with trail portability."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2351,
+    "completion_tokens": 284,
+    "total_tokens": 2635,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2351,
+    "output_tokens": 284,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

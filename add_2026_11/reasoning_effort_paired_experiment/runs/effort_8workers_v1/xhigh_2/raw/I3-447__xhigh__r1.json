@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170708083732311898268d9d64KxXUdvl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899290,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "نعم، أوصي بـ **أرض زيكولا**؛ فهي الأقرب إلى ذوقك من القائمة: رواية عربية في الفانتازيا والظواهر الخارقة، للكاتب **عمرو عبد الحميد**، ومتوسط تقييمها **3.87/5**. لكن ملاحظة مهمة: البيانات الحالية تسجلها **كتابًا ورقيًا، لا إلكترونيًا**، وعدد صفحاتها **432 صفحة**؛ أي أنها أطول من بعض قراءاتك المفضلة.\n\nوالاختيار المشابه الأقوى هو:\n\n- **أماريتا — عمرو عبد الحميد**: من **السلسلة نفسها** وبالتصنيف نفسه، فانتازيا/بارانورمال. عدد صفحاتها **327** ومتوسط تقييمها **4.02/5**، وهي أقصر من *أرض زيكولا*، لكنها أيضًا مسجلة كنسخة ورقية.\n\nلا توجد في القائمة الحالية عناوين فانتازيا/بارانورمال أخرى واضحة؛ أما **أرض الإله** و**إذاعة الأغاني** فمصنفان ضمن التاريخ والسيرة، لذلك لا أراهما مناسبين لطلبك."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3842,
+    "completion_tokens": 769,
+    "total_tokens": 4611,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3842,
+    "output_tokens": 769,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

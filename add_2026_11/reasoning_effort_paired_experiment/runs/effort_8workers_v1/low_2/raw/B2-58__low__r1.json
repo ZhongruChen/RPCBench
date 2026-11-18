@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658191570144638268d9d6n1EA5cdG",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898707,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **Coleman Classic 1-Burner Butane Stove** is the best match among these options, with the strongest rating (**4.7/5**) and by far the most reviews (**9,709**). It’s also the only listed item intended for camp cooking.\n\n**Important:** Do **not** use a butane stove inside a closed tent. It can cause carbon-monoxide poisoning and create a fire risk. Use it outdoors, away from tent fabric and with proper ventilation, following Coleman’s instructions."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1705,
+    "completion_tokens": 152,
+    "total_tokens": 1857,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1705,
+    "output_tokens": 152,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

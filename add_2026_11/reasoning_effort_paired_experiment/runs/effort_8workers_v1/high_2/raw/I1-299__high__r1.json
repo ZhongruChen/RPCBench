@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170704225222302078268d9d6s7ykyLdu",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899063,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Those goals conflict: **City of Bones** (2007) is Cassandra Clare’s first Shadowhunter novel and the place to start for the story’s original introduction and characters.\n\n**Lady Midnight** is a later starting point for a new trilogy, but it isn’t a standalone sequel: it follows events from *The Mortal Instruments* and works better if you know the earlier characters and world.\n\nSo, for the beginning, choose **City of Bones**. If you’d rather meet a new cast and are okay with some missing context, choose **Lady Midnight**—but it won’t give you the full backstory from the start."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2324,
+    "completion_tokens": 424,
+    "total_tokens": 2748,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2324,
+    "output_tokens": 424,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

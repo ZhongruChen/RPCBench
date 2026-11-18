@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170802374150825858268d9d6KCO6tS1E",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902558,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The Shed would be open at 11:30 PM this Friday—it’s listed as open Friday from 11:00 AM to 2:00 AM.\n\nBACON’s provided hours show Friday service ending at 2:00 PM, so it wouldn’t be open then, despite the midnight closing time you noticed. Based on the available hours, choose **The Shed** for your late-night bite."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1411,
+    "completion_tokens": 156,
+    "total_tokens": 1567,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1411,
+    "output_tokens": 156,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

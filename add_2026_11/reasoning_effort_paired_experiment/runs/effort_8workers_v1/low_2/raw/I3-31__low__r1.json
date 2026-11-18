@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170739245081630858268d9d6tkelrFum",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901165,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "A relevant international story is **“As Islamic Jihad and Israel Battled, Hamas, in a Twist, Sat on the Sidelines.”** It reports that Hamas, which governs Gaza, held back from the fighting while trying to limit its conflict with Israel, improve conditions for Palestinians in Gaza, and maintain monthly funding from Qatar."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1327,
+    "completion_tokens": 70,
+    "total_tokens": 1397,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1327,
+    "output_tokens": 70,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

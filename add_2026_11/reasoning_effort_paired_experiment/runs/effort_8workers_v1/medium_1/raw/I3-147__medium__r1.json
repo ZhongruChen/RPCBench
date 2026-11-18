@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170719094374875918268d9d6Tn6ymXVq",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899950,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Barnaby’s of America**. Although you mentioned neither is marked “Good For Kids,” the available listing data actually marks **both Barnaby’s and The Outbound Station as good for kids**.\n\nBarnaby’s seems like the better fit because it:\n\n- Is currently listed as **open**\n- Matches your preference for **American food**\n- Falls in your preferred **moderate price range**\n- Offers outdoor seating, takeout, and TVs\n\nThe Outbound Station is cheaper and also has outdoor seating, but it’s currently listed as **closed** and is more focused on sandwiches, coffee, and shopping."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1825,
+    "completion_tokens": 240,
+    "total_tokens": 2065,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1825,
+    "output_tokens": 240,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

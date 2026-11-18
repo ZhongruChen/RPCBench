@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714227706213388268d9d6lIt0aYMB",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899670,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **TOFL Softball and Baseball Glove Lace Kit** is the best match:\n\n- **Designed for:** Catcher’s gloves  \n- **Material:** Leather  \n- **Includes:** 6 leather laces and a lacing needle  \n- **Rating:** 4.6/5 from 429 ratings  \n- **Price:** $32.99  \n\nHowever, the available details **do not confirm a 5-year manufacturer’s replacement warranty**. I’d recommend verifying that warranty with TOFL or the seller before purchasing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2588,
+    "completion_tokens": 207,
+    "total_tokens": 2795,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2588,
+    "output_tokens": 207,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

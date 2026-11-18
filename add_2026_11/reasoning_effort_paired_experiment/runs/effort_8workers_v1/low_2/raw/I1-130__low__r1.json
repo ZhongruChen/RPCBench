@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170734417974544928268d9d6imku3iE0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900882,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No listed place is strictly delivery-only while also allowing walk-in pickup—that’s contradictory. However, these West Chester options offer both delivery and takeout and are currently open:\n\n- **Buddy’s Burgers Breasts & Fries** — burgers/fast food, price range 1, open until **3:00 AM Friday/Saturday** or **9:00 PM other days**.\n- **China King** — Chinese, price range 1, open until **11:00 PM**.\n\nFor a quick drive-by pickup, **Buddy’s** is the best fit if you want burgers; **China King** is a good alternative."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 195,
+    "total_tokens": 1410,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1215,
+    "output_tokens": 195,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

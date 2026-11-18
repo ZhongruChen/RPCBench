@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170736325471642588268d9d6icqyzDMY",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901000,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **مذكرات شارلي شابلن** by Charlie Chaplin and SlH HfZ.\n\n- **Format:** Paperback  \n- **Pages:** 473  \n- **Average rating:** 4.19/5  \n- **Language:** Arabic  \n\nIt’s the highest-rated qualifying book. I can’t directly modify your shelf here, but you can add it to your **Want to Read** shelf."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1166,
+    "completion_tokens": 224,
+    "total_tokens": 1390,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1166,
+    "output_tokens": 224,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

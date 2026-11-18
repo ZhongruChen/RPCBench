@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170741553858925188268d9d6qNAc9na8",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901315,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "At 6:00 PM on Sunday:\n\n- **Hodak’s:** Not open—it closes at **5:00 PM** on Sundays.\n- **Sugarfire Smokehouse:** Open until **9:00 PM**, so it’s the only one of the two available then. However, it’s listed as **not offering table service**, so it may be more counter-service/takeout than a traditional sit-down restaurant.\n\nIf table service is important, **Walnut Grill–Sunset Hills** is a better fit: it’s open Sunday until **9:00 PM**, offers table service, and has American options in the same price range."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1445,
+    "completion_tokens": 478,
+    "total_tokens": 1923,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1445,
+    "output_tokens": 478,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

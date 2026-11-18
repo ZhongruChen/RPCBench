@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117075942742463158268d9d6cPaenanX",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902382,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Recommendation: Coleman Classic 1-Burner Butane Stove**\n\nIt’s the only cooking-focused option and has the strongest feedback: **4.7/5 from 9,709 reviews**. It’s portable, has push-button ignition, temperature control, and a wind baffle.\n\n**Important:** Do **not** use any fuel-burning stove inside a closed tent because of fire and carbon-monoxide risks. Use it outdoors in a well-ventilated area away from the tent."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1705,
+    "completion_tokens": 256,
+    "total_tokens": 1961,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1705,
+    "output_tokens": 256,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

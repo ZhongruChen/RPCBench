@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117070350341848988268d9d6gbiuqGxi",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899032,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Judge includes law student's toddler during sweet swearing-in ceremony** — a feel-good news story about a judge welcoming a newly sworn-in attorney’s 1-year-old son into the ceremony."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1202,
+    "completion_tokens": 42,
+    "total_tokens": 1244,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1202,
+    "output_tokens": 42,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

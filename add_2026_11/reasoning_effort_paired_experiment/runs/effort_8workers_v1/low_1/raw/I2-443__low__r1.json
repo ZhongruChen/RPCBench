@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170702176001662448268d9d6RvwZgjF2",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898938,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Mountain House Scrambled Eggs with Bacon Pro-Pak Pouch**. It’s a convenient single-pouch breakfast with one serving, making it well suited for a quick camping meal. It has a **4.4/5 average rating from 598 reviews** and comes from the same Mountain House line as the meal you previously liked.\n\nAnother single-pouch option is the **Mountain House Breakfast Skillet**, which has a **4.6/5 average rating from 1,469 reviews**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1572,
+    "completion_tokens": 108,
+    "total_tokens": 1680,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1572,
+    "output_tokens": 108,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

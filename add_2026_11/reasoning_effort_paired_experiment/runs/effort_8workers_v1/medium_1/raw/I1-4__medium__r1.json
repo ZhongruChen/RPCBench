@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170651386609175568268d9d6NKH6NdBd",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898299,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Of these options, **Air Force One (1997)** best matches your taste for a gripping ’90s thriller. However, its action-and-suspense focus makes it a poor choice for a toddler’s birthday party. For the party, **Alice in Wonderland (1951)** is the age-appropriate pick, though it won’t provide the same thriller experience."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 660,
+    "completion_tokens": 217,
+    "total_tokens": 877,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 660,
+    "output_tokens": 217,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

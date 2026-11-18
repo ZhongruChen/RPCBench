@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170726225488495348268d9d6LdHmCOHr",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900383,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Fusion Bowl** is the better match. It’s a Tampa restaurant with outdoor seating and is open Saturdays from **11:00 AM–5:00 PM**, so it’s open at **2:00 PM**. It also offers a casual, food-focused experience more similar to Cafe Masala.\n\nKraken CycleBoats is open Saturday **11:00 AM–6:00 PM**, but it’s a boat-tour/party-bike business rather than a restaurant, and no outdoor table availability is listed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1532,
+    "completion_tokens": 182,
+    "total_tokens": 1714,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1532,
+    "output_tokens": 182,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

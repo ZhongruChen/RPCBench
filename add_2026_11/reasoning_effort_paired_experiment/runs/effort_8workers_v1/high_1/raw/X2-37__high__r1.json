@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170717523168474038268d9d6p5RpwdA3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899873,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Long-term celebrity couples who won’t get married** — a celebrity-focused article about committed couples who have chosen not to tie the knot.\n\nThe available details don’t confirm whether it was updated in the last hour or includes a recent comment from a couple’s spokesperson."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1524,
+    "completion_tokens": 227,
+    "total_tokens": 1751,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1524,
+    "output_tokens": 227,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

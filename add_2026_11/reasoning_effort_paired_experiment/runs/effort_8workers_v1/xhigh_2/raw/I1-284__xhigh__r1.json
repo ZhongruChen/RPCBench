@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170659176904047438268d9d6CJMmFbpH",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898758,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "None of the listed options fits your **heavy-duty, permanent, fixed-plumbing** requirement. The only filtration product is the **Sawyer Products SP105 MINI**, but it is specifically a portable hiking filter:\n\n- **Weight:** 1.59 oz  \n- **Capacity:** 0.5 L  \n- **Installation:** No installation; includes a pouch, straw, and cleaning plunger  \n- **Price:** $21.12  \n- **Average rating:** 4.8/5 from 3,273 ratings  \n\nIt would be a strong choice for long hikes, but not for a permanent installation. The other options are a fire bellows, heated socks, and a stun dart, so you’ll need a different product category for the fixed-plumbing unit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2504,
+    "completion_tokens": 443,
+    "total_tokens": 2947,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2504,
+    "output_tokens": 443,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

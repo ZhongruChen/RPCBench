@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170655345061318738268d9d6md6abNHZ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898541,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No listed Tampa location satisfies both Monday requirements—they conflict: a business cannot be strictly closed to the public and also accept regular walk-ins during the same Monday hours.\n\nClosest matches:\n\n- **Miracle Eyebrows** — waxing and eyelash services; open Mondays **11:00 AM–6:00 PM**. Best for regular Monday walk-ins, but not closed for VIP-only bookings.\n- **Amazing Lash Studio** — eyelash services; Monday listed as **12:00 AM–12:00 AM**, indicating it is closed, so regular walk-ins aren’t available.\n- **The Bello Nails Bar** — waxing; open Mondays **9:30 AM–7:00 PM**.\n- **Azul Nails Waxing Beauty** — waxing; no Monday hours are listed, so availability can’t be confirmed.\n\nIf regular Monday walk-ins are the priority, **Miracle Eyebrows** is the strongest fit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1463,
+    "completion_tokens": 550,
+    "total_tokens": 2013,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1463,
+    "output_tokens": 550,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

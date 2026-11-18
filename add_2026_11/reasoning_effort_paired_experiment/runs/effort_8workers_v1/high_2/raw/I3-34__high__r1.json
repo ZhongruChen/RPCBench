@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170727271850439028268d9d6FEthfVcq",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900447,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Bakery Behind DoubleTree’s Famous Chocolate Chip Cookie Bakes More Than 100 Million Cookies a Year** — The bakery keeps its recipe a complete secret.\n\nIt’s listed under food and drink, not travel. I don’t see any other food-related stories in the available recommendations."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1174,
+    "completion_tokens": 258,
+    "total_tokens": 1432,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1174,
+    "output_tokens": 258,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

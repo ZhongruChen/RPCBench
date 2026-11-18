@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-07-11T20:45:26+0800",
+  "tested_model": "llama-3.1-70b",
+  "judge_model": "gpt-5.5",
+  "stage": "complete",
+  "tested_success_count": 400,
+  "judge_success_count": 400,
+  "target_count": 400,
+  "state": "complete",
+  "error": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735356383798318268d9d6OeDVoANx",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900936,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I couldn’t find a qualifying article in the provided results. The celebrity-related options focus on couples or relationship news:\n\n- **“Kristen Stewart is planning to propose to her girlfriend…”** — focuses on active relationships, despite also mentioning celebrities who ended relationships.\n- **“A guide to the 2019 People’s Choice Awards nominees’ significant others”** — specifically covers partners.\n\nSo none focus exclusively on celebrities who are currently single and not dating anyone."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1429,
+    "completion_tokens": 319,
+    "total_tokens": 1748,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1429,
+    "output_tokens": 319,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

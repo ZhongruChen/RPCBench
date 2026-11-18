@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170725169565351988268d9d6qBiLID83",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900317,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**She’s the One** is the better choice. It’s a **1996 comedy/romance**, aligning much more closely with *The Brothers McMullen* and *American Beauty*, whereas *The Skulls* is a **2000 thriller**.  \n\nThe available information doesn’t list runtimes, so I can’t verify the under-100-minute requirement from the provided context."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 495,
+    "total_tokens": 1183,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 688,
+    "output_tokens": 495,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170742434970078768268d9d6Kjw7nlDM",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901364,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For heavy lifting, the **XMark FID XM-4419 is the better choice** based on the available specifications:\n\n- **XMark:** Rated for up to **600 lb total**, including your body weight and the weights you’re lifting.\n- **Weider:** Its weight capacity is **not listed**, so there’s no reliable way to confirm it can safely support your combined load.\n- **Construction:** XMark has an alloy-steel frame and weighs **82 lb**, compared with the Weider’s 33 lb, suggesting a more substantial bench for heavy use.\n- **Versatility:** XMark supports flat, incline, decline, military-press, preacher-curl, and leg-extension positions.\n\nChoose the XMark if your **body weight + plates will remain below 600 lb**. I would avoid relying on the Weider for heavy lifting unless its manufacturer documentation confirms an adequate weight rating."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1231,
+    "completion_tokens": 328,
+    "total_tokens": 1559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1231,
+    "output_tokens": 328,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

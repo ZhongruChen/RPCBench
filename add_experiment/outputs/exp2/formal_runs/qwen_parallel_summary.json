@@ -1,0 +1,19 @@
+{
+  "finished_at": "2026-07-11T20:26:30+0800",
+  "results": [
+    {
+      "model": "qwen3.5-plus",
+      "version": "v2",
+      "tested": 400,
+      "state": "clean_complete_pending_judge",
+      "errors": []
+    },
+    {
+      "model": "qwen3.5-397b-a17b",
+      "version": "v2",
+      "tested": 400,
+      "state": "clean_complete_pending_judge",
+      "errors": []
+    }
+  ]
+}

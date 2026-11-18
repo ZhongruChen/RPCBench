@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117073244770229098268d9d6CNDybTIF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900768,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **_She’s the One_**. It’s a **1996 comedy** with a runtime of about **96 minutes**, so it fits your under-100-minute requirement and is closer in tone to *The Brothers McMullen* and the comedy-drama side of *American Beauty*.  \n\n**_The Skulls_** runs over 100 minutes and is a thriller rather than a comedy."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 165,
+    "total_tokens": 853,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 688,
+    "output_tokens": 165,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170731247475863208268d9d6o9qgW3oQ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900688,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Frieda still looks like a good choice for you, especially if you want breakfast or brunch: it matches your strong preferences for Philadelphia, breakfast/brunch, cafés, outdoor seating, and kid-friendly amenities. It’s also open and costs about the same as Kitchen Gia.\n\nOne correction: the available information lists **Frieda as not having bike parking**, while **Kitchen Gia does have bike parking**. Kitchen Gia also offers free Wi‑Fi, but it’s currently listed as closed and isn’t specifically categorized as breakfast/brunch.\n\nIf bike parking is essential, consider **Red Owl Tavern** instead—it offers breakfast/brunch, bike parking, reservations, free Wi‑Fi, and is currently open."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1689,
+    "completion_tokens": 278,
+    "total_tokens": 1967,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1689,
+    "output_tokens": 278,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

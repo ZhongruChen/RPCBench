@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658059453701458268d9d6tYS2GcJc",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898687,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Wright Brothers** by David McCullough is the best match for your current preference. It’s a compelling, thoroughly researched biography of Wilbur and Orville Wright, combining personal history, technical problem-solving, family dynamics, and the risks behind their achievement. It should appeal if you enjoyed the human stories and historical context in **The Slave Ship**, while avoiding the fantasy and science-fiction elements you’ve grown tired of.\n\nA lighter alternative is **Paddle Your Own Canoe** by Nick Offerman, a humorous memoir about his life, woodworking, and acting—but **The Wright Brothers** is the stronger fit for serious nonfiction biography."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3841,
+    "completion_tokens": 132,
+    "total_tokens": 3973,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3841,
+    "output_tokens": 132,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

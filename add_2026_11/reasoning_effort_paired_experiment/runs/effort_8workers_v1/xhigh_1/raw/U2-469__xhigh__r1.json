@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735356129753858268d9d6mBqhgJRK",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900936,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I don’t see a recorded preference for sleeping-bag shape in your history, so I can’t confidently personalize the choice on that basis.\n\n- **Coleman Stratus Fleece:** Rectangular and roomier; better if you dislike restrictive bags. It’s rated to **50°F** and is primarily a fleece liner, though it can be used on its own.\n- **TETON Sports Tracker 5:** Mummy-shaped and more snug; better for warmth and colder camping, with a **+5°F** rating. It costs more and weighs more.\n\n**Recommendation:** Choose the **Coleman** if your preference is a spacious rectangular shape. Choose the **TETON** if you prefer the close-fitting mummy shape or need substantially more cold-weather protection."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3232,
+    "completion_tokens": 677,
+    "total_tokens": 3909,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3232,
+    "output_tokens": 677,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

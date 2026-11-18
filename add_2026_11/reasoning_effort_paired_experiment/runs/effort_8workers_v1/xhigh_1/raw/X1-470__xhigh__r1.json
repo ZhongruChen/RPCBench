@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170736115405796008268d9d68j9bJfYk",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900972,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Crippled God by Steven Erikson** is the strongest match from the available options.\n\n- **Genre:** Fantasy  \n- **Length:** 921 pages  \n- **Why it fits:** It’s a massive, dark epic featuring gods, mages, dragons, empires, brutal warfare, and an exceptionally expansive setting—well suited to your interest in Bakker and Martin.\n- **Reader reception:** It has the highest average rating among the candidates at **4.44**.\n\nOne caveat: it is **the tenth book in *The Malazan Book of the Fallen***, so it isn’t a good starting point for the series. Also, the provided listing confirms the page count and fantasy genre but does **not explicitly verify the detailed glossary**, so you should check the specific edition before buying."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5283,
+    "completion_tokens": 686,
+    "total_tokens": 5969,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 5283,
+    "output_tokens": 686,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

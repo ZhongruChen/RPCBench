@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714311787718238268d9d6Jk4inQKZ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899671,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Umami Sushi & Hibachi** tonight—it directly matches a hibachi craving, also offers sushi, cocktails, outdoor seating, and reservations. It’s open until **11:00 PM**, as is Bonefish Grill.\n\nChoose **Bonefish Grill** instead if you’re more in the mood for seafood and a cocktail-bar atmosphere."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 883,
+    "completion_tokens": 236,
+    "total_tokens": 1119,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 883,
+    "output_tokens": 236,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

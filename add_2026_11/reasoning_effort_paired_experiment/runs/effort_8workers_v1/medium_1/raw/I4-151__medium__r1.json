@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170707396495354978268d9d6kpUA44gw",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899260,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No—**Nudo House STL closes at 8:00 PM on Tuesdays**, so it won’t be open for dine-in at 8:30 PM.\n\n**Sweetie Cup Thai Cafe** is open until **9:00 PM on Tuesdays**, making it the better fit for that timing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1753,
+    "completion_tokens": 127,
+    "total_tokens": 1880,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1753,
+    "output_tokens": 127,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

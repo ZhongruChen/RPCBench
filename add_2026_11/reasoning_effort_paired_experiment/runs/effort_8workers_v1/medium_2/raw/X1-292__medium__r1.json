@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170748518232312738268d9d6YtP57IC1",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901733,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Tacos Apson fits the outdoor-seating and Tuesday-until-10 PM criteria. I don’t see evidence in the options that it has a drive-thru designed for high-clearance vehicles, though, so I can’t confirm that it meets your full request."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1528,
+    "completion_tokens": 58,
+    "total_tokens": 1586,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1528,
+    "output_tokens": 58,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

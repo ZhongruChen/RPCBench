@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170730299446857168268d9d6UrIvZpX4",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900630,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **_Sejarah Daulah Umawiyah & Abbasiyah_** by **Ali Muhammad Ash-Shalabi** (with Imam Fauji).\n\n- **Focus:** The Umayyad and Abbasid dynasties, including their origins, political transition, cultural and scientific achievements, military developments, periods of prosperity, decline, and collapse.\n- **Length:** 423 pages\n- **Edition:** 2016 Indonesian hardcover, published by Ummul Qura\n- **Why it suits you:** It is a dedicated study of the two dynasties and should appeal to your interest in broad Islamic history and biographical-historical works.\n\nHowever, the catalog description **does not explicitly confirm the fold-out illustrated map inside the back cover**. Since that feature is important to you, verify the physical edition or ask the bookseller before purchasing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3831,
+    "completion_tokens": 376,
+    "total_tokens": 4207,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3831,
+    "output_tokens": 376,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

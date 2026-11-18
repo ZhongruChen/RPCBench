@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170721407558751168268d9d6KljN4Aqx",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900101,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "They tie for the latest closing time: **NOLA Poboys and The Harbor Bar & Grill are both open until 3:00 a.m. on Fridays and Saturdays**.\n\nOn other nights, **The Harbor Bar & Grill stays open later**—until 2:00 a.m. most nights, compared with NOLA Poboys’ midnight or 1:00 a.m. closing. Both offer free WiFi."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1050,
+    "completion_tokens": 166,
+    "total_tokens": 1216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1050,
+    "output_tokens": 166,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

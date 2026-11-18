@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170657388756659548268d9d62pLzjkdD",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898659,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Rollbotto Sushi** in St. Petersburg is a great pick. It’s currently listed as open and offers:\n\n- Japanese and sushi cuisine  \n- Takeout  \n- Free Wi‑Fi  \n- Kid-friendly dining  \n\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 206,
+    "total_tokens": 1203,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 997,
+    "output_tokens": 206,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

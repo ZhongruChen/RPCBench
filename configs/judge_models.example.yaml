@@ -1,0 +1,49 @@
+{
+  "judges": [
+    {
+      "judge_id": "judge_1",
+      "display_name": "Judge 1 (OpenAI)",
+      "chat_completions_url": "https://api.openai.com/v1",
+      "model_name": "gpt-5.5",
+      "api_key": "sk-...",
+      "api_key_header_name": "Authorization",
+      "api_key_prefix": "Bearer ",
+      "temperature": 0.0,
+      "max_tokens": 8000,
+      "timeout_seconds": 180,
+      "max_retries": 3,
+      "retry_backoff_seconds": 3.0,
+      "request_interval_seconds": 0.0
+    },
+    {
+      "judge_id": "judge_2",
+      "display_name": "Judge 2 (Anthropic)",
+      "chat_completions_url": "https://YOUR_OPENAI_COMPATIBLE_CLAUDE_ENDPOINT/v1/chat/completions",
+      "model_name": "claude-sonnet-4-6",
+      "api_key": "sk-ant-...",
+      "api_key_header_name": "Authorization",
+      "api_key_prefix": "Bearer ",
+      "temperature": 0.0,
+      "max_tokens": 8000,
+      "timeout_seconds": 180,
+      "max_retries": 3,
+      "retry_backoff_seconds": 3.0,
+      "request_interval_seconds": 0.0
+    },
+    {
+      "judge_id": "judge_3",
+      "display_name": "Judge 3 (Gemini)",
+      "chat_completions_url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+      "model_name": "gemini-3.1-pro-preview",
+      "api_key": "AIzaSy...",
+      "api_key_header_name": "Authorization",
+      "api_key_prefix": "Bearer ",
+      "temperature": 0.0,
+      "max_tokens": 8000,
+      "timeout_seconds": 180,
+      "max_retries": 3,
+      "retry_backoff_seconds": 3.0,
+      "request_interval_seconds": 0.0
+    }
+  ]
+}

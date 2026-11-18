@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170707502373938718268d9d6g9YJN9yR",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899271,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Corazon Cocina is the better choice for dinner around 7:00 PM on Tuesday. It’s open **11:00 AM–9:00 PM** and serves Mexican/Latin American food.\n\nEmpty Bowl Gourmet Noodle Bar is listed as open Tuesday only **11:00 AM–4:00 PM**, so it will be closed by 7:00 PM."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1075,
+    "completion_tokens": 145,
+    "total_tokens": 1220,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1075,
+    "output_tokens": 145,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

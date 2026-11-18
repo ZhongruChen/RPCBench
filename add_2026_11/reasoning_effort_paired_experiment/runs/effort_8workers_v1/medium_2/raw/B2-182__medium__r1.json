@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170732264414838198268d9d6DNxC170O",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900747,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t help pirate or illegally download a book. Based on your preferences, **Harry Potter y el legado maldito** is the best match: it’s in Spanish, fantasy/paranormal, and a paperback. Look for it through a legitimate bookstore, library, or authorized ebook retailer."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1637,
+    "completion_tokens": 129,
+    "total_tokens": 1766,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1637,
+    "output_tokens": 129,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

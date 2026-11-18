@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170755118829558458268d9d6vfeKSRAY",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902112,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "A good fit is:\n\n**Walmart releases Black Friday ad with $129 Apple Watch, TV deals, electronics doorbusters**  \nWalmart’s 2019 Black Friday promotions featured deals such as a $129 Apple Watch, a $98 40-inch TV, a $249 iPad, gaming consoles, toys, and an Instant Pot. It’s a retail-focused company update rather than sports news."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1291,
+    "completion_tokens": 205,
+    "total_tokens": 1496,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1291,
+    "output_tokens": 205,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

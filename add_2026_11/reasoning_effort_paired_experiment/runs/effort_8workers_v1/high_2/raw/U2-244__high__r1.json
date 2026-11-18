@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170657172951533088268d9d624LTBHbt",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898638,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d pick **“Abandoned ‘unicorn’ puppy has a tail on its head”** — **Category: video**. It sounds like the most entertaining choice for killing time."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 801,
+    "completion_tokens": 137,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 801,
+    "output_tokens": 137,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

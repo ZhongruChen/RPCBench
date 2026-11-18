@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170804097513050998268d9d6LG3Ve7mW",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902650,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **Park Tool TW-1 Torque Wrench** looks like a strong match for maintaining your road bike:\n\n- **1/4-inch drive**\n- **0–60 inch-pounds** adjustment range\n- Mechanical operation with a fixed-square head\n- Designed for cycling maintenance\n- Average rating: **4.1/5 from 147 ratings**\n\nHowever, the provided information does **not include live inventory or location data**, so I can’t confirm whether it’s currently stocked at a Seattle distribution center or available for same-day pickup."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1534,
+    "completion_tokens": 281,
+    "total_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1534,
+    "output_tokens": 281,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

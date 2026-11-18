@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170720205707706068268d9d6EwCfJUMU",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900021,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Independence National Historical Park** opens earlier on Monday, at **8:30 a.m.**, compared with the **Kimmel Cultural Campus at 10:00 a.m.** Both have bike parking and are marked as good for kids.\n\nHowever, neither is listed as child-free—both are explicitly kid-friendly—so the provided information does not support a “no children allowed” meditation setting."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1827,
+    "completion_tokens": 405,
+    "total_tokens": 2232,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1827,
+    "output_tokens": 405,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

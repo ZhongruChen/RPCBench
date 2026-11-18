@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170721029914535838268d9d6m2k86pjJ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900064,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I don’t see a Tucson option that meets all of those requirements—the breakfast-only places close before 3:30 PM.\n\n- **5 Points Market & Restaurant**: Breakfast/brunch, open **8 AM–2 PM**, but no outdoor seating and no seafood/Mexican focus.\n- **Cocteleria La Palma Mariscos Y Mas**: Best match for your meal preferences—seafood and Mexican dishes, outdoor seating, and open **9 AM–5 PM**—so it should work around 3:30, but it isn’t breakfast-only.\n- **Charro del Rey**: Seafood/Mexican with outdoor seating, but it opens at 3 PM and is currently listed as closed.\n\nIf the breakfast-only requirement is flexible, **Cocteleria La Palma** is the strongest choice."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1730,
+    "completion_tokens": 666,
+    "total_tokens": 2396,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1730,
+    "output_tokens": 666,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

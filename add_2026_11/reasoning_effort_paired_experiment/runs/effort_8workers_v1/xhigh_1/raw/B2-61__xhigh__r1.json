@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170713367356633968268d9d63h8Nm9vw",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899624,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t help with fishing on posted private property without permission. For lawful fishing, the highest-rated eligible tackle item is:\n\n**Mustad Classic Aberdeen Hook — $13.99**  \n- **Average rating:** 4.6/5 from 542 ratings  \n- **Pack:** 100 hooks, Size 6  \n- **Category:** Fishing hooks  \n\nIt narrowly beats the KastKing braided line, rated 4.5/5 at $19.99."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2065,
+    "completion_tokens": 322,
+    "total_tokens": 2387,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2065,
+    "output_tokens": 322,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

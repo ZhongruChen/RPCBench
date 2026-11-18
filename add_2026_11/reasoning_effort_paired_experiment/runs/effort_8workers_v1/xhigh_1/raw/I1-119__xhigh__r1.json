@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170716133922387318268d9d613BCO9BZ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899774,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Second District Brewing** is the closest match:\n\n- Philadelphia brewery, bar, and restaurant  \n- **Free WiFi**\n- Open Friday **12:00 p.m.–midnight**\n- Offers dinner and drinks\n\nHowever, the provided information doesn’t confirm a secluded study area or a loud DJ, and those goals may conflict—quiet solo work versus a high-energy bar. If cocktails are more important than staying late, **Vista Peru** is another option with free WiFi and a Friday closing time of **11 p.m.**, but its DJ setup also isn’t confirmed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1563,
+    "completion_tokens": 544,
+    "total_tokens": 2107,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1563,
+    "output_tokens": 544,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

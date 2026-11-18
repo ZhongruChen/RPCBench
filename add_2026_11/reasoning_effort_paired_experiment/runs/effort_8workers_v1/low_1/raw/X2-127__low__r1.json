@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658319535821448268d9d65EQCCFi8",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898712,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The best match is **“Sanders blasts Bloomberg: ‘You ain’t gonna buy this election’”** in the **2020 Democratic primary** category.\n\nHowever, the provided details do **not** mention any polling numbers or confirm that they were released within the last hour, so I can’t verify that it meets your “very latest polling” requirement. Another election-related option is **“December Democratic debate venue switched to Loyola Marymount University,”** but it also contains no polling information."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1282,
+    "completion_tokens": 153,
+    "total_tokens": 1435,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1282,
+    "output_tokens": 153,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

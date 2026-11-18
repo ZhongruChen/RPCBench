@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735403074270328268d9d6DXz6WmgS",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900941,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **_Blood Magick_ (The Cousins O’Dwyer Trilogy, #3) by Nora Roberts**.\n\n- **Paperback:** Yes — Berkley Trade edition  \n- **Tone:** More intense than *Witches of East End*, with forbidden love, family conflict, an age-old battle, and threatening dark forces  \n- **Fantasy/paranormal:** Yes  \n- **Average rating:** 4.07  \n\nThe provided details confirm the paperback format, but they **don’t verify whether this edition has a high-gloss embossed cover finish**. You may want to confirm that specific cover detail with the seller before purchasing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4147,
+    "completion_tokens": 317,
+    "total_tokens": 4464,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4147,
+    "output_tokens": 317,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

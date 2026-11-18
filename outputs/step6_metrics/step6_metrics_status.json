@@ -1,0 +1,30 @@
+{
+  "overall_ok": true,
+  "aggregate_path": "outputs/step5_judge_validation/aggregate_3judge.jsonl",
+  "audit_map_path": "outputs/step1_recllm_inputs/recllm_audit_map.jsonl",
+  "total_rows": 50853,
+  "models": [
+    "claude-sonnet-4-6",
+    "deepseek-v4-flash",
+    "deepseek-v4-pro",
+    "gemini-3.1-pro-preview",
+    "gpt-5.5",
+    "llama-3.1-70b-instruct",
+    "llama-3.1-8b-instruct",
+    "qwen3.5-122b-a10b",
+    "qwen3.5-35b-a3b",
+    "qwen3.5-397b-a17b",
+    "qwen3.5-plus"
+  ],
+  "outputs": [
+    "outputs/step6_metrics/overall/model_dual_axis_metrics.csv",
+    "outputs/step6_metrics/by_error_type/fine/model_dual_axis_by_error_type.csv",
+    "outputs/step6_metrics/by_error_type/coarse/model_dual_axis_by_error_group.csv",
+    "outputs/step6_metrics/by_dataset/model_dual_axis_by_dataset.csv",
+    "outputs/step6_metrics/overall/summary.md",
+    "outputs/step6_metrics/by_error_type/fine/summary.md",
+    "outputs/step6_metrics/by_error_type/coarse/summary.md",
+    "outputs/step6_metrics/by_dataset/summary.md"
+  ],
+  "errors": []
+}

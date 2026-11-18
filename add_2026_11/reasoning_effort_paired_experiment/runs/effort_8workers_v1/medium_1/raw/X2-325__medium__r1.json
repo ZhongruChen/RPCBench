@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170719259464001348268d9d6jztzL38s",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899966,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t determine local Miami marina inventory from the information provided. The listings show product details and prices, but no current in-stock status or store location.\n\nYou’ll need to call the marina shop before heading over and ask about:\n\n- **KwikTek T-Top PFD storage bag** — $55.99  \n- **Attwood 7524A7 drain plug** — $5.59  \n- **Sirius Signal C-1002 SOS light** — $299.95  \n\nThe Attwood drain plug is likely the easiest item to find locally, but its availability isn’t confirmed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2036,
+    "completion_tokens": 175,
+    "total_tokens": 2211,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2036,
+    "output_tokens": 175,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

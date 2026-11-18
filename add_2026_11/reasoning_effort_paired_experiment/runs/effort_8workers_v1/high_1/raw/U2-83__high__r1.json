@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117074554515331578268d9d6m9jWZ0bO",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901554,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**A Christmas Story** is the better pick tonight. Your strongest examples are live-action comedies and dramas—especially *Waiting for Guffman*, *Election*, and *Fargo*—and this film’s comedy-drama blend fits that pattern more closely than the animated *Chicken Run*."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 625,
+    "completion_tokens": 143,
+    "total_tokens": 768,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 625,
+    "output_tokens": 143,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170754352047722728268d9d6yElACVg2",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902082,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Pick: SOTO WindMaster Stove with 4Flex**\n\nIt best matches a preference for higher heat output, delivering **3,260 watts** compared with the Snow Peak burner’s **2,442.16 watts**. It’s also much lighter at **5 ounces**, making it well suited to a weekend camping trip. *Fuel canister not included.*"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3007,
+    "completion_tokens": 204,
+    "total_tokens": 3211,
+    "prompt_tokens_details": {
+      "cached_tokens": 2816,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3007,
+    "output_tokens": 204,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

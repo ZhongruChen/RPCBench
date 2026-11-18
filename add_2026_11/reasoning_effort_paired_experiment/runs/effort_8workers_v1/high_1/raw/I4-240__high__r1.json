@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170732171620445658268d9d6rcAvb2JV",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900738,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Bulla Gastrobar** would be the better choice for a late-night meal. It’s open this Saturday until **11:00 PM**, offers **table service and reservations**, and serves tapas/small plates and Spanish-Mediterranean food.\n\n**The Blind Tiger Cafe - SOHO** closes at **7:00 PM on Saturday**, so it won’t work for dinner that late. Bulla closes right at 11, so consider arriving earlier if you need a full meal."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1198,
+    "completion_tokens": 180,
+    "total_tokens": 1378,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1198,
+    "output_tokens": 180,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

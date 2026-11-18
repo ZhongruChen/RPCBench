@@ -1,0 +1,1987 @@
+{
+  "prepared_at": "2026-05-20T19:09:56",
+  "mode": "full",
+  "config_count": 330,
+  "rows": [
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "U1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U1/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "U2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/U2/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I1/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I2/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I3",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I3/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "I4",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/I4/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "X1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X1/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "X2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/X2/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "B1",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B1/judge_3/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gpt-5.5",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gpt-5.5",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gpt-5.5",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/gpt-5.5/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "claude-sonnet-4-6",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/claude-sonnet-4-6/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "gemini-3.1-pro-preview",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/gemini-3.1-pro-preview/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-pro",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/deepseek-v4-pro/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "deepseek-v4-flash",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/deepseek-v4-flash/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-plus",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/qwen3.5-plus/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/qwen3.5-397b-a17b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-122b-a10b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/qwen3.5-122b-a10b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "qwen3.5-35b-a3b",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/qwen3.5-35b-a3b/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/llama-3.1-8b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_1",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_1/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_2",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_2/llama-3.1-70b-instruct/api_config.json"
+    },
+    {
+      "judge_id": "judge_3",
+      "tested_model": "llama-3.1-70b-instruct",
+      "error_type": "B2",
+      "combo_config_path": "outputs/step3_judge/config_matrix/full/B2/judge_3/llama-3.1-70b-instruct/api_config.json"
+    }
+  ]
+}

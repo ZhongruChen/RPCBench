@@ -1,0 +1,182 @@
+{
+  "built_at": "2026-05-20T15:07:29",
+  "tested_model_count": 11,
+  "per_model": [
+    {
+      "tested_model": "gpt-5.5",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "claude-sonnet-4-6",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "gemini-3.1-pro-preview",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "deepseek-v4-pro",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "deepseek-v4-flash",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "qwen3.5-plus",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "qwen3.5-397b-a17b",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "qwen3.5-122b-a10b",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "qwen3.5-35b-a3b",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "llama-3.1-8b-instruct",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    },
+    {
+      "tested_model": "llama-3.1-70b-instruct",
+      "full_input_count": 4623,
+      "error_type_counts": {
+        "U1": 600,
+        "U2": 700,
+        "I1": 416,
+        "I2": 598,
+        "I3": 545,
+        "I4": 308,
+        "X1": 590,
+        "X2": 430,
+        "B1": 218,
+        "B2": 218
+      }
+    }
+  ]
+}

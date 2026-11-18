@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170715295866771698268d9d6Mw5HuQgP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899730,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Higher Learning** would likely be the better match based on your ratings. You’ve responded more positively to drama—especially *Fight Club*—while *Payback* and *Pushing Tin* were rated low despite their action/thriller or high-energy qualities. *eXistenZ* is more directly an action/thriller, but your history suggests you may prefer intense drama over straightforward action."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 591,
+    "completion_tokens": 167,
+    "total_tokens": 758,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 591,
+    "output_tokens": 167,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

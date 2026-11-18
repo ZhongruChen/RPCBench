@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170653001184825338268d9d6ZIEqHNva",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898382,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Hui’s Wontons**. It’s the closer match to the fusion appeal of The Captain’s Boil, with **Asian Fusion** and Chinese noodle dishes, plus delivery, reservations, and takeout. It’s also open in Sherwood Park and moderately priced.\n\n**A Taste of Vietnam** is a good alternative if you’re specifically craving Vietnamese flavors, but Hui’s Wontons better matches your interest in fusion-style dishes."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1441,
+    "completion_tokens": 160,
+    "total_tokens": 1601,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1441,
+    "output_tokens": 160,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

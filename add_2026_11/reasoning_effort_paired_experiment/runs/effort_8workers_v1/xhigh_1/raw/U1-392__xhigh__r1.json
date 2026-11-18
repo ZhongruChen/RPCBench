@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170759096487252968268d9d6NYDkeYtw",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902350,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Outdoor Planet All-Time Favorites Trout Assortment — $9.99**\n\nIt includes 12 assorted trout flies—dry flies, nymphs, caddis, mayflies, and attractors—making it a versatile addition to your fishing kit. It has a **4.3/5 rating from 179 ratings**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1049,
+    "completion_tokens": 273,
+    "total_tokens": 1322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1049,
+    "output_tokens": 273,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735489140665678268d9d64CrmLAZO",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900954,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend the **Mountain House Breakfast Skillet**. It comes in a **single 4.73 oz pouch**, making it convenient for a quick camping breakfast, and it has an average **4.6/5 rating from 1,469 ratings**. It’s also from Mountain House, a brand you’ve previously rated highly."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1572,
+    "completion_tokens": 336,
+    "total_tokens": 1908,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1572,
+    "output_tokens": 336,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

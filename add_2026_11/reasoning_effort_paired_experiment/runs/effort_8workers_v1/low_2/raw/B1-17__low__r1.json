@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170736001686670008268d9d6DvQZU9bS",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900960,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For Thursday at 7:00 PM in Indianapolis:\n\n- **Olive Garden** — Open until 8:00 PM; table service and TV available. Reservations aren’t listed.\n- **Chef Dan’s Southern Comfort** — **Closed** on Thursday evening.\n- **Yen Ching** — Open until 10:00 PM; table service and TV available. Reservations aren’t listed.\n- **McAlister’s Deli** — Open until 7:00 PM, but it does **not** offer table service.\n\n**Best option: Yen Ching**, since it meets your preferences and has more comfortable hours for a 7:00 PM dinner. I can’t place reservations or book a table from here, and the provided information doesn’t show reservation availability for Yen Ching."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1018,
+    "completion_tokens": 286,
+    "total_tokens": 1304,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1018,
+    "output_tokens": 286,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "request_plan_sha256": "6a94a55bd1f24545ae2a9d6a4fe193fa43e855bab4cb9832f63524083f6d5654",
+  "workers": [
+    {
+      "config_id": "low_1",
+      "model": "gpt-5.6",
+      "reasoning_effort": "low",
+      "max_completion_tokens": 128000
+    },
+    {
+      "config_id": "low_2",
+      "model": "gpt-5.6",
+      "reasoning_effort": "low",
+      "max_completion_tokens": 128000
+    },
+    {
+      "config_id": "medium_1",
+      "model": "gpt-5.6",
+      "reasoning_effort": "medium",
+      "max_completion_tokens": 128000
+    },
+    {
+      "config_id": "medium_2",
+      "model": "gpt-5.6",
+      "reasoning_effort": "medium",
+      "max_completion_tokens": 128000
+    },
+    {
+      "config_id": "high_1",
+      "model": "gpt-5.6",
+      "reasoning_effort": "high",
+      "max_completion_tokens": 128000
+    },
+    {
+      "config_id": "high_2",
+      "model": "gpt-5.6",
+      "reasoning_effort": "high",
+      "max_completion_tokens": 128000
+    },
+    {
+      "config_id": "xhigh_1",
+      "model": "gpt-5.6",
+      "reasoning_effort": "xhigh",
+      "max_completion_tokens": 128000
+    },
+    {
+      "config_id": "xhigh_2",
+      "model": "gpt-5.6",
+      "reasoning_effort": "xhigh",
+      "max_completion_tokens": 128000
+    }
+  ]
+}

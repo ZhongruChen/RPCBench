@@ -1,0 +1,12 @@
+{
+  "finished_at": "2026-07-11T14:11:36+0800",
+  "results": [
+    {
+      "model": "gpt-5.5",
+      "state": "complete",
+      "tested": 400,
+      "judge": 400,
+      "version": "v2"
+    }
+  ]
+}

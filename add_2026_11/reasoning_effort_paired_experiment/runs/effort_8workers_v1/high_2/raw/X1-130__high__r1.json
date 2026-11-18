@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170747025979749388268d9d6o2jnYF9e",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901623,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The best matches from your options are:\n\n- **This Man Ate Only Potatoes For One Year and Lost 117 Pounds** — a weight-loss story about an unusual diet.\n- **Narwhal, the “unicorn” puppy with tail on his face** — an uplifting animal story.\n- **Cat completely destroys toilet roll** — a lighthearted cat video.\n\nThe available context doesn’t include reading-time estimates, so I can’t confirm which are under 3 minutes."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1125,
+    "completion_tokens": 325,
+    "total_tokens": 1450,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1125,
+    "output_tokens": 325,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

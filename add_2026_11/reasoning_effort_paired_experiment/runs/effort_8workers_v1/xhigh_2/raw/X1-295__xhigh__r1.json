@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170727282647901158268d9d6qanwm1Ao",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900449,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Ocha Thai & Japanese Restaurant** is the best match among the listed options:\n\n- **Saint Louis**\n- **Open Monday:** 5:00–9:00 p.m.\n- **Thai and Japanese cuisine**\n- **Delivery available**\n- **Price range:** 2\n\nHowever, the provided information does **not** confirm that Ocha—or any candidate—uses only locally sourced organic ingredients. **Oishi Sushi** is a similar alternative, with Monday hours, delivery, Japanese food, and price range 2, but its sourcing is also unverified."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1477,
+    "completion_tokens": 466,
+    "total_tokens": 1943,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1477,
+    "output_tokens": 466,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

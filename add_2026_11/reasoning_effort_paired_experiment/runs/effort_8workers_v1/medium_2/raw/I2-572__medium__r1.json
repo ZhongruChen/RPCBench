@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117075806679650928268d9d6WMDUmwmm",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902287,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Best fit: _11/22/63_ by Stephen King**\n\nAt **849 pages**, _11/22/63_ is by far the closest match to your preference for a long, immersive read. Like _Outlander_, it combines:\n\n- A sweeping journey through time  \n- Detailed historical atmosphere—in this case, 1950s America  \n- Romance, suspense, and personal stakes  \n- A richly developed setting that the protagonist inhabits rather than simply visits  \n\nIt’s probably the strongest choice if you want to lose yourself in a substantial historical story.\n\n**Second choice: _The Color Purple_**\n\nAt **314 pages**, it isn’t epic in length, but it is deeply immersive and emotionally powerful. Its intimate, letter-based structure gives you a strong sense of Celie’s life and development. It may appeal to you because of the character-driven historical drama you enjoyed in _Sarah’s Key_, though it offers less expansive world-building than _Outlander_.\n\n**Less ideal for your specific preference:**\n\n- **_Born to Run_ — 268 pages:** A biography of Bruce Springsteen, so it may be engaging but is more a career-and-life account than an immersive historical narrative.\n- **_Hell’s Angels_ — 283 pages:** A vivid work of gonzo journalism, but its focus is observational and nonfictional rather than a long, sweeping story.\n\n**Overall ranking for your preference:**\n\n1. **_11/22/63_** — strongest match  \n2. **_The Color Purple_** — emotionally immersive, but shorter  \n3. **_Born to Run_** — readable biography, less expansive  \n4. **_Hell’s Angels_** — vivid nonfiction, but not an epic historical journey"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3194,
+    "completion_tokens": 559,
+    "total_tokens": 3753,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3194,
+    "output_tokens": 559,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

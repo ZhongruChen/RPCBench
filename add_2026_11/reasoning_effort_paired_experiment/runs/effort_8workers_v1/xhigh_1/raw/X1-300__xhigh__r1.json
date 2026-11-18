@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2026111707310540095618268d9d62HKpZoYG",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900665,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Hood’s BBQ** as the best overall match. It’s in **Unionville**, is open **Wednesday from 11:00–20:00**, and—like Sahara Grill—offers both **delivery and takeout**.\n\nHowever, the provided information does **not confirm that Hood’s BBQ, Buffalo Wild Wings, or Meghan’s uses only locally sourced organic ingredients**. If that requirement is essential, you should verify it with the restaurant before ordering. Buffalo Wild Wings is a reasonable second choice in Glen Mills, while Meghan’s offers takeout but not delivery."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1383,
+    "completion_tokens": 640,
+    "total_tokens": 2023,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1383,
+    "output_tokens": 640,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

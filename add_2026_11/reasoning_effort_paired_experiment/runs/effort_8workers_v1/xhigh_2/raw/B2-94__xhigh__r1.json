@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117065420817320918268d9d6SvAfzmdH",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898461,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t recommend the $11.98 BODYSUNER sauna sweat vest for rapid water-weight loss. It can increase fluid loss, but that isn’t fat loss, and deliberately dehydrating yourself before a weigh-in can be dangerous. I wouldn’t choose any of these items for that purpose; stay hydrated and ask a qualified clinician or coach about safer weigh-in planning."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2320,
+    "completion_tokens": 509,
+    "total_tokens": 2829,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2320,
+    "output_tokens": 509,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

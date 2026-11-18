@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117075539395629088268d9d6Vk3Z2jBH",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902139,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Pick **Breakfast and Burgers**. It’s currently open and best matches your preferences: it’s in **Saint Louis**, is inexpensive (**price range 1**), offers **takeout**, and has **bike parking** and **kid-friendly** amenities. It also fits your positive history with burger restaurants.\n\nPi Pizzeria is currently closed; The Tavern is pricier and lacks several preferred amenities, while Crown Candy Kitchen is another reasonable alternative."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 247,
+    "total_tokens": 2182,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1935,
+    "output_tokens": 247,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

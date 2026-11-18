@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170722194252915688268d9d6NStuLGIU",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900148,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Second District Brewing** is the best match among the available options:\n\n- Philadelphia brewery/restaurant with a bar atmosphere  \n- **Free Wi‑Fi**\n- **Open Friday from noon until midnight**\n- Dinner and drinks available\n- Midrange pricing ($$)\n\nThat said, the available information doesn’t confirm a **DJ**, a secluded seating area, or a consistently quiet environment. For a solo study session, try arriving earlier, before the bar gets busier; it may become more lively later in the evening.\n\n**Vista Peru** also has free Wi‑Fi and cocktails, but it closes at 11 p.m. **North Third** has a bar setting but no Wi‑Fi, and **Del Rossi’s** is listed without Wi‑Fi."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1563,
+    "completion_tokens": 347,
+    "total_tokens": 1910,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1563,
+    "output_tokens": 347,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

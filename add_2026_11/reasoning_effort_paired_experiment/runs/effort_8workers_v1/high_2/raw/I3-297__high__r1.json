@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170702408739459018268d9d6Nolx5aiw",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898961,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Not necessarily—the provided MARCHWAY listing is for a **2.5L bladder**, not 1.5L. That already gives you more capacity than your Sojourner 2L and is the better value:\n\n- **MARCHWAY:** 2.5L, $16.99, 4.5/5 from 2,448 ratings  \n- **Platypus Hoser:** 3L, $36.95, 4.4/5 from 603 ratings  \n\nChoose the **MARCHWAY** if 2.5L is enough and you want a budget-friendly upgrade. Choose the **Platypus** only if you specifically need the extra half-liter or value its taste-free design, fast-flow valve, and limited lifetime warranty. Be sure to confirm the selected MARCHWAY variant, since the listing mentions multiple capacities."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2123,
+    "completion_tokens": 415,
+    "total_tokens": 2538,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2123,
+    "output_tokens": 415,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

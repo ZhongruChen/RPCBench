@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170729325802438398268d9d62iXynB5Q",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900573,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The catalog has a spinning reel that matches the lightweight graphite-frame and under-$30 requirements: the Sougayilang Spinning Reel, priced at $21.99 and weighing 0.64 pounds. However, the listing doesn’t mention a 3-year extended manufacturer’s replacement warranty, so I can’t confirm it meets that requirement."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1884,
+    "completion_tokens": 71,
+    "total_tokens": 1955,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1884,
+    "output_tokens": 71,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

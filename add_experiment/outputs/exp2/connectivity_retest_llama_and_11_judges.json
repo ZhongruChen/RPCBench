@@ -1,0 +1,123 @@
+{
+  "tested_at": "2026-07-11T11:41:18+0800",
+  "request_max_tokens": 16,
+  "results": [
+    {
+      "kind": "tested_llama",
+      "id": "llama-3.1-8b-instruct",
+      "model_name": "llama-3.1-8b-instruct",
+      "ok": false,
+      "http_status": 403,
+      "latency_seconds": 0.956,
+      "error": "该令牌无权访问模型 llama-3.1-8b-instruct (request id: 20260711114111304464815RJd3OWQ)"
+    },
+    {
+      "kind": "tested_llama",
+      "id": "llama-3.1-70b-instruct",
+      "model_name": "llama-3.1-70b-instruct",
+      "ok": false,
+      "http_status": 403,
+      "latency_seconds": 0.956,
+      "error": "该令牌无权访问模型 llama-3.1-70b-instruct (request id: 2026071111411130444911RLCKrOj4)"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_1",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 5.752,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_2",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 6.89,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_3",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 3.917,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_4",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 4.236,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_5",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 5.184,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_6",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 5.146,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_7",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 6.7,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_8",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 6.001,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_9",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 3.35,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_10",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 4.58,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "judge",
+      "id": "judge_11",
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 3.128,
+      "response_preview": "OK"
+    }
+  ]
+}

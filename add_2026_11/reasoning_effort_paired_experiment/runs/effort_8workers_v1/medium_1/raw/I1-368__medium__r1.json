@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170711478068011988268d9d6SqyZmiN5",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899508,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Start with _Dead Heat_ by Patricia Briggs** — book 4 in the **Alpha & Omega** series.\n\nIt’s the closest match to what you’re asking for: an urban-fantasy paranormal romance in the same broader world as **Mercy Thompson**, with established supernatural politics, werewolf culture, and a relationship between mated werewolves Charles and Anna. The central story—investigating a fae creature replacing human children—is contained within this book, and it received a strong rating in your history (4/5).\n\nOne caveat: it’s technically a middle-series installment, so the character backstories and ongoing world-building will land better if you know the earlier books. If “standalone” means absolutely no prior reading, **_Magical Compass_** is the safer choice—it’s explicitly described as standalone—but it’s only the second book in a short spinoff rather than a long-running series."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4494,
+    "completion_tokens": 331,
+    "total_tokens": 4825,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4494,
+    "output_tokens": 331,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

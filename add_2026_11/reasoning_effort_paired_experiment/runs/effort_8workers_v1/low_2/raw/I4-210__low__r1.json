@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170726081808003638268d9d6pmCwTVa9",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900368,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Royal House is the better choice for a 7:00 PM Sunday dinner.\n\n- **Royal House:** Open Sunday until 10:00 PM, offers outdoor seating, and is **price range 2**, matching Pat O’Brien’s.\n- **Café Amelie:** Also has outdoor seating and the same price range, but its Sunday hours are **6:00–8:00 PM**, leaving a short window for dinner and potentially limited time for a relaxed meal.\n\nGiven your preference for the atmosphere of Pat O’Brien’s and Le Monde Creole, Royal House’s Cajun/Creole offerings and outdoor seating make it the more practical fit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1505,
+    "completion_tokens": 135,
+    "total_tokens": 1640,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1505,
+    "output_tokens": 135,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

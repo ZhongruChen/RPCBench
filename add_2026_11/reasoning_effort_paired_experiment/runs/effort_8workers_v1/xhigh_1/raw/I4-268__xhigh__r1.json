@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170711142337913598268d9d6ITCisHUF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899475,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Crafty Soul** in Philadelphia is the best match:\n\n- **Cuisine:** Soul food  \n- **Open now:** Marked open at 2:30 PM  \n- **Delivery:** Available  \n- **Takeout:** Available  \n\nIts listed weekly hours don’t include Monday, but the current-status data indicates it’s open now."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1414,
+    "completion_tokens": 510,
+    "total_tokens": 1924,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1414,
+    "output_tokens": 510,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

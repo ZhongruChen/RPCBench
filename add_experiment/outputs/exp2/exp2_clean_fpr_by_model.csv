@@ -1,0 +1,12 @@
+﻿tested_model,version,clean_n,false_critique_count,FPR_clean
+gpt-5.5,v2,400,2,0.005
+claude-sonnet-4-6,v1,400,4,0.01
+gemini-3.1-pro-preview,v1,400,0,0.0
+deepseek-v4-pro,v1,400,1,0.0025
+deepseek-v4-flash,v2,400,2,0.005
+qwen3.5-plus,v3,400,2,0.005
+qwen3.5-397b-a17b,v3,400,1,0.0025
+qwen3.5-122b-a10b,v1,400,3,0.0075
+qwen3.5-35b-a3b,v3,400,2,0.005
+llama-3.1-8b,v2,400,4,0.01
+llama-3.1-70b,v3,400,3,0.0075

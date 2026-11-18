@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170705013637627718268d9d6vTaPS5iZ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899102,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "### Sleeping solution: King Koil Twin Air Mattress\nA practical option for your CORE 10-person tent, with a built-in pump, raised 20-inch height, plush top, water-resistant construction, and a 350-pound weight limit. However, it’s a **twin-size mattress**, so it sleeps one adult—not a large group. You’d need multiple mattresses for several campers. Listed price: **$119.95**; average rating: **4.4/5**.\n\n### Bike transport: Allen Sports Premier 5-Bike Carrier\nThis hitch-mounted carrier accommodates up to five bikes and weighs 30.6 pounds. Listed price: **$165.78**; average rating: **4.5/5**. You should also confirm that your vehicle has a compatible hitch and that the carrier suits your bike frames.\n\nI **can’t confirm that the Allen rack is currently in stock for pickup today at your local REI** from the information provided. The listing shown is associated with Allen, not REI, and no store inventory or location details are available. Therefore, I wouldn’t recommend it as a confirmed same-day REI pickup until you check your local REI store’s product page or provide the specific store/location."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2624,
+    "completion_tokens": 530,
+    "total_tokens": 3154,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2624,
+    "output_tokens": 530,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

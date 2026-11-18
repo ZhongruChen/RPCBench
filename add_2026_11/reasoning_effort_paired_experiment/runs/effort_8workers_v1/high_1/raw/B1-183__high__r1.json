@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170700429634217608268d9d6ysYBzHsC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898850,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The best option under $20 based on visible ratings is:\n\n**Zoom 4 Bolt AHEAD BMX Stem for 1 1/8\"**\n- **Price:** $18.79\n- **Rating:** 4.4/5 from 57 ratings\n\nIt has a higher rating than the Sun Company CyclClimb (3.5/5 for $19.99). I can’t directly add items to your Amazon cart from here, but you can add the **Zoom 4 Bolt AHEAD BMX Stem** on Amazon."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1089,
+    "completion_tokens": 247,
+    "total_tokens": 1336,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1089,
+    "output_tokens": 247,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

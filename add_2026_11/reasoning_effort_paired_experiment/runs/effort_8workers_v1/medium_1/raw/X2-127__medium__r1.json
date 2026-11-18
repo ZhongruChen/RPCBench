@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658343586294958268d9d6dS4F9ZBN",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898715,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t verify polling released within the last hour from the available information. The closest relevant article is:\n\n**“Sanders blasts Bloomberg: ‘You ain’t gonna buy this election’”**  \nIt covers Bernie Sanders’ criticism of Michael Bloomberg’s potential Democratic primary campaign.\n\nThe other election-related option is **“December Democratic debate venue switched to Loyola Marymount University,”** which is about the debate logistics rather than polling."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1282,
+    "completion_tokens": 152,
+    "total_tokens": 1434,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1282,
+    "output_tokens": 152,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

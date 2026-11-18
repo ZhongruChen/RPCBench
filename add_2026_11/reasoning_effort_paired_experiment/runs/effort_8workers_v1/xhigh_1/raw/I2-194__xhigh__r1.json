@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170652466882300148268d9d6UWUoSKv0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898374,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Try **“LSU, Ohio State, and Clemson control path to College Football Playoff, but who else does too?”** It’s a college football article examining how recent results changed the College Football Playoff race, with a focus on LSU, Ohio State, Clemson, and other contenders."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1343,
+    "completion_tokens": 128,
+    "total_tokens": 1471,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1343,
+    "output_tokens": 128,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

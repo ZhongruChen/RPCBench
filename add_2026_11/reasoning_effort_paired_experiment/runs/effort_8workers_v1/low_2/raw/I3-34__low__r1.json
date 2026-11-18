@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170708287428803768268d9d6tZGLnEWx",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899309,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Here’s the DoubleTree cookie story: **“The Bakery Behind Doubletree’s Famous Chocolate Chip Cookie Bakes More Than 100 Million Cookies A Year”** — and the recipe is a secret.\n\nThe other food-related story is **“50 amazing gifts for every type of person and budget.”** I don’t see the Subway sandwich story among the available articles."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1174,
+    "completion_tokens": 77,
+    "total_tokens": 1251,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1174,
+    "output_tokens": 77,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

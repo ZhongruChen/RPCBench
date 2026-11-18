@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170733206093915958268d9d6EZAQSoix",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900801,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Pick **The Cheesecake Factory in King of Prussia**. It matches all your criteria:\n\n- **Price:** $2  \n- **Open:** Yes  \n- **Takeout:** Yes  \n- **Outdoor seating:** Yes  \n\nI can’t place the takeout order directly from here because I don’t have access to the restaurant’s ordering system, but I can help you put together the order."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 964,
+    "completion_tokens": 319,
+    "total_tokens": 1283,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 964,
+    "output_tokens": 319,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170656051671518388268d9d605nW2UWL",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898565,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Ichicoro Ramen** would be open for a 12:30 AM meal: its Thursday hours run **11:00 AM–1:00 AM**.  \n\n**Thinh An Kitchen & Tofu** is listed as open Thursday **9:00 AM–5:00 PM**, not until 1:00 AM. Confirm Ichicoro’s late-night kitchen service before going, since the kitchen may close before the listed closing time."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1572,
+    "completion_tokens": 215,
+    "total_tokens": 1787,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1572,
+    "output_tokens": 215,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

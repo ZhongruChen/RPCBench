@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170731534581946858268d9d6QZ5VDc0F",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900732,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **A Storm of Swords** (*A Song of Ice and Fire, #3*) by **George R.R. Martin**. It’s an English-language fantasy/paranormal novel with dragons, mythical Others, political intrigue, and escalating battles."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1833,
+    "completion_tokens": 56,
+    "total_tokens": 1889,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1833,
+    "output_tokens": 56,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

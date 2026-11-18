@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170738118684371378268d9d68kDeaFd0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901092,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Rooster - South Grand offers free WiFi. Pad Thai’s listing says it doesn’t, so it may be worth double-checking with them directly."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1645,
+    "completion_tokens": 35,
+    "total_tokens": 1680,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1645,
+    "output_tokens": 35,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

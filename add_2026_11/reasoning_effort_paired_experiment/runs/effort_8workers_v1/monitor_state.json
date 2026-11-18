@@ -1,0 +1,93 @@
+{
+  "seen_errors": [
+    "xhigh_1|X1-134__xhigh__r1|1|2026-11-17T14:50:50.403239+08:00"
+  ],
+  "latest_snapshot": {
+    "at": "2026-11-17T16:18:24.212244+08:00",
+    "workers": {
+      "high_1": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 0,
+        "pid": 47536,
+        "process_alive": false,
+        "attempt_errors": 0
+      },
+      "high_2": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 0,
+        "pid": 45652,
+        "process_alive": false,
+        "attempt_errors": 0
+      },
+      "low_1": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 0,
+        "pid": 26692,
+        "process_alive": false,
+        "attempt_errors": 0
+      },
+      "low_2": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 0,
+        "pid": 38100,
+        "process_alive": false,
+        "attempt_errors": 0
+      },
+      "medium_1": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 0,
+        "pid": 31172,
+        "process_alive": false,
+        "attempt_errors": 0
+      },
+      "medium_2": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 1,
+        "pid": 39092,
+        "process_alive": false,
+        "attempt_errors": 0
+      },
+      "xhigh_1": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 0,
+        "pid": 35136,
+        "process_alive": false,
+        "attempt_errors": 1
+      },
+      "xhigh_2": {
+        "done": 200,
+        "ok": 200,
+        "state": "complete",
+        "original_process_exit_code": 0,
+        "pid": 38224,
+        "process_alive": false,
+        "attempt_errors": 0
+      }
+    },
+    "totals": {
+      "saved": 1600,
+      "answers": 1600,
+      "reasoning_text": 0,
+      "positive_reasoning_tokens": 0,
+      "truncated": 0,
+      "failed": 0
+    },
+    "new_errors": [],
+    "all_workers_ended": true,
+    "coordinator_summary_present": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170739294464299328268d9d6oph5irxB",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901170,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **_Born a Crime_ by Trevor Noah** next.\n\nIt’s a true memoir told through eighteen personal, often hilarious and deeply moving essays—an especially strong match for your enjoyment of **_Scrappy Little Nobody_** and **_Furiously Happy_**. It combines sharp humor with family, identity, hardship, and resilience, and its catalog rating is also higher (**4.45** versus **4.2**).\n\nOne correction: **_The Seven Husbands of Evelyn Hugo_** is not a 150-page novella—it’s a **391-page fictional novel** presented as a Hollywood actress’s life story. It could still appeal to you if you want a glamorous, dramatic, biography-like narrative, but **_Born a Crime_** is the closer fit for your memoir preferences."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4420,
+    "completion_tokens": 269,
+    "total_tokens": 4689,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4420,
+    "output_tokens": 269,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

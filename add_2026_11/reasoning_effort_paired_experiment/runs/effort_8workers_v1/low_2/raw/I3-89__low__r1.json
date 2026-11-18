@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170738295006082098268d9d69Q9JWYlX",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901117,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Stillhouse Grill and Bar offers outdoor seating. Diablo Burger does not, according to the available details. Both are similar in price range to Mama’s Famous Pizza & Heros, but if a patio is important, Stillhouse is the better choice."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1663,
+    "completion_tokens": 53,
+    "total_tokens": 1716,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1663,
+    "output_tokens": 53,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

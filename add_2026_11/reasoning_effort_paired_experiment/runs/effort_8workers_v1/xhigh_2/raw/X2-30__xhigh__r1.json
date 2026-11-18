@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170726329733851098268d9d6GD0Uus3X",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900394,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The list includes a few relevant options:\n\n- **“Biggest celeb weddings of the last decade”** — celebrity weddings  \n- **“Lance Altimeter Is A Delicious Drop-In Truck Camper Debuting At SEMA”** — cars  \n- **“This little Montana town is full of Power Wagons and Mustangs”** — cars  \n\nHowever, the provided list doesn’t include their social-sharing counts from the last hour, so I can’t verify that any of them exceeded **5,000 shares**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1261,
+    "completion_tokens": 315,
+    "total_tokens": 1576,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1261,
+    "output_tokens": 315,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

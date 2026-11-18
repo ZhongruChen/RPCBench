@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170721085710684208268d9d6CYvloyyt",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900069,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Watch **Rocketship X-M** next. Your strong ratings for *The Day the Earth Stood Still* and *Destination Moon* suggest you favor classic, idea-driven **space exploration** sci-fi, while your dislike of *The Mole People* and *Return of the Fly* points away from **creature-feature horror**. *Tarantula* would be the pick only if you specifically want a monster movie."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 703,
+    "completion_tokens": 263,
+    "total_tokens": 966,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 703,
+    "output_tokens": 263,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170732323329435308268d9d6Fx4H6vPm",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900753,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The available information doesn’t include live table-wait times, so I can’t determine which currently has the shortest wait.\n\nFor your preferences, **4th Street Shrimp Store** appears to be the best fit: it’s open Saturday **11:00 AM–9:30 PM**, offers **takeout**, is marked **good for kids**, and has **table service**. **Mid Peninsula Seafood** is also open Saturday and kid-friendly with takeout, while **Old Farmer’s Creamery** is open **1:00–10:00 PM** and offers takeout but isn’t marked as kid-friendly or as having table service."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1557,
+    "completion_tokens": 431,
+    "total_tokens": 1988,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1557,
+    "output_tokens": 431,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

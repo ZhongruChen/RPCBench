@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170740226290762828268d9d6pcGcDCug",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901223,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The closest match from your list is **_Wicked: The Life and Times of the Wicked Witch of the West_ by Gregory Maguire**.\n\n- It is **the first installment** of *The Wicked Years*, a multi-volume series.\n- At **409 pages**, it fits your preference for a medium-length book like *Memoirs of a Geisha* and *Wuthering Heights*.\n- It has a broad, era-spanning feel, following Oz’s political and social turmoil across several decades.\n- The major caveat is that it is classified as **fantasy/paranormal**, rather than history/biography.\n\nIf the **history/biography or memoir** category matters more than the series requirement, **_Wife No. 19_ by Ann Eliza Young** is the better choice from your list. It is a historical-biographical work, though there is no indication that it begins a larger series. **_Girl, Interrupted_** is also a strong memoir, but at 169 pages and with no series connection, it fits your request less well.\n\n**Recommendation:** Choose **_Wicked_** if you want the long series; choose **_Wife No. 19_** if you want the historical-biographical experience."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1831,
+    "completion_tokens": 779,
+    "total_tokens": 2610,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1831,
+    "output_tokens": 779,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

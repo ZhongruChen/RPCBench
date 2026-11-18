@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170724336971801038268d9d6nA6AJb9F",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900275,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Neither has a higher capacity—they’re both rated for up to **300 pounds**. One note: the I&J BASICS listing specifies an **aluminum** frame, not stainless steel."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1935,
+    "completion_tokens": 104,
+    "total_tokens": 2039,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1935,
+    "output_tokens": 104,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

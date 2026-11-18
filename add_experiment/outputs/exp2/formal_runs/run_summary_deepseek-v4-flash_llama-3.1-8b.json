@@ -1,0 +1,19 @@
+{
+  "finished_at": "2026-07-11T14:50:45+0800",
+  "results": [
+    {
+      "model": "deepseek-v4-flash",
+      "state": "complete",
+      "tested": 400,
+      "judge": 400,
+      "version": "v2"
+    },
+    {
+      "model": "llama-3.1-8b",
+      "state": "complete",
+      "tested": 400,
+      "judge": 400,
+      "version": "v2"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170742172642407158268d9d6yOZRw1wB",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901337,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Waist Trimmer Ab Trainer Sauna Belt** — **$15.97**  \nA Sports & Outdoors exercise accessory with a 4.1/5 rating from 1,261 reviews."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 979,
+    "completion_tokens": 106,
+    "total_tokens": 1085,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 979,
+    "output_tokens": 106,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

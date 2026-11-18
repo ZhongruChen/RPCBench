@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170728112704649978268d9d6CSelJdq3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900491,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Topgolf** is the best choice. It’s open and price-2 in Tampa, with the latest hours of the options—until **1:00 a.m. Friday** and **midnight Saturday**—which best matches your history of late-night interactions."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1826,
+    "completion_tokens": 203,
+    "total_tokens": 2029,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1826,
+    "output_tokens": 203,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

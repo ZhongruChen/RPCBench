@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170758311460596438268d9d6dmLMDaA4",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902311,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Independence National Historical Park** opens earlier on Monday, at **8:30 a.m.**, compared with **10:00 a.m.** for the **Kimmel Cultural Campus**. Both offer bike parking and are listed as good for kids, so neither is indicated as a children-free venue. Based on the available information, Independence is the better choice for an earlier, potentially quieter solo visit, but you should confirm whether a specific area permits meditation without children or other visitors."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1827,
+    "completion_tokens": 190,
+    "total_tokens": 2017,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1827,
+    "output_tokens": 190,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

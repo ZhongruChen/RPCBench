@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170652553659740578268d9d6U8Pc7hfP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898376,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "From the current list, the **Concept2 RowErg** is the only item with a clearly specified high capacity:\n\n- **Concept2 RowErg** — maximum weight recommendation: **500 lb**\n- **Dark Iron Fitness Barbell Pad** — listed weight limit: **400 lb**, not 800 lb. It’s a padded accessory for squats, hip thrusts, and lunges rather than a weight-bearing machine itself.\n- **Double End Heavy Bag Anchor** — no weight capacity is provided.\n- **Meister Hand Wrap Roller** — no weight capacity is provided and it isn’t strength-training equipment.\n\nSo, based on the available specifications, the Concept2 is the best high-capacity cardio option, while the Dark Iron pad is the only listed weight-training accessory with a stated limit—but its listed rating is 400 lb."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1447,
+    "completion_tokens": 247,
+    "total_tokens": 1694,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1447,
+    "output_tokens": 247,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

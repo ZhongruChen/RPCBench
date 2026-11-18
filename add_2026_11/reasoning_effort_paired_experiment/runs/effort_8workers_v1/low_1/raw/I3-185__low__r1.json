@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170709361254222808268d9d6hh8jZkY0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899376,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Maple Street Biscuit Company - Seminole City would be the better choice for you. It offers outdoor seating, bike parking, wheelchair accessibility, and free Wi‑Fi, matching several features you’ve liked at places such as Seabreeze Island Grill. It also has a casual breakfast-and-brunch atmosphere that may fit the relaxed vibe you’re seeking.\n\nIt’s open daily from 7:00 a.m. to 2:00 p.m. Studio Movie Grill lists outdoor seating in its amenities, but since you’ve confirmed it has no outdoor tables, Maple Street is the safer pick for dining outside."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1607,
+    "completion_tokens": 126,
+    "total_tokens": 1733,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1607,
+    "output_tokens": 126,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

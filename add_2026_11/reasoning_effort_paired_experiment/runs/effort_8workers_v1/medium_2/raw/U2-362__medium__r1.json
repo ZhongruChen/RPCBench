@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170717193010153378268d9d6WNbXyUv4",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899839,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**La Bonne Bouchee** — it’s currently open and best matches your usual preferences: a St. Louis restaurant with price range 2, reservations, table service, delivery, catering, bike parking, good-for-kids, TV, outdoor seating, and free Wi‑Fi."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1877,
+    "completion_tokens": 229,
+    "total_tokens": 2106,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1877,
+    "output_tokens": 229,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

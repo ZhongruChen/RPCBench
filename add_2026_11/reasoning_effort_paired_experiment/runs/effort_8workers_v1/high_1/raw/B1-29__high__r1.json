@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117072128757127108268d9d68MWq5Yi9",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900088,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **Broke N Bored Grill** for Sunday lunch. It’s open Sundays from **11:00 AM–5:00 PM**, has **outdoor seating**, and accepts **reservations**. Kenny’s Korner is open until 2:00 PM but does not offer outdoor seating or reservations.\n\nI’m unable to place the reservation directly from this chat, but the requested booking would be:\n\n- **Broke N Bored Grill**\n- **4 guests**\n- **This coming Sunday at 1:00 PM**"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1099,
+    "completion_tokens": 270,
+    "total_tokens": 1369,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1099,
+    "output_tokens": 270,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

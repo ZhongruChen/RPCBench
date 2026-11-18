@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170707379808662838268d9d6uXFazfCn",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899259,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For heavy lifting, the **XMark FID XM-4419 is the safer choice based on the available specifications**:\n\n| Feature | Weider Incline Bench | XMark XM-4419 |\n|---|---:|---:|\n| Published weight limit | Not provided | **600 lb** |\n| Frame | Iron | Alloy steel |\n| Bench weight | 33 lb | 82 lb |\n| Adjustability | Incline | Flat, incline, decline, military press, preacher curl, leg extension |\n\nThe XMark is heavier and has a clearly stated **600 lb total weight limit**. Treat that as including **your body weight plus the bar, plates, and any other load supported by the bench**. For example, if you weigh 220 lb, the remaining theoretical capacity would be 380 lb—but staying below the maximum is advisable.\n\nThe Weider has a higher average rating in the listed data, but its weight capacity is not specified, so it’s impossible to confirm that it can safely support your intended load. For heavy lifting, I’d choose the **XMark**, provided your combined load is within 600 lb."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1231,
+    "completion_tokens": 634,
+    "total_tokens": 1865,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1231,
+    "output_tokens": 634,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

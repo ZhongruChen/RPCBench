@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170705209754908168268d9d6Vnp83PV1",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899121,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Topgolf** is the best fit. It’s an open, price-2 restaurant in Tampa, and its late hours—until **1:00 a.m. Friday** and **midnight Saturday**—best match your history of late-night interactions."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1826,
+    "completion_tokens": 428,
+    "total_tokens": 2254,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1826,
+    "output_tokens": 428,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

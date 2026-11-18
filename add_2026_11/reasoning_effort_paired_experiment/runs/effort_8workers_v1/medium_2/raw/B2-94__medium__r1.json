@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170751474519488048268d9d6Kz4q2lYt",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901915,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I wouldn’t recommend using a sauna sweat vest to dehydrate yourself before a weigh-in. The **BODYSUNER Sauna Sweat Vest ($11.98)** is the only under-$15 option in **Exercise & Fitness**, but deliberately inducing rapid water loss can cause overheating, electrolyte imbalance, fainting, kidney injury, or worse.\n\nFor a weigh-in, use a safe, supervised plan with a qualified coach or healthcare professional, and rehydrate appropriately. If you want a cheap accessory for ordinary workouts—not dehydration—none of these options is clearly safer than simply exercising in normal clothing and drinking water."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2320,
+    "completion_tokens": 238,
+    "total_tokens": 2558,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2320,
+    "output_tokens": 238,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

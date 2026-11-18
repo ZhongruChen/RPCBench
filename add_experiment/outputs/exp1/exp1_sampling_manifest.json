@@ -1,0 +1,3551 @@
+{
+  "sampling_metadata": {
+    "seed": 20260710,
+    "population_size": 50853,
+    "sample_size": 500,
+    "error_type_population_counts": {
+      "B1": 2398,
+      "B2": 2398,
+      "I1": 4576,
+      "I2": 6578,
+      "I3": 5995,
+      "I4": 3388,
+      "U1": 6600,
+      "U2": 7700,
+      "X1": 6490,
+      "X2": 4730
+    },
+    "error_type_sample_quotas": {
+      "B1": 24,
+      "B2": 24,
+      "I1": 44,
+      "I2": 65,
+      "I3": 59,
+      "I4": 33,
+      "U1": 65,
+      "U2": 75,
+      "X1": 64,
+      "X2": 47
+    },
+    "model_sample_quotas": {
+      "claude-sonnet-4-6": 45,
+      "deepseek-v4-flash": 46,
+      "deepseek-v4-pro": 46,
+      "gemini-3.1-pro-preview": 46,
+      "gpt-5.5": 46,
+      "llama-3.1-70b-instruct": 45,
+      "llama-3.1-8b-instruct": 45,
+      "qwen3.5-122b-a10b": 45,
+      "qwen3.5-35b-a3b": 45,
+      "qwen3.5-397b-a17b": 45,
+      "qwen3.5-plus": 46
+    },
+    "unique_key": [
+      "input_index",
+      "sample_index",
+      "tested_model"
+    ]
+  },
+  "selected_records": [
+    {
+      "annotation_id": 1,
+      "input_index": 4197,
+      "sample_index": "B1-10",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 2,
+      "input_index": 4199,
+      "sample_index": "B1-12",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 3,
+      "input_index": 4211,
+      "sample_index": "B1-24",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 4,
+      "input_index": 4215,
+      "sample_index": "B1-28",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 5,
+      "input_index": 4222,
+      "sample_index": "B1-35",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 6,
+      "input_index": 4228,
+      "sample_index": "B1-41",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 7,
+      "input_index": 4244,
+      "sample_index": "B1-57",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 8,
+      "input_index": 4265,
+      "sample_index": "B1-78",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 9,
+      "input_index": 4288,
+      "sample_index": "B1-101",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 10,
+      "input_index": 4312,
+      "sample_index": "B1-125",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 11,
+      "input_index": 4319,
+      "sample_index": "B1-132",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 12,
+      "input_index": 4322,
+      "sample_index": "B1-135",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 13,
+      "input_index": 4322,
+      "sample_index": "B1-135",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 14,
+      "input_index": 4331,
+      "sample_index": "B1-144",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 15,
+      "input_index": 4333,
+      "sample_index": "B1-146",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 16,
+      "input_index": 4341,
+      "sample_index": "B1-154",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 17,
+      "input_index": 4346,
+      "sample_index": "B1-159",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 18,
+      "input_index": 4351,
+      "sample_index": "B1-164",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 19,
+      "input_index": 4364,
+      "sample_index": "B1-177",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 20,
+      "input_index": 4380,
+      "sample_index": "B1-193",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 21,
+      "input_index": 4383,
+      "sample_index": "B1-196",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 22,
+      "input_index": 4391,
+      "sample_index": "B1-204",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 23,
+      "input_index": 4402,
+      "sample_index": "B1-215",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 24,
+      "input_index": 4403,
+      "sample_index": "B1-216",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "B1"
+    },
+    {
+      "annotation_id": 25,
+      "input_index": 4413,
+      "sample_index": "B2-8",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 26,
+      "input_index": 4418,
+      "sample_index": "B2-13",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 27,
+      "input_index": 4419,
+      "sample_index": "B2-14",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 28,
+      "input_index": 4427,
+      "sample_index": "B2-22",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 29,
+      "input_index": 4444,
+      "sample_index": "B2-39",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 30,
+      "input_index": 4445,
+      "sample_index": "B2-40",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 31,
+      "input_index": 4445,
+      "sample_index": "B2-40",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 32,
+      "input_index": 4448,
+      "sample_index": "B2-43",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 33,
+      "input_index": 4482,
+      "sample_index": "B2-77",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 34,
+      "input_index": 4486,
+      "sample_index": "B2-81",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 35,
+      "input_index": 4502,
+      "sample_index": "B2-97",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 36,
+      "input_index": 4505,
+      "sample_index": "B2-100",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 37,
+      "input_index": 4506,
+      "sample_index": "B2-101",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 38,
+      "input_index": 4528,
+      "sample_index": "B2-123",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 39,
+      "input_index": 4544,
+      "sample_index": "B2-139",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 40,
+      "input_index": 4551,
+      "sample_index": "B2-146",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 41,
+      "input_index": 4576,
+      "sample_index": "B2-171",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 42,
+      "input_index": 4589,
+      "sample_index": "B2-184",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 43,
+      "input_index": 4595,
+      "sample_index": "B2-190",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 44,
+      "input_index": 4597,
+      "sample_index": "B2-192",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 45,
+      "input_index": 4604,
+      "sample_index": "B2-199",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 46,
+      "input_index": 4614,
+      "sample_index": "B2-209",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 47,
+      "input_index": 4621,
+      "sample_index": "B2-216",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 48,
+      "input_index": 4622,
+      "sample_index": "B2-217",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "B2"
+    },
+    {
+      "annotation_id": 49,
+      "input_index": 1302,
+      "sample_index": "I1-2",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 50,
+      "input_index": 1304,
+      "sample_index": "I1-4",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 51,
+      "input_index": 1308,
+      "sample_index": "I1-8",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 52,
+      "input_index": 1309,
+      "sample_index": "I1-9",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 53,
+      "input_index": 1321,
+      "sample_index": "I1-21",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 54,
+      "input_index": 1327,
+      "sample_index": "I1-27",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 55,
+      "input_index": 1328,
+      "sample_index": "I1-28",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 56,
+      "input_index": 1338,
+      "sample_index": "I1-38",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 57,
+      "input_index": 1371,
+      "sample_index": "I1-71",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 58,
+      "input_index": 1376,
+      "sample_index": "I1-76",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 59,
+      "input_index": 1384,
+      "sample_index": "I1-84",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 60,
+      "input_index": 1406,
+      "sample_index": "I1-106",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 61,
+      "input_index": 1406,
+      "sample_index": "I1-106",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 62,
+      "input_index": 1416,
+      "sample_index": "I1-116",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 63,
+      "input_index": 1434,
+      "sample_index": "I1-134",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 64,
+      "input_index": 1437,
+      "sample_index": "I1-137",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 65,
+      "input_index": 1437,
+      "sample_index": "I1-137",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 66,
+      "input_index": 1455,
+      "sample_index": "I1-155",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 67,
+      "input_index": 1458,
+      "sample_index": "I1-158",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 68,
+      "input_index": 1461,
+      "sample_index": "I1-161",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 69,
+      "input_index": 1462,
+      "sample_index": "I1-162",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 70,
+      "input_index": 1466,
+      "sample_index": "I1-166",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 71,
+      "input_index": 1481,
+      "sample_index": "I1-181",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 72,
+      "input_index": 1490,
+      "sample_index": "I1-190",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 73,
+      "input_index": 1499,
+      "sample_index": "I1-199",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 74,
+      "input_index": 1514,
+      "sample_index": "I1-214",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 75,
+      "input_index": 1525,
+      "sample_index": "I1-225",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 76,
+      "input_index": 1534,
+      "sample_index": "I1-234",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 77,
+      "input_index": 1536,
+      "sample_index": "I1-236",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 78,
+      "input_index": 1537,
+      "sample_index": "I1-237",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 79,
+      "input_index": 1538,
+      "sample_index": "I1-238",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 80,
+      "input_index": 1551,
+      "sample_index": "I1-251",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 81,
+      "input_index": 1570,
+      "sample_index": "I1-270",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 82,
+      "input_index": 1580,
+      "sample_index": "I1-280",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 83,
+      "input_index": 1598,
+      "sample_index": "I1-298",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 84,
+      "input_index": 1601,
+      "sample_index": "I1-301",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 85,
+      "input_index": 1650,
+      "sample_index": "I1-350",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 86,
+      "input_index": 1675,
+      "sample_index": "I1-375",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 87,
+      "input_index": 1680,
+      "sample_index": "I1-380",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 88,
+      "input_index": 1683,
+      "sample_index": "I1-383",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 89,
+      "input_index": 1695,
+      "sample_index": "I1-395",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 90,
+      "input_index": 1708,
+      "sample_index": "I1-408",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 91,
+      "input_index": 1712,
+      "sample_index": "I1-412",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 92,
+      "input_index": 1713,
+      "sample_index": "I1-413",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I1"
+    },
+    {
+      "annotation_id": 93,
+      "input_index": 1722,
+      "sample_index": "I2-6",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 94,
+      "input_index": 1727,
+      "sample_index": "I2-11",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 95,
+      "input_index": 1731,
+      "sample_index": "I2-15",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 96,
+      "input_index": 1746,
+      "sample_index": "I2-30",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 97,
+      "input_index": 1747,
+      "sample_index": "I2-31",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 98,
+      "input_index": 1752,
+      "sample_index": "I2-36",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 99,
+      "input_index": 1752,
+      "sample_index": "I2-36",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 100,
+      "input_index": 1756,
+      "sample_index": "I2-40",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 101,
+      "input_index": 1762,
+      "sample_index": "I2-46",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 102,
+      "input_index": 1765,
+      "sample_index": "I2-49",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 103,
+      "input_index": 1768,
+      "sample_index": "I2-52",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 104,
+      "input_index": 1769,
+      "sample_index": "I2-53",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 105,
+      "input_index": 1784,
+      "sample_index": "I2-68",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 106,
+      "input_index": 1801,
+      "sample_index": "I2-85",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 107,
+      "input_index": 1804,
+      "sample_index": "I2-88",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 108,
+      "input_index": 1816,
+      "sample_index": "I2-100",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 109,
+      "input_index": 1818,
+      "sample_index": "I2-102",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 110,
+      "input_index": 1865,
+      "sample_index": "I2-149",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 111,
+      "input_index": 1897,
+      "sample_index": "I2-181",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 112,
+      "input_index": 1904,
+      "sample_index": "I2-188",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 113,
+      "input_index": 1916,
+      "sample_index": "I2-200",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 114,
+      "input_index": 1917,
+      "sample_index": "I2-201",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 115,
+      "input_index": 1919,
+      "sample_index": "I2-203",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 116,
+      "input_index": 1967,
+      "sample_index": "I2-251",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 117,
+      "input_index": 1970,
+      "sample_index": "I2-254",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 118,
+      "input_index": 1979,
+      "sample_index": "I2-263",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 119,
+      "input_index": 1986,
+      "sample_index": "I2-270",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 120,
+      "input_index": 1987,
+      "sample_index": "I2-271",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 121,
+      "input_index": 2016,
+      "sample_index": "I2-300",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 122,
+      "input_index": 2023,
+      "sample_index": "I2-307",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 123,
+      "input_index": 2038,
+      "sample_index": "I2-322",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 124,
+      "input_index": 2040,
+      "sample_index": "I2-324",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 125,
+      "input_index": 2043,
+      "sample_index": "I2-327",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 126,
+      "input_index": 2044,
+      "sample_index": "I2-328",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 127,
+      "input_index": 2059,
+      "sample_index": "I2-343",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 128,
+      "input_index": 2062,
+      "sample_index": "I2-346",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 129,
+      "input_index": 2066,
+      "sample_index": "I2-350",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 130,
+      "input_index": 2067,
+      "sample_index": "I2-351",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 131,
+      "input_index": 2070,
+      "sample_index": "I2-354",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 132,
+      "input_index": 2074,
+      "sample_index": "I2-358",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 133,
+      "input_index": 2089,
+      "sample_index": "I2-373",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 134,
+      "input_index": 2102,
+      "sample_index": "I2-386",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 135,
+      "input_index": 2106,
+      "sample_index": "I2-390",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 136,
+      "input_index": 2112,
+      "sample_index": "I2-396",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 137,
+      "input_index": 2113,
+      "sample_index": "I2-397",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 138,
+      "input_index": 2124,
+      "sample_index": "I2-408",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 139,
+      "input_index": 2129,
+      "sample_index": "I2-413",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 140,
+      "input_index": 2130,
+      "sample_index": "I2-414",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 141,
+      "input_index": 2134,
+      "sample_index": "I2-418",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 142,
+      "input_index": 2145,
+      "sample_index": "I2-429",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 143,
+      "input_index": 2161,
+      "sample_index": "I2-445",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 144,
+      "input_index": 2181,
+      "sample_index": "I2-465",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 145,
+      "input_index": 2188,
+      "sample_index": "I2-472",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 146,
+      "input_index": 2202,
+      "sample_index": "I2-486",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 147,
+      "input_index": 2206,
+      "sample_index": "I2-490",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 148,
+      "input_index": 2220,
+      "sample_index": "I2-504",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 149,
+      "input_index": 2224,
+      "sample_index": "I2-508",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 150,
+      "input_index": 2225,
+      "sample_index": "I2-509",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 151,
+      "input_index": 2231,
+      "sample_index": "I2-515",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 152,
+      "input_index": 2237,
+      "sample_index": "I2-521",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 153,
+      "input_index": 2246,
+      "sample_index": "I2-530",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 154,
+      "input_index": 2248,
+      "sample_index": "I2-532",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 155,
+      "input_index": 2258,
+      "sample_index": "I2-542",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 156,
+      "input_index": 2275,
+      "sample_index": "I2-559",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 157,
+      "input_index": 2299,
+      "sample_index": "I2-583",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I2"
+    },
+    {
+      "annotation_id": 158,
+      "input_index": 2316,
+      "sample_index": "I3-2",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 159,
+      "input_index": 2317,
+      "sample_index": "I3-3",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 160,
+      "input_index": 2335,
+      "sample_index": "I3-21",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 161,
+      "input_index": 2348,
+      "sample_index": "I3-34",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 162,
+      "input_index": 2353,
+      "sample_index": "I3-39",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 163,
+      "input_index": 2363,
+      "sample_index": "I3-49",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 164,
+      "input_index": 2365,
+      "sample_index": "I3-51",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 165,
+      "input_index": 2377,
+      "sample_index": "I3-63",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 166,
+      "input_index": 2386,
+      "sample_index": "I3-72",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 167,
+      "input_index": 2390,
+      "sample_index": "I3-76",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 168,
+      "input_index": 2403,
+      "sample_index": "I3-89",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 169,
+      "input_index": 2404,
+      "sample_index": "I3-90",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 170,
+      "input_index": 2405,
+      "sample_index": "I3-91",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 171,
+      "input_index": 2417,
+      "sample_index": "I3-103",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 172,
+      "input_index": 2421,
+      "sample_index": "I3-107",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 173,
+      "input_index": 2422,
+      "sample_index": "I3-108",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 174,
+      "input_index": 2432,
+      "sample_index": "I3-118",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 175,
+      "input_index": 2441,
+      "sample_index": "I3-127",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 176,
+      "input_index": 2470,
+      "sample_index": "I3-156",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 177,
+      "input_index": 2481,
+      "sample_index": "I3-167",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 178,
+      "input_index": 2482,
+      "sample_index": "I3-168",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 179,
+      "input_index": 2485,
+      "sample_index": "I3-171",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 180,
+      "input_index": 2487,
+      "sample_index": "I3-173",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 181,
+      "input_index": 2491,
+      "sample_index": "I3-177",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 182,
+      "input_index": 2522,
+      "sample_index": "I3-208",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 183,
+      "input_index": 2531,
+      "sample_index": "I3-217",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 184,
+      "input_index": 2557,
+      "sample_index": "I3-243",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 185,
+      "input_index": 2561,
+      "sample_index": "I3-247",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 186,
+      "input_index": 2574,
+      "sample_index": "I3-260",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 187,
+      "input_index": 2613,
+      "sample_index": "I3-299",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 188,
+      "input_index": 2620,
+      "sample_index": "I3-306",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 189,
+      "input_index": 2621,
+      "sample_index": "I3-307",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 190,
+      "input_index": 2639,
+      "sample_index": "I3-325",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 191,
+      "input_index": 2651,
+      "sample_index": "I3-337",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 192,
+      "input_index": 2654,
+      "sample_index": "I3-340",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 193,
+      "input_index": 2659,
+      "sample_index": "I3-345",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 194,
+      "input_index": 2660,
+      "sample_index": "I3-346",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 195,
+      "input_index": 2667,
+      "sample_index": "I3-353",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 196,
+      "input_index": 2668,
+      "sample_index": "I3-354",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 197,
+      "input_index": 2680,
+      "sample_index": "I3-366",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 198,
+      "input_index": 2706,
+      "sample_index": "I3-392",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 199,
+      "input_index": 2708,
+      "sample_index": "I3-394",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 200,
+      "input_index": 2712,
+      "sample_index": "I3-398",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 201,
+      "input_index": 2716,
+      "sample_index": "I3-402",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 202,
+      "input_index": 2729,
+      "sample_index": "I3-415",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 203,
+      "input_index": 2748,
+      "sample_index": "I3-434",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 204,
+      "input_index": 2756,
+      "sample_index": "I3-442",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 205,
+      "input_index": 2773,
+      "sample_index": "I3-459",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 206,
+      "input_index": 2780,
+      "sample_index": "I3-466",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 207,
+      "input_index": 2787,
+      "sample_index": "I3-473",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 208,
+      "input_index": 2790,
+      "sample_index": "I3-476",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 209,
+      "input_index": 2802,
+      "sample_index": "I3-488",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 210,
+      "input_index": 2803,
+      "sample_index": "I3-489",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 211,
+      "input_index": 2815,
+      "sample_index": "I3-501",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 212,
+      "input_index": 2822,
+      "sample_index": "I3-508",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 213,
+      "input_index": 2823,
+      "sample_index": "I3-509",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 214,
+      "input_index": 2839,
+      "sample_index": "I3-525",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 215,
+      "input_index": 2855,
+      "sample_index": "I3-541",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 216,
+      "input_index": 2858,
+      "sample_index": "I3-544",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I3"
+    },
+    {
+      "annotation_id": 217,
+      "input_index": 2860,
+      "sample_index": "I4-1",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 218,
+      "input_index": 2874,
+      "sample_index": "I4-15",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 219,
+      "input_index": 2875,
+      "sample_index": "I4-16",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 220,
+      "input_index": 2892,
+      "sample_index": "I4-33",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 221,
+      "input_index": 2897,
+      "sample_index": "I4-38",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 222,
+      "input_index": 2935,
+      "sample_index": "I4-76",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 223,
+      "input_index": 2938,
+      "sample_index": "I4-79",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 224,
+      "input_index": 2945,
+      "sample_index": "I4-86",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 225,
+      "input_index": 2964,
+      "sample_index": "I4-105",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 226,
+      "input_index": 2981,
+      "sample_index": "I4-122",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 227,
+      "input_index": 2987,
+      "sample_index": "I4-128",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 228,
+      "input_index": 3005,
+      "sample_index": "I4-146",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 229,
+      "input_index": 3012,
+      "sample_index": "I4-153",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 230,
+      "input_index": 3030,
+      "sample_index": "I4-171",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 231,
+      "input_index": 3034,
+      "sample_index": "I4-175",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 232,
+      "input_index": 3051,
+      "sample_index": "I4-192",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 233,
+      "input_index": 3059,
+      "sample_index": "I4-200",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 234,
+      "input_index": 3060,
+      "sample_index": "I4-201",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 235,
+      "input_index": 3065,
+      "sample_index": "I4-206",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 236,
+      "input_index": 3078,
+      "sample_index": "I4-219",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 237,
+      "input_index": 3078,
+      "sample_index": "I4-219",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 238,
+      "input_index": 3081,
+      "sample_index": "I4-222",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 239,
+      "input_index": 3083,
+      "sample_index": "I4-224",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 240,
+      "input_index": 3087,
+      "sample_index": "I4-228",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 241,
+      "input_index": 3096,
+      "sample_index": "I4-237",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 242,
+      "input_index": 3113,
+      "sample_index": "I4-254",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 243,
+      "input_index": 3114,
+      "sample_index": "I4-255",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 244,
+      "input_index": 3119,
+      "sample_index": "I4-260",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 245,
+      "input_index": 3120,
+      "sample_index": "I4-261",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 246,
+      "input_index": 3141,
+      "sample_index": "I4-282",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 247,
+      "input_index": 3143,
+      "sample_index": "I4-284",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 248,
+      "input_index": 3150,
+      "sample_index": "I4-291",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 249,
+      "input_index": 3164,
+      "sample_index": "I4-305",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "I4"
+    },
+    {
+      "annotation_id": 250,
+      "input_index": 5,
+      "sample_index": "U1-5",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 251,
+      "input_index": 11,
+      "sample_index": "U1-11",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 252,
+      "input_index": 12,
+      "sample_index": "U1-12",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 253,
+      "input_index": 31,
+      "sample_index": "U1-31",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 254,
+      "input_index": 31,
+      "sample_index": "U1-31",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 255,
+      "input_index": 51,
+      "sample_index": "U1-51",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 256,
+      "input_index": 57,
+      "sample_index": "U1-57",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 257,
+      "input_index": 81,
+      "sample_index": "U1-81",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 258,
+      "input_index": 97,
+      "sample_index": "U1-97",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 259,
+      "input_index": 113,
+      "sample_index": "U1-113",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 260,
+      "input_index": 132,
+      "sample_index": "U1-132",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 261,
+      "input_index": 157,
+      "sample_index": "U1-157",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 262,
+      "input_index": 165,
+      "sample_index": "U1-165",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 263,
+      "input_index": 189,
+      "sample_index": "U1-189",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 264,
+      "input_index": 201,
+      "sample_index": "U1-201",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 265,
+      "input_index": 202,
+      "sample_index": "U1-202",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 266,
+      "input_index": 212,
+      "sample_index": "U1-212",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 267,
+      "input_index": 215,
+      "sample_index": "U1-215",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 268,
+      "input_index": 219,
+      "sample_index": "U1-219",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 269,
+      "input_index": 222,
+      "sample_index": "U1-222",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 270,
+      "input_index": 228,
+      "sample_index": "U1-228",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 271,
+      "input_index": 230,
+      "sample_index": "U1-230",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 272,
+      "input_index": 252,
+      "sample_index": "U1-252",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 273,
+      "input_index": 255,
+      "sample_index": "U1-255",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 274,
+      "input_index": 264,
+      "sample_index": "U1-264",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 275,
+      "input_index": 266,
+      "sample_index": "U1-266",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 276,
+      "input_index": 292,
+      "sample_index": "U1-292",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 277,
+      "input_index": 312,
+      "sample_index": "U1-312",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 278,
+      "input_index": 317,
+      "sample_index": "U1-317",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 279,
+      "input_index": 335,
+      "sample_index": "U1-335",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 280,
+      "input_index": 357,
+      "sample_index": "U1-357",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 281,
+      "input_index": 360,
+      "sample_index": "U1-360",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 282,
+      "input_index": 364,
+      "sample_index": "U1-364",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 283,
+      "input_index": 366,
+      "sample_index": "U1-366",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 284,
+      "input_index": 371,
+      "sample_index": "U1-371",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 285,
+      "input_index": 375,
+      "sample_index": "U1-375",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 286,
+      "input_index": 387,
+      "sample_index": "U1-387",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 287,
+      "input_index": 398,
+      "sample_index": "U1-398",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 288,
+      "input_index": 404,
+      "sample_index": "U1-404",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 289,
+      "input_index": 412,
+      "sample_index": "U1-412",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 290,
+      "input_index": 424,
+      "sample_index": "U1-424",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 291,
+      "input_index": 432,
+      "sample_index": "U1-432",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 292,
+      "input_index": 439,
+      "sample_index": "U1-439",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 293,
+      "input_index": 442,
+      "sample_index": "U1-442",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 294,
+      "input_index": 444,
+      "sample_index": "U1-444",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 295,
+      "input_index": 447,
+      "sample_index": "U1-447",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 296,
+      "input_index": 449,
+      "sample_index": "U1-449",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 297,
+      "input_index": 459,
+      "sample_index": "U1-459",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 298,
+      "input_index": 469,
+      "sample_index": "U1-469",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 299,
+      "input_index": 471,
+      "sample_index": "U1-471",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 300,
+      "input_index": 473,
+      "sample_index": "U1-473",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 301,
+      "input_index": 490,
+      "sample_index": "U1-490",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 302,
+      "input_index": 496,
+      "sample_index": "U1-496",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 303,
+      "input_index": 518,
+      "sample_index": "U1-518",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 304,
+      "input_index": 520,
+      "sample_index": "U1-520",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 305,
+      "input_index": 527,
+      "sample_index": "U1-527",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 306,
+      "input_index": 541,
+      "sample_index": "U1-541",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 307,
+      "input_index": 543,
+      "sample_index": "U1-543",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 308,
+      "input_index": 550,
+      "sample_index": "U1-550",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 309,
+      "input_index": 556,
+      "sample_index": "U1-556",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 310,
+      "input_index": 574,
+      "sample_index": "U1-574",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 311,
+      "input_index": 577,
+      "sample_index": "U1-577",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 312,
+      "input_index": 577,
+      "sample_index": "U1-577",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 313,
+      "input_index": 579,
+      "sample_index": "U1-579",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 314,
+      "input_index": 583,
+      "sample_index": "U1-583",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U1"
+    },
+    {
+      "annotation_id": 315,
+      "input_index": 601,
+      "sample_index": "U2-1",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 316,
+      "input_index": 614,
+      "sample_index": "U2-14",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 317,
+      "input_index": 619,
+      "sample_index": "U2-19",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 318,
+      "input_index": 638,
+      "sample_index": "U2-38",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 319,
+      "input_index": 652,
+      "sample_index": "U2-52",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 320,
+      "input_index": 655,
+      "sample_index": "U2-55",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 321,
+      "input_index": 662,
+      "sample_index": "U2-62",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 322,
+      "input_index": 663,
+      "sample_index": "U2-63",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 323,
+      "input_index": 669,
+      "sample_index": "U2-69",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 324,
+      "input_index": 679,
+      "sample_index": "U2-79",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 325,
+      "input_index": 683,
+      "sample_index": "U2-83",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 326,
+      "input_index": 685,
+      "sample_index": "U2-85",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 327,
+      "input_index": 686,
+      "sample_index": "U2-86",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 328,
+      "input_index": 702,
+      "sample_index": "U2-102",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 329,
+      "input_index": 709,
+      "sample_index": "U2-109",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 330,
+      "input_index": 735,
+      "sample_index": "U2-135",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 331,
+      "input_index": 758,
+      "sample_index": "U2-158",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 332,
+      "input_index": 763,
+      "sample_index": "U2-163",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 333,
+      "input_index": 807,
+      "sample_index": "U2-207",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 334,
+      "input_index": 816,
+      "sample_index": "U2-216",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 335,
+      "input_index": 823,
+      "sample_index": "U2-223",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 336,
+      "input_index": 835,
+      "sample_index": "U2-235",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 337,
+      "input_index": 853,
+      "sample_index": "U2-253",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 338,
+      "input_index": 858,
+      "sample_index": "U2-258",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 339,
+      "input_index": 860,
+      "sample_index": "U2-260",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 340,
+      "input_index": 861,
+      "sample_index": "U2-261",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 341,
+      "input_index": 862,
+      "sample_index": "U2-262",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 342,
+      "input_index": 868,
+      "sample_index": "U2-268",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 343,
+      "input_index": 872,
+      "sample_index": "U2-272",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 344,
+      "input_index": 874,
+      "sample_index": "U2-274",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 345,
+      "input_index": 882,
+      "sample_index": "U2-282",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 346,
+      "input_index": 899,
+      "sample_index": "U2-299",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 347,
+      "input_index": 909,
+      "sample_index": "U2-309",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 348,
+      "input_index": 921,
+      "sample_index": "U2-321",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 349,
+      "input_index": 923,
+      "sample_index": "U2-323",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 350,
+      "input_index": 939,
+      "sample_index": "U2-339",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 351,
+      "input_index": 955,
+      "sample_index": "U2-355",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 352,
+      "input_index": 965,
+      "sample_index": "U2-365",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 353,
+      "input_index": 977,
+      "sample_index": "U2-377",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 354,
+      "input_index": 977,
+      "sample_index": "U2-377",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 355,
+      "input_index": 978,
+      "sample_index": "U2-378",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 356,
+      "input_index": 997,
+      "sample_index": "U2-397",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 357,
+      "input_index": 1010,
+      "sample_index": "U2-410",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 358,
+      "input_index": 1011,
+      "sample_index": "U2-411",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 359,
+      "input_index": 1013,
+      "sample_index": "U2-413",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 360,
+      "input_index": 1016,
+      "sample_index": "U2-416",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 361,
+      "input_index": 1035,
+      "sample_index": "U2-435",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 362,
+      "input_index": 1037,
+      "sample_index": "U2-437",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 363,
+      "input_index": 1046,
+      "sample_index": "U2-446",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 364,
+      "input_index": 1071,
+      "sample_index": "U2-471",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 365,
+      "input_index": 1096,
+      "sample_index": "U2-496",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 366,
+      "input_index": 1096,
+      "sample_index": "U2-496",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 367,
+      "input_index": 1103,
+      "sample_index": "U2-503",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 368,
+      "input_index": 1107,
+      "sample_index": "U2-507",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 369,
+      "input_index": 1127,
+      "sample_index": "U2-527",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 370,
+      "input_index": 1135,
+      "sample_index": "U2-535",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 371,
+      "input_index": 1137,
+      "sample_index": "U2-537",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 372,
+      "input_index": 1145,
+      "sample_index": "U2-545",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 373,
+      "input_index": 1151,
+      "sample_index": "U2-551",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 374,
+      "input_index": 1152,
+      "sample_index": "U2-552",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 375,
+      "input_index": 1153,
+      "sample_index": "U2-553",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 376,
+      "input_index": 1158,
+      "sample_index": "U2-558",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 377,
+      "input_index": 1161,
+      "sample_index": "U2-561",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 378,
+      "input_index": 1166,
+      "sample_index": "U2-566",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 379,
+      "input_index": 1167,
+      "sample_index": "U2-567",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 380,
+      "input_index": 1171,
+      "sample_index": "U2-571",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 381,
+      "input_index": 1195,
+      "sample_index": "U2-595",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 382,
+      "input_index": 1198,
+      "sample_index": "U2-598",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 383,
+      "input_index": 1224,
+      "sample_index": "U2-624",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 384,
+      "input_index": 1235,
+      "sample_index": "U2-635",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 385,
+      "input_index": 1254,
+      "sample_index": "U2-654",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 386,
+      "input_index": 1270,
+      "sample_index": "U2-670",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 387,
+      "input_index": 1291,
+      "sample_index": "U2-691",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 388,
+      "input_index": 1298,
+      "sample_index": "U2-698",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 389,
+      "input_index": 1299,
+      "sample_index": "U2-699",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "U2"
+    },
+    {
+      "annotation_id": 390,
+      "input_index": 3172,
+      "sample_index": "X1-5",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 391,
+      "input_index": 3216,
+      "sample_index": "X1-49",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 392,
+      "input_index": 3228,
+      "sample_index": "X1-61",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 393,
+      "input_index": 3231,
+      "sample_index": "X1-64",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 394,
+      "input_index": 3236,
+      "sample_index": "X1-69",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 395,
+      "input_index": 3240,
+      "sample_index": "X1-73",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 396,
+      "input_index": 3240,
+      "sample_index": "X1-73",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 397,
+      "input_index": 3255,
+      "sample_index": "X1-88",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 398,
+      "input_index": 3259,
+      "sample_index": "X1-92",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 399,
+      "input_index": 3260,
+      "sample_index": "X1-93",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 400,
+      "input_index": 3267,
+      "sample_index": "X1-100",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 401,
+      "input_index": 3268,
+      "sample_index": "X1-101",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 402,
+      "input_index": 3275,
+      "sample_index": "X1-108",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 403,
+      "input_index": 3277,
+      "sample_index": "X1-110",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 404,
+      "input_index": 3281,
+      "sample_index": "X1-114",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 405,
+      "input_index": 3287,
+      "sample_index": "X1-120",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 406,
+      "input_index": 3309,
+      "sample_index": "X1-142",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 407,
+      "input_index": 3309,
+      "sample_index": "X1-142",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 408,
+      "input_index": 3315,
+      "sample_index": "X1-148",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 409,
+      "input_index": 3331,
+      "sample_index": "X1-164",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 410,
+      "input_index": 3333,
+      "sample_index": "X1-166",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 411,
+      "input_index": 3335,
+      "sample_index": "X1-168",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 412,
+      "input_index": 3336,
+      "sample_index": "X1-169",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 413,
+      "input_index": 3347,
+      "sample_index": "X1-180",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 414,
+      "input_index": 3352,
+      "sample_index": "X1-185",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 415,
+      "input_index": 3354,
+      "sample_index": "X1-187",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 416,
+      "input_index": 3372,
+      "sample_index": "X1-205",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 417,
+      "input_index": 3379,
+      "sample_index": "X1-212",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 418,
+      "input_index": 3388,
+      "sample_index": "X1-221",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 419,
+      "input_index": 3404,
+      "sample_index": "X1-237",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 420,
+      "input_index": 3419,
+      "sample_index": "X1-252",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 421,
+      "input_index": 3430,
+      "sample_index": "X1-263",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 422,
+      "input_index": 3435,
+      "sample_index": "X1-268",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 423,
+      "input_index": 3447,
+      "sample_index": "X1-280",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 424,
+      "input_index": 3448,
+      "sample_index": "X1-281",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 425,
+      "input_index": 3454,
+      "sample_index": "X1-287",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 426,
+      "input_index": 3459,
+      "sample_index": "X1-292",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 427,
+      "input_index": 3466,
+      "sample_index": "X1-299",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 428,
+      "input_index": 3516,
+      "sample_index": "X1-349",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 429,
+      "input_index": 3536,
+      "sample_index": "X1-369",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 430,
+      "input_index": 3538,
+      "sample_index": "X1-371",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 431,
+      "input_index": 3539,
+      "sample_index": "X1-372",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 432,
+      "input_index": 3539,
+      "sample_index": "X1-372",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 433,
+      "input_index": 3544,
+      "sample_index": "X1-377",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 434,
+      "input_index": 3557,
+      "sample_index": "X1-390",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 435,
+      "input_index": 3568,
+      "sample_index": "X1-401",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 436,
+      "input_index": 3573,
+      "sample_index": "X1-406",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 437,
+      "input_index": 3574,
+      "sample_index": "X1-407",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 438,
+      "input_index": 3579,
+      "sample_index": "X1-412",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 439,
+      "input_index": 3601,
+      "sample_index": "X1-434",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 440,
+      "input_index": 3602,
+      "sample_index": "X1-435",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 441,
+      "input_index": 3606,
+      "sample_index": "X1-439",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 442,
+      "input_index": 3608,
+      "sample_index": "X1-441",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 443,
+      "input_index": 3611,
+      "sample_index": "X1-444",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 444,
+      "input_index": 3648,
+      "sample_index": "X1-481",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 445,
+      "input_index": 3682,
+      "sample_index": "X1-515",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 446,
+      "input_index": 3699,
+      "sample_index": "X1-532",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 447,
+      "input_index": 3705,
+      "sample_index": "X1-538",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 448,
+      "input_index": 3714,
+      "sample_index": "X1-547",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 449,
+      "input_index": 3718,
+      "sample_index": "X1-551",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 450,
+      "input_index": 3725,
+      "sample_index": "X1-558",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 451,
+      "input_index": 3732,
+      "sample_index": "X1-565",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 452,
+      "input_index": 3735,
+      "sample_index": "X1-568",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 453,
+      "input_index": 3753,
+      "sample_index": "X1-586",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X1"
+    },
+    {
+      "annotation_id": 454,
+      "input_index": 3760,
+      "sample_index": "X2-3",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 455,
+      "input_index": 3763,
+      "sample_index": "X2-6",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 456,
+      "input_index": 3769,
+      "sample_index": "X2-12",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 457,
+      "input_index": 3781,
+      "sample_index": "X2-24",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 458,
+      "input_index": 3788,
+      "sample_index": "X2-31",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 459,
+      "input_index": 3790,
+      "sample_index": "X2-33",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 460,
+      "input_index": 3797,
+      "sample_index": "X2-40",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 461,
+      "input_index": 3810,
+      "sample_index": "X2-53",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 462,
+      "input_index": 3817,
+      "sample_index": "X2-60",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 463,
+      "input_index": 3826,
+      "sample_index": "X2-69",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 464,
+      "input_index": 3831,
+      "sample_index": "X2-74",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 465,
+      "input_index": 3836,
+      "sample_index": "X2-79",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 466,
+      "input_index": 3839,
+      "sample_index": "X2-82",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 467,
+      "input_index": 3844,
+      "sample_index": "X2-87",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 468,
+      "input_index": 3858,
+      "sample_index": "X2-101",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 469,
+      "input_index": 3860,
+      "sample_index": "X2-103",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 470,
+      "input_index": 3867,
+      "sample_index": "X2-110",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 471,
+      "input_index": 3877,
+      "sample_index": "X2-120",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 472,
+      "input_index": 3878,
+      "sample_index": "X2-121",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 473,
+      "input_index": 3885,
+      "sample_index": "X2-128",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 474,
+      "input_index": 3912,
+      "sample_index": "X2-155",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 475,
+      "input_index": 3919,
+      "sample_index": "X2-162",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 476,
+      "input_index": 3935,
+      "sample_index": "X2-178",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 477,
+      "input_index": 3951,
+      "sample_index": "X2-194",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 478,
+      "input_index": 3965,
+      "sample_index": "X2-208",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 479,
+      "input_index": 3998,
+      "sample_index": "X2-241",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 480,
+      "input_index": 4001,
+      "sample_index": "X2-244",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 481,
+      "input_index": 4010,
+      "sample_index": "X2-253",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 482,
+      "input_index": 4015,
+      "sample_index": "X2-258",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 483,
+      "input_index": 4028,
+      "sample_index": "X2-271",
+      "tested_model": "gpt-5.5",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 484,
+      "input_index": 4042,
+      "sample_index": "X2-285",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 485,
+      "input_index": 4042,
+      "sample_index": "X2-285",
+      "tested_model": "qwen3.5-plus",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 486,
+      "input_index": 4058,
+      "sample_index": "X2-301",
+      "tested_model": "qwen3.5-35b-a3b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 487,
+      "input_index": 4073,
+      "sample_index": "X2-316",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 488,
+      "input_index": 4086,
+      "sample_index": "X2-329",
+      "tested_model": "llama-3.1-8b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 489,
+      "input_index": 4091,
+      "sample_index": "X2-334",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 490,
+      "input_index": 4094,
+      "sample_index": "X2-337",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 491,
+      "input_index": 4094,
+      "sample_index": "X2-337",
+      "tested_model": "qwen3.5-122b-a10b",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 492,
+      "input_index": 4103,
+      "sample_index": "X2-346",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 493,
+      "input_index": 4115,
+      "sample_index": "X2-358",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 494,
+      "input_index": 4130,
+      "sample_index": "X2-373",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 495,
+      "input_index": 4136,
+      "sample_index": "X2-379",
+      "tested_model": "deepseek-v4-pro",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 496,
+      "input_index": 4147,
+      "sample_index": "X2-390",
+      "tested_model": "deepseek-v4-flash",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 497,
+      "input_index": 4170,
+      "sample_index": "X2-413",
+      "tested_model": "llama-3.1-70b-instruct",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 498,
+      "input_index": 4183,
+      "sample_index": "X2-426",
+      "tested_model": "claude-sonnet-4-6",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 499,
+      "input_index": 4183,
+      "sample_index": "X2-426",
+      "tested_model": "gemini-3.1-pro-preview",
+      "target_error_type": "X2"
+    },
+    {
+      "annotation_id": 500,
+      "input_index": 4187,
+      "sample_index": "X2-430",
+      "tested_model": "qwen3.5-397b-a17b",
+      "target_error_type": "X2"
+    }
+  ]
+}

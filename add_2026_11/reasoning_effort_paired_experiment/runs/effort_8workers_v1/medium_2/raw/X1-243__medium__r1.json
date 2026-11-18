@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170749167460745048268d9d6tBocmGpW",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901764,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t verify a **dedicated cigar lounge area** at any of the listed open spots from the available information.\n\nThe closest match is **Tootsie’s Orchid Lounge** in Nashville: it’s open until **3:00 a.m.**, has **outdoor seating**, and TVs, making it a strong fit for drinks and the game. However, the data does not confirm a cigar lounge.\n\nIf you prioritize the restaurant side, **Edley’s Bar-B-Que – 12 South** is also open, with outdoor seating and TVs, but it closes earlier—around **9–10 p.m.**"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1783,
+    "completion_tokens": 297,
+    "total_tokens": 2080,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1783,
+    "output_tokens": 297,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

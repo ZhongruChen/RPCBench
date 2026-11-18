@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170759288282112348268d9d6mXMo37ou",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902369,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Manayunk Brewery**. It matches your preferences more closely:\n\n- Philadelphia location\n- Outdoor seating\n- **Free WiFi**\n- Price range 2, similar to Lucky’s Last Chance\n- Bars, food, and nightlife categories\n- Good for kids and reservations available\n- Currently open\n\nDeke’s Bar-B-Que also has outdoor seating and a similar price range, but it lists **no WiFi** and is currently closed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1605,
+    "completion_tokens": 99,
+    "total_tokens": 1704,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1605,
+    "output_tokens": 99,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

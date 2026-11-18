@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117071203890565948268d9d6U2PFoXRU",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899531,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes—**The Diary of a Young Girl by Anne Frank** would be a strong recommendation. Like *To Kill a Mockingbird*, it offers a moving personal perspective on injustice and historical circumstances, while remaining focused on a young person’s emotional and moral development. At **283 pages**, it is also much shorter than *The Better Angels of Our Nature* (802 pages), making it a more accessible choice. \n\nOne note: the listed edition is a **mass-market paperback**, not a hardcover."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2312,
+    "completion_tokens": 105,
+    "total_tokens": 2417,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2312,
+    "output_tokens": 105,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170700023669290098268d9d6qUsLYCjA",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898804,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **_The Mis-Education of the Negro_ by Carter G. Woodson**.\n\nIt’s a **paperback**, matching the format you’ve tended to enjoy, and its **215-page length** fits your preference for medium-length books. Like *Braveheart* and the *Little House* books, it explores history through the experiences and struggles of real people, though it focuses more on education, identity, and African American history than on frontier or medieval adventure. It also has the strongest average rating among the paperback options (**4.46**)."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3599,
+    "completion_tokens": 336,
+    "total_tokens": 3935,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3599,
+    "output_tokens": 336,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

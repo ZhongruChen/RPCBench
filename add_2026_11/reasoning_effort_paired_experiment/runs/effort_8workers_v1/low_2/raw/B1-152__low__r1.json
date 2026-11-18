@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170726234349430078268d9d6ZlAQXbBd",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900384,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The best under-$20 pick is the **HarderWill Deadlift Jack Alternative (1 Pair)**.\n\n- **Price:** $16.82  \n- **Rating:** 4.7/5 from 794 ratings  \n- **Why it fits:** Specifically designed to make loading and unloading weight plates easier for deadlifts, CrossFit, powerlifting, and weightlifting. It’s a compact iron pair suitable for a home gym.\n\nThe towels are cheaper than the other options but aren’t lifting equipment. The weightlifting belt and resistance-band set exceed $20.\n\nI can’t place the order directly, but you can purchase the HarderWill pair from the **HarderWill** store for **$16.82**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1212,
+    "completion_tokens": 193,
+    "total_tokens": 1405,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1212,
+    "output_tokens": 193,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

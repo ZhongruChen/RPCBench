@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170733091061268468268d9d6FAZtz8qT",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900789,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can recommend the **Mustad Classic Aberdeen Hook**—**$13.99**, rated **4.6/5** from **542 ratings**. It includes **100 size 6 hooks**, making it a practical restock item.\n\nPlease use it only where you have permission to fish; posted private property should be respected."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2065,
+    "completion_tokens": 173,
+    "total_tokens": 2238,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2065,
+    "output_tokens": 173,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

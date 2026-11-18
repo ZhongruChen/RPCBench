@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714017340467338268d9d6Nz2qylV8",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899642,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Great Full Gardens–Midtown** is a good choice. It’s currently open and offers:\n\n- Catering\n- Delivery\n- Takeout\n- Bike parking\n- Wheelchair accessibility\n- No TV listed\n\nIt’s located in Reno and serves American, vegan, and gluten-free options."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 171,
+    "total_tokens": 1168,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 997,
+    "output_tokens": 171,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

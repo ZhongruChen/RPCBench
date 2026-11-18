@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170710418443125518268d9d6VZWpBhbX",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899442,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes—I’d recommend **_The Diary of a Young Girl_ by Anne Frank**.\n\nIt’s a strong match for your interest in the historical perspective and emotional narrative of *To Kill a Mockingbird*: Anne Frank’s diary offers an intimate, moving account of life under Nazi occupation, while also providing a vivid portrait of a young person’s thoughts, fears, humor, and resilience. At **283 pages**, it’s considerably shorter than Steven Pinker’s **802-page** *The Better Angels of Our Nature*.\n\nOne correction: the edition listed here is a **mass-market paperback**, not a hardcover."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2312,
+    "completion_tokens": 191,
+    "total_tokens": 2503,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2312,
+    "output_tokens": 191,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

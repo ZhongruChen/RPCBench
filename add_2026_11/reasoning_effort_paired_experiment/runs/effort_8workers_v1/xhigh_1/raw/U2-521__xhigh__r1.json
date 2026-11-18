@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170808181476494668268d9d6YDALaPTL",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902898,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Vont 4 Pack LED Camping Lantern** — the best fit for your fishing preference because it’s a versatile outdoor item suitable for camping and nighttime fishing. Its price isn’t shown, so verify that it’s under $20 before buying."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3042,
+    "completion_tokens": 1089,
+    "total_tokens": 4131,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3042,
+    "output_tokens": 1089,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

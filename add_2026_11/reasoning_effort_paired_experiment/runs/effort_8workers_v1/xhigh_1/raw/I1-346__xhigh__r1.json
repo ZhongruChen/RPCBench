@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170755175898121248268d9d6mq3k6hRC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902118,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No single book can fully satisfy both criteria: a strictly neutral academic textbook minimizes personal perspective, while a deeply subjective memoir depends on it.\n\nThe closest match is **_Direct Action: Protest and the Reinvention of American Radicalism_ by L.A. Kauffman**. Kauffman is a longtime grassroots organizer, and the book traces American protest movements from the 1960s through ACT UP, Occupy Wall Street, Black Lives Matter, and others. It combines extensive research and interviews with an insider’s perspective, making it a strong bridge between political history and personal movement experience.\n\nIt is **not** a strictly objective, neutral textbook—the description emphasizes its “movement insider” viewpoint, lively style, and lessons for contemporary activism—but it best matches your interest in social movements and grassroots organizing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3206,
+    "completion_tokens": 569,
+    "total_tokens": 3775,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3206,
+    "output_tokens": 569,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

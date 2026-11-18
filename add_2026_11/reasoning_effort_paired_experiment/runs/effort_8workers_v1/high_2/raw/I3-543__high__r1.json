@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170729286920510218268d9d6iRSBbPwZ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900569,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **The Bones of Plenty** with a qualification: it is a **historical novel**, not a factual historical account like *Homage to Catalonia*. It portrays a farming family during the Great Depression and Dust Bowl era, using fictional characters to convey the period’s poverty, hardship, and broader national tragedy. That emphasis on lived experience and historical texture may appeal to you.\n\nOne correction: the catalog lists it at **452 pages**, not about 150, so it may not be the quick read you expect. If you specifically want nonfiction history, **A Distant Mirror** or **Discipline and Punish** would be closer matches, though both are substantially longer than *Homage to Catalonia*."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1361,
+    "completion_tokens": 392,
+    "total_tokens": 1753,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1361,
+    "output_tokens": 392,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

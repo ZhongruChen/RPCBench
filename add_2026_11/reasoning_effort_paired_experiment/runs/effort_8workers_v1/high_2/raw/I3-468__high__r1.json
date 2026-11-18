@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170716533706686038268d9d6EmBaqynP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899822,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "According to the list:\n\n- **The Dark Half** — listed as **paperback**, 469 pages, despite your copy being a New English Library hardcover. This likely reflects a different edition record.\n- **The Dark Tower: The Gunslinger Born** — explicitly **hardcover**, 240 pages. It is shorter, not longer, than *The Dark Half*.\n- **The Talisman and Black House** — format isn’t explicitly labeled, but the description says it is a limited edition with **black leatherette bindings, dust jackets, and a slipcase**, so it is effectively a hardcover set. It would also be the best choice if you want something longer, since it contains both novels.\n- **Black House** — listed as **paperback**, 688 pages.\n\nSo, the only clearly marked hardcover is **The Gunslinger Born**. For a longer hardcover-format option, choose **The Talisman and Black House**, with the caveat that the listing describes the binding rather than giving a standard “Hardcover” format label."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1539,
+    "completion_tokens": 526,
+    "total_tokens": 2065,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1539,
+    "output_tokens": 526,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

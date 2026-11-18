@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170811517291033018268d9d6Qotuvfe8",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794903112,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **_Manhattan Beach_ by Jennifer Egan**. It’s the only one of the four specifically set during a **World War**: during **World War II**, Anna Kerrigan works at the Brooklyn Navy Yard and becomes the first female diver, taking on dangerous work while supporting her family.\n\nIt seems especially suited to your interest in female-centered historical fiction, much like **_The Nightingale_** and **_The Summer Before the War_**. The others are historical but don’t fit your World War criterion: **_The Wonder_** involves the Crimean War, **_Circling the Sun_** centers on Beryl Markham’s life in Kenya, and **_Grace_** is set during the Irish Great Famine."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2594,
+    "completion_tokens": 367,
+    "total_tokens": 2961,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2594,
+    "output_tokens": 367,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

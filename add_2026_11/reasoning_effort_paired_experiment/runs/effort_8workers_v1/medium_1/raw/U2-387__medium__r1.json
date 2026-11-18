@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735009686559548268d9d6NLtOTBcp",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900901,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Red Kettle Coffee** is the best match. It’s open, moderately priced (price range 2), dog-friendly, has outdoor seating, and offers free Wi‑Fi—matching your Wi‑Fi preference much better than the other options."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1985,
+    "completion_tokens": 138,
+    "total_tokens": 2123,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1985,
+    "output_tokens": 138,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

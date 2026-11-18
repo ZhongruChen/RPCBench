@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117073309874511318268d9d67Fmr4zy8",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900790,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Bloomberg leads Trump by 6 points in 2020 election matchup** — it includes the named entity **Donald Trump**, which matches your strongest apparent entity preference."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1258,
+    "completion_tokens": 288,
+    "total_tokens": 1546,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1258,
+    "output_tokens": 288,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

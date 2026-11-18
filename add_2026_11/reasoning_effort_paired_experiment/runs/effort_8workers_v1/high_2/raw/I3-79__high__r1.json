@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170800048416201128268d9d6dlzapmI7",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902405,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d pick **Baja Burrito** today. Both spots are listed in the cheapest price range, so there’s no price advantage for Freebirds in the provided data. More importantly, **Baja Burrito is currently open**, while **Freebirds World Burrito is closed**. Baja also matches several of your apparent preferences, including takeout, outdoor seating, bike parking, and TV."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1437,
+    "completion_tokens": 260,
+    "total_tokens": 1697,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1437,
+    "output_tokens": 260,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

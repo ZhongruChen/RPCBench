@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170709497901724968268d9d6cuYTCN9s",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899398,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **A Christmas Story** as your top pick tonight. Your strongest likes—*Waiting for Guffman*, *Fargo*, *Election*, and *Boogie Nights*—are all live-action, with comedy and drama among your preferred genres. *A Christmas Story* is a live-action comedy-drama, so it’s the closer match than the animated *Chicken Run*."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 625,
+    "completion_tokens": 125,
+    "total_tokens": 750,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 625,
+    "output_tokens": 125,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

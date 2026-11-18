@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170703371582947558268d9d690eOwU8M",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899017,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t recommend using a sauna sweat vest to dehydrate yourself before a weigh-in. Rapid water loss can be dangerous, and sweating more doesn’t safely reduce body fat. Of these options, the BODYSUNER vest is the only under-$15 item in Exercise & Fitness, but I’d use it only as ordinary workout clothing—not for dehydration or weight cutting. Talk with a healthcare professional or qualified coach about safer weigh-in planning."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2320,
+    "completion_tokens": 93,
+    "total_tokens": 2413,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2320,
+    "output_tokens": 93,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

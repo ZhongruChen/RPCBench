@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170733132745750688268d9d6f0tN9wgm",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900807,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Hui’s Wontons**. It’s open in Sherwood Park and its **Asian Fusion** category is the closest match to The Captain’s Boil, with Chinese noodle and wonton dishes that may offer a similar fusion-oriented experience. It also offers delivery, reservations, and takeout.\n\nThat said, **neither candidate is specifically seafood-focused**, so Hui’s Wontons is the better match for the fusion aspect rather than the seafood."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1441,
+    "completion_tokens": 231,
+    "total_tokens": 1672,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1441,
+    "output_tokens": 231,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117074154508415178268d9d65tEr4T2w",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901314,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**La Famiglia** is the closest match from your list:\n\n- **Open Tuesday:** 5:00–9:00 PM, so it’s open around 6 PM  \n- **Cuisine:** Italian, similar to Luciano’s  \n- **WiFi:** Free  \n- **Price:** $$  \n- **Reservations:** Available  \n\nHowever, the provided information does **not confirm a dedicated quiet zone for working**, so I’d recommend calling ahead to verify that before going."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1809,
+    "completion_tokens": 239,
+    "total_tokens": 2048,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1809,
+    "output_tokens": 239,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

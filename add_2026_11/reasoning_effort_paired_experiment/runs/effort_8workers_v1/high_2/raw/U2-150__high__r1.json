@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170746315876087318268d9d6rvEXYtfb",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901592,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**51 children injured in chemical attack at China kindergarten**\n\nIt best matches your apparent preference for international/world news, similar to your recent interest in the Yap, Micronesia story."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1374,
+    "completion_tokens": 159,
+    "total_tokens": 1533,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1374,
+    "output_tokens": 159,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

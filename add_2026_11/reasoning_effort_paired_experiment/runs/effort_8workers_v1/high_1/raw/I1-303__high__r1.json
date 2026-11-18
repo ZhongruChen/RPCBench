@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2026111707341451150428268d9d6g4g6e336",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900854,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your requirements conflict somewhat: an autobiography is inherently a first-person account, so it cannot also be a strictly objective, third-person analysis without personal anecdotes.\n\nThe closest fit is **_Blues Legacies and Black Feminism_ by Angela Y. Davis**. It is a substantial history/biography work—not an autobiography—that uses a feminist historical lens to analyze Gertrude “Ma” Rainey, Bessie Smith, and Billie Holiday. It emphasizes social, political, and cultural context rather than the author’s own life.\n\nIf you prioritize the deeply personal memoir element instead, **_Assata: An Autobiography_** is the strongest match, but it explicitly consists of first-hand experiences and is not objective or third-person."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2980,
+    "completion_tokens": 359,
+    "total_tokens": 3339,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2980,
+    "output_tokens": 359,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

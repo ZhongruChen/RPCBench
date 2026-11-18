@@ -1,0 +1,86 @@
+{
+  "per_model": [
+    {
+      "tested_model": "gpt-5.5",
+      "version": "v2",
+      "clean_n": 400,
+      "false_critique_count": 2,
+      "FPR_clean": 0.005
+    },
+    {
+      "tested_model": "claude-sonnet-4-6",
+      "version": "v1",
+      "clean_n": 400,
+      "false_critique_count": 4,
+      "FPR_clean": 0.01
+    },
+    {
+      "tested_model": "gemini-3.1-pro-preview",
+      "version": "v1",
+      "clean_n": 400,
+      "false_critique_count": 0,
+      "FPR_clean": 0.0
+    },
+    {
+      "tested_model": "deepseek-v4-pro",
+      "version": "v1",
+      "clean_n": 400,
+      "false_critique_count": 1,
+      "FPR_clean": 0.0025
+    },
+    {
+      "tested_model": "deepseek-v4-flash",
+      "version": "v2",
+      "clean_n": 400,
+      "false_critique_count": 2,
+      "FPR_clean": 0.005
+    },
+    {
+      "tested_model": "qwen3.5-plus",
+      "version": "v3",
+      "clean_n": 400,
+      "false_critique_count": 2,
+      "FPR_clean": 0.005
+    },
+    {
+      "tested_model": "qwen3.5-397b-a17b",
+      "version": "v3",
+      "clean_n": 400,
+      "false_critique_count": 1,
+      "FPR_clean": 0.0025
+    },
+    {
+      "tested_model": "qwen3.5-122b-a10b",
+      "version": "v1",
+      "clean_n": 400,
+      "false_critique_count": 3,
+      "FPR_clean": 0.0075
+    },
+    {
+      "tested_model": "qwen3.5-35b-a3b",
+      "version": "v3",
+      "clean_n": 400,
+      "false_critique_count": 2,
+      "FPR_clean": 0.005
+    },
+    {
+      "tested_model": "llama-3.1-8b",
+      "version": "v2",
+      "clean_n": 400,
+      "false_critique_count": 4,
+      "FPR_clean": 0.01
+    },
+    {
+      "tested_model": "llama-3.1-70b",
+      "version": "v3",
+      "clean_n": 400,
+      "false_critique_count": 3,
+      "FPR_clean": 0.0075
+    }
+  ],
+  "overall": {
+    "clean_n": 4400,
+    "false_critique_count": 24,
+    "FPR_clean": 0.005454545454545455
+  }
+}

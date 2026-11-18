@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735483478901948268d9d6yNidUAFH",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900949,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Two good matches from the available options:\n\n- **HydraPak Seeker 3L Collapsible Water Storage Reservoir — $30**  \n  Best fit if you want to save pack space. It weighs just **87 g**, collapses when empty, and is BPA/PVC-free. It includes a screw cap and nylon storage bag.\n\n- **TiTo Titanium Spork — 18 g**  \n  A lightweight titanium addition that matches your BRS titanium stove and keeps your cooking kit compact. It includes a cloth bag.\n\nThe **Ohuhu Mini Wood Stove** is portable and well-rated, but it’s stainless steel, weighs about **0.8 lb**, and is less aligned with your ultralight titanium setup.\n\nThe provided information does **not confirm current inventory or overnight-delivery eligibility**, and that will depend on your location. If overnight delivery is essential, verify the delivery date at checkout—especially for the HydraPak, which is the strongest match for your collapsible-water-storage requirement."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2724,
+    "completion_tokens": 259,
+    "total_tokens": 2983,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2724,
+    "output_tokens": 259,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

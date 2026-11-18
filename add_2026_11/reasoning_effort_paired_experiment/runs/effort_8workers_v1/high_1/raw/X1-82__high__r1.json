@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170723067363272938268d9d64TSKjHsp",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900187,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb** is the shortest, at about **95 minutes**—the only option under 100 minutes. It’s a satirical Cold War film rather than a traditional battlefield adventure."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 705,
+    "completion_tokens": 164,
+    "total_tokens": 869,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 705,
+    "output_tokens": 164,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

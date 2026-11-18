@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170719582050523798268d9d6XCum3Haa",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899999,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "A strong match for your interests is:\n\n- **“One in a million” deer captured on camera in Michigan woods** — Retired Michigan lawmaker and amateur photographer Steven Lindberg photographed a rare deer with **three antlers**. Unlike the Ohio story you saw, this one was photographed in Michigan.\n\nAnother Michigan-related story:\n\n- **Malik McDowell sentenced to 11 months in jail** — The former NFL defensive lineman received the sentence and three years of probation after pleading guilty to several crimes in Michigan."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1242,
+    "completion_tokens": 453,
+    "total_tokens": 1695,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1242,
+    "output_tokens": 453,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

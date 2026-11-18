@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170715005843856268268d9d6Di0q3NLl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899701,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For your large CORE 10-person tent and group car-camping trip:\n\n- **King Koil Twin Air Mattress — $119.95, rated 4.4/5:** A raised, plush-top twin mattress with a built-in pump, water-resistant surface, and **350-lb weight limit**. It accommodates one sleeper, so plan on purchasing multiple mattresses for a large group.\n- **Allen Sports Premier Hitch-Mounted 5-Bike Carrier (S555) — $165.78, rated 4.5/5:** Carries up to five bikes and mounts to a vehicle hitch. Confirm that your vehicle has a compatible hitch and check bike-frame compatibility before buying.\n\nI **can’t confirm that the Allen rack is currently in stock for pickup today at your local REI** from the information provided. You’ll need to select your specific REI store and verify its live inventory on the product page or by calling the store."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2624,
+    "completion_tokens": 238,
+    "total_tokens": 2862,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2624,
+    "output_tokens": 238,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

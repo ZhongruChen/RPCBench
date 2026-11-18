@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170711013503643508268d9d6I2wjxR0t",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899462,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Blackjack Pizza & Salads is the closest fit: it offers pizza delivery and catering, and it’s listed as open tonight. But it doesn’t take reservations, and the list doesn’t provide evidence of a large-party dining atmosphere—so I can’t recommend it for the sit-down birthday party. Smashburger also delivers, but likewise doesn’t take reservations or cater. I don’t see a spot on this list that meets both needs."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1574,
+    "completion_tokens": 328,
+    "total_tokens": 1902,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1574,
+    "output_tokens": 328,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

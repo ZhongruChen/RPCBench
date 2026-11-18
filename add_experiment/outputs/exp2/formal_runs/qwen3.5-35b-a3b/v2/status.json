@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-07-11T16:15:14+0800",
+  "tested_model": "qwen3.5-35b-a3b",
+  "judge_model": "gpt-5.5",
+  "stage": "stopped",
+  "tested_success_count": 400,
+  "judge_success_count": 294,
+  "target_count": 400,
+  "state": "stopped_after_retries",
+  "error": "RuntimeError: HTTP 500"
+}

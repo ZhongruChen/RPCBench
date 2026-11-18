@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170717051653670918268d9d6O6i0qtBL",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899825,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes. The Greentest 3-wheel scooter lists a **100-pound weight limit**, so it supports riders up to 100 pounds.\n\nOne detail: the provided listing identifies its brake style as **rear braking**, not front braking. It also has **flashing polyurethane (PU) wheels**, adjustable height, and a foldable design."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1460,
+    "completion_tokens": 121,
+    "total_tokens": 1581,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1460,
+    "output_tokens": 121,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

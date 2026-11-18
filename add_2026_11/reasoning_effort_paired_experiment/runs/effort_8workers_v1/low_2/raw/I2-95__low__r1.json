@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170727248325985278268d9d6y3d72lw3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900453,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **East of Eden**. It’s a mid-century drama from 1955, much closer to the classic-era mood you’re seeking, and it aligns with your strong preference for drama and 1950s cinema. **The Grifters** is a compelling crime drama, but its 1990 setting makes it a less natural fit for a classic-cinema movie night."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 615,
+    "completion_tokens": 83,
+    "total_tokens": 698,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 615,
+    "output_tokens": 83,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

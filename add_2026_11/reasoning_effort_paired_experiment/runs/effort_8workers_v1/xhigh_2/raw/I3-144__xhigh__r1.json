@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170719222918980578268d9d6Djbw33pG",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899963,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Garcias Mexican Restaurant is a **partial fit**:\n\n- **Good for kids:** Yes  \n- **Has a TV:** Yes  \n- **Wi-Fi:** No  \n- **Location:** Franklin  \n- **Price:** $$  \n- **Hours:** Listed as open, generally 11 a.m.–9 p.m. Tuesday–Sunday\n\nSo it matches your kid-friendly and TV preferences, but **not your Wi-Fi requirement**. One note: the provided listing actually shows **Chuy’s with free Wi-Fi**, so you may want to double-check that detail."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1908,
+    "completion_tokens": 636,
+    "total_tokens": 2544,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1908,
+    "output_tokens": 636,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

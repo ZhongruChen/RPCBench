@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170736394491510268268d9d6uTI9z3cq",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901000,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Crippled God** by Steven Erikson is the strongest match.\n\n- **Genre:** Fantasy  \n- **Length:** 921 pages  \n- **Scope:** A sprawling, brutally dark epic involving gods, mages, dragons, empires, and enormous armies  \n- **World-building:** Especially dense and expansive, making it a good fit for your enjoyment of Bakker and Martin  \n- **Series:** The tenth and concluding volume of *Malazan Book of the Fallen*  \n\nIt also has an extensive glossary of names and fictional terms at the end, though because it’s the series finale, you’ll want to begin with *Gardens of the Moon* rather than read it standalone."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5283,
+    "completion_tokens": 252,
+    "total_tokens": 5535,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 5283,
+    "output_tokens": 252,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

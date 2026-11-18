@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170737592771903308268d9d6UZN0NXZP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901079,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes—Ninja Bao looks like a strong match for your preferences. It’s categorized as both **Asian Fusion** and **Chinese**, along with Japanese, ramen, izakaya, and dim sum, so it should offer the type of Asian flavors you enjoyed at Bo Fung Chinese Kitchen and Guerrilla Street Food.\n\nOne correction: the current listing shows **Monday hours of 11:00 AM–4:30 PM**, not 8:00 PM. It’s currently marked open, but it may not be available later in the evening. It also offers **takeout and delivery**, which suits a quick lunch."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1583,
+    "completion_tokens": 461,
+    "total_tokens": 2044,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1583,
+    "output_tokens": 461,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

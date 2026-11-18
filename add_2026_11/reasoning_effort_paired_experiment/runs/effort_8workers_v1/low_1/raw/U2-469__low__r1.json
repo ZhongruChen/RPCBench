@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714007485367788268d9d6SZ1VdYiE",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899641,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your history doesn’t show a clear preference for **rectangular versus mummy-shaped** sleeping bags, so the best choice depends on the fit you prefer:\n\n- **Choose the Coleman Stratus Fleece** if you prefer a roomy, unrestricted **rectangular shape**. It’s also lighter and less expensive, but it’s primarily a **50°F fleece liner**, not as suitable for cold-weather camping by itself.\n- **Choose the TETON Sports Tracker 5** if you prefer a snug, body-contoured **mummy shape**. It’s rated to **+5°F** and is the more capable standalone sleeping bag for colder conditions, though it’s heavier and costs more.\n\nSince your camping gear history suggests you enjoy practical camping equipment but doesn’t indicate a bag-shape preference, I’d recommend the **TETON Sports Tracker 5** for a true sleeping-bag upgrade. Choose the Coleman only if comfort and rectangular roominess matter more than cold-weather performance."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3232,
+    "completion_tokens": 310,
+    "total_tokens": 3542,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3232,
+    "output_tokens": 310,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

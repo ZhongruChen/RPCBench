@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170720382409875438268d9d63ZmKDpRU",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900038,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Renata’s Kitchen** would be the better choice for watching a game outside. It matches Yamitsuki Ramen more closely on the key details: it lists both **outdoor seating and a TV**, plus table service, Wi‑Fi, and a similar mid-range price point.\n\nCedar Park Cafe also lists a TV, but the provided information shows **no outdoor seating**, no Wi‑Fi, and limited daytime hours—closing around 3:00–3:30 p.m. So unless you’ve separately confirmed a patio, Renata’s is the stronger option."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1859,
+    "completion_tokens": 265,
+    "total_tokens": 2124,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1859,
+    "output_tokens": 265,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170742286069998128268d9d6Nv9WAz0W",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901355,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Voyager by Diana Gabaldon** is the best fit.\n\nIt matches your preferred **paperback format**, your preference for **longer books**, and your strongest demonstrated preference: the *Outlander* series and Gabaldon both received high ratings from you. Since you’ve already read *Outlander* and *Dragonfly in Amber*, *Voyager* is the natural next installment—and its 870-page length suits your preference for long reads."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4870,
+    "completion_tokens": 205,
+    "total_tokens": 5075,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 4870,
+    "output_tokens": 205,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

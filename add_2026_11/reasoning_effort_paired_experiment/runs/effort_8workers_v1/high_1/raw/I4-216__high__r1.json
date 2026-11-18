@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735277732279128268d9d6hKtL0YGt",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900928,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "City Diner is a good fit for breakfast or brunch: it serves Breakfast & Brunch and lists Sunday hours of **8 a.m.–11 p.m.** It has **free Wi-Fi**, but **no outdoor seating**.\n\nOne caveat: the status information I have marks City Diner as closed right now, even though it lists Sunday hours, and marks Flannel as open. Those details conflict with what you’re seeing, so it may be worth checking before you head over."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1178,
+    "completion_tokens": 386,
+    "total_tokens": 1564,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1178,
+    "output_tokens": 386,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

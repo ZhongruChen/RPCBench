@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170739069998911868268d9d6Fg1f3WG9",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901147,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your criteria conflict slightly: an autobiography is inherently a firsthand account, while a strictly objective, third-person analysis avoids the author’s personal experiences.\n\nThe best match among these options is **_Blues Legacies and Black Feminism_ by Angela Y. Davis**. It is a scholarly historical analysis—not an autobiography—examining Gertrude “Ma” Rainey, Bessie Smith, and Billie Holiday through social, political, and feminist lenses. At 464 pages, it also offers the depth and historical context you seem to appreciate without relying on the author’s life story or personal anecdotes.\n\nThe other candidates are less suitable:\n\n- **_Assata: An Autobiography_** and **_Incognegro_** are explicitly personal memoirs.\n- **_The Mis-Education of the Negro_** is an analytical work, but it focuses on education and cultural criticism rather than a deeply personal life narrative.\n\nSo, if avoiding first-person autobiography is essential, choose **_Blues Legacies and Black Feminism_**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2980,
+    "completion_tokens": 276,
+    "total_tokens": 3256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2980,
+    "output_tokens": 276,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

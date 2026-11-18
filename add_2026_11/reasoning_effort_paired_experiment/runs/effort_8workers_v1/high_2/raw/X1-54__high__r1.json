@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170712235584019268268d9d6IhoHIoYx",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899551,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Howards End** is the best match: it’s a **drama from 1992**, fitting your interest in 1990s dramas and your enjoyment of *Richard III*. However, the available details don’t include its runtime, so I can’t verify that it’s under 120 minutes."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 566,
+    "completion_tokens": 237,
+    "total_tokens": 803,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 566,
+    "output_tokens": 237,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

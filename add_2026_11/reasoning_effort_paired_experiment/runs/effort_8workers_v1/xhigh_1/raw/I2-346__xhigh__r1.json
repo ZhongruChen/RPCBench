@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170756138126523638268d9d6rPiIH8Qa",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902181,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Mambo’s** is the best match. It offers **Cajun/Creole cuisine**, has a **TV**, and is moderately priced (price range **2**). It’s also currently listed as open, with service options including reservations, takeout, delivery, and table service."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1917,
+    "completion_tokens": 204,
+    "total_tokens": 2121,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1917,
+    "output_tokens": 204,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

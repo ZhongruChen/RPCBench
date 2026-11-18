@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170653298185854768268d9d6SZ4XJXgr",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898410,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Both have outdoor seating, so it depends on what you’re in the mood for:\n\n- **Sachi Ramen and Robata Bar**: Best for a more casual, affordable meal, with ramen and Japanese dishes. It’s open daily from 11:00 a.m. to 8:30 p.m., accepts takeout and delivery, and is good for kids.\n- **Stella Mare’s**: Better for a sit-down dinner with American and French-inspired food. It’s somewhat pricier, takes reservations, and is open evenings from 5:00 to 9:00 p.m.\n\n**Recommendation:** Go to **Sachi** for value and flexibility; choose **Stella Mare’s** for a more polished evening dining experience."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 999,
+    "completion_tokens": 156,
+    "total_tokens": 1155,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 999,
+    "output_tokens": 156,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

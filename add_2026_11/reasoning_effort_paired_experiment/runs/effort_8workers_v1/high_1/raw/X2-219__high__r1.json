@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714241379204498268d9d6rxgG8L2a",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899665,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Choose the **New Jersey Renaissance Faire**—it’s categorized as **Performing Arts**, is **kid-friendly**, and is open Sundays from **11:00 a.m. to 6:00 p.m.**  \n\nHowever, the provided information does **not confirm a special live performance scheduled for this specific Sunday morning**, so I can’t guarantee that. Manila Cafe & Asian Mart opens earlier at **8:00 a.m.** and is kid-friendly, but there’s no indication of live performances."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1844,
+    "completion_tokens": 349,
+    "total_tokens": 2193,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1844,
+    "output_tokens": 349,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

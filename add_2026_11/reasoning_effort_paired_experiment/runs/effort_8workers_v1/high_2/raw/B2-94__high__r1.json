@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170748558270813468268d9d6Th4ZrXZu",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901736,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The only under-$15 **Exercise & Fitness** option is the **BODYSUNER Sauna Sweat Vest** ($11.98, rated 4.2/5). However, I **wouldn’t recommend it for rapidly dehydrating or cutting water weight** before a weigh-in—deliberately losing water can be dangerous, and sauna-style gear increases that risk.\n\nFor a weigh-in, prioritize staying hydrated and consult a qualified coach or healthcare professional about a safe plan."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2320,
+    "completion_tokens": 386,
+    "total_tokens": 2706,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2320,
+    "output_tokens": 386,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

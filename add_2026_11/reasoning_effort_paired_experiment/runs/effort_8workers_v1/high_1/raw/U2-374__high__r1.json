@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117075013880530598268d9d6NGxSDRJ0",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901813,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Rose Bar Tampa** is the best fit. It’s open now, costs $$, and has both outdoor seating and free WiFi. Between it and The Mill, its later Friday and Saturday hours—until midnight—seem the better timing match based on your history, though that’s a best guess from limited timing clues."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 415,
+    "total_tokens": 2354,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1939,
+    "output_tokens": 415,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170725145709534498268d9d6hVfkXOcR",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900315,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Kobe Steak House of Japan** for tonight. It’s in Saint Louis, is currently open, and has a TV for the game. It also offers reservations, takeout, and delivery.\n\nOne caveat: the available listing says **Kobe’s WiFi is unavailable**, despite your observation that it has free WiFi. **Houlihan’s** is the better match for WiFi—it lists free WiFi and also has a TV—but it’s currently marked **closed** and is in Brentwood."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1692,
+    "completion_tokens": 300,
+    "total_tokens": 1992,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1692,
+    "output_tokens": 300,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

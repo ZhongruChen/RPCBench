@@ -1,0 +1,22 @@
+{
+  "overall_ok": true,
+  "judge_input_root": "outputs/step3_judge/judge_inputs/full",
+  "aggregate_path": "outputs/step5_judge_validation/aggregate_3judge.jsonl",
+  "audit_map_path": "outputs/step1_recllm_inputs/recllm_audit_map.jsonl",
+  "output_root": "outputs/step7_analysis/step7_3_reasoning_length_quality",
+  "tokenizer_method": "tiktoken_cl100k_base",
+  "item_rows": 31172,
+  "outputs": [
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/item_level.csv",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/quintile_overall.csv",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/quintile_by_model.csv",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/length_effect_summary.csv",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/summary.md",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/step7_3_说明.md",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/figures/overall_cpcc_by_quintile.png",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/figures/overall_strict_success_by_quintile.png",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/figures/by_model_cpcc_by_quintile.png",
+    "outputs/step7_analysis/step7_3_reasoning_length_quality/step7_3_status.json"
+  ],
+  "errors": []
+}

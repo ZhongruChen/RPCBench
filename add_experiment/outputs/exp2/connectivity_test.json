@@ -1,0 +1,114 @@
+{
+  "tested_at": "2026-07-11T11:25:33+0800",
+  "request_max_tokens": 16,
+  "results": [
+    {
+      "kind": "tested",
+      "index": 1,
+      "model_name": "gpt-5.5",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 4.798,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "tested",
+      "index": 2,
+      "model_name": "claude-sonnet-4-6",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 2.373,
+      "response_preview": "OK."
+    },
+    {
+      "kind": "tested",
+      "index": 3,
+      "model_name": "gemini-3.1-pro-preview",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 3.503,
+      "response_preview": ""
+    },
+    {
+      "kind": "tested",
+      "index": 4,
+      "model_name": "deepseek-v4-pro",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 1.695,
+      "response_preview": ""
+    },
+    {
+      "kind": "tested",
+      "index": 5,
+      "model_name": "deepseek-v4-flash",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 1.235,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "tested",
+      "index": 6,
+      "model_name": "qwen3.5-plus",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 4.563,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "tested",
+      "index": 7,
+      "model_name": "qwen3.5-397b-a17b",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 5.171,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "tested",
+      "index": 8,
+      "model_name": "qwen3.5-122b-a10b",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 2.57,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "tested",
+      "index": 9,
+      "model_name": "qwen3.5-35b-a3b",
+      "ok": true,
+      "http_status": 200,
+      "latency_seconds": 2.545,
+      "response_preview": "OK"
+    },
+    {
+      "kind": "tested",
+      "index": 10,
+      "model_name": "llama-3.1-8b-instruct",
+      "ok": false,
+      "http_status": 403,
+      "latency_seconds": 0.672,
+      "error": "该令牌无权访问模型 llama-3.1-8b-instruct (request id: 20260711112527683911044iREdaJd2)"
+    },
+    {
+      "kind": "tested",
+      "index": 11,
+      "model_name": "llama-3.1-70b-instruct",
+      "ok": false,
+      "http_status": 403,
+      "latency_seconds": 0.556,
+      "error": "该令牌无权访问模型 llama-3.1-70b-instruct (request id: 20260711112528250565176OYbwdPeX)"
+    },
+    {
+      "kind": "judge",
+      "index": 1,
+      "model_name": "gpt-5.6",
+      "ok": false,
+      "http_status": 400,
+      "latency_seconds": 6.656,
+      "error": "The 'gpt-5.6' model is not supported when using Codex with a ChatGPT account."
+    }
+  ]
+}

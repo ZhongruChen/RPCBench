@@ -1,0 +1,30 @@
+{
+  "validated_at": "2026-11-17T16:21:30.129080+08:00",
+  "all_eight_workers_ended": true,
+  "unique_results": 1600,
+  "paired_samples": 400,
+  "raw_response_files_verified": 1600,
+  "all_results_match_frozen_request_plan": true,
+  "nonempty_answers": 1600,
+  "reasoning_text_count": 0,
+  "positive_reasoning_token_count": 0,
+  "truncated_count": 0,
+  "network_attempt_errors": 1,
+  "worker_restarts": [
+    {
+      "worker": "medium_2",
+      "replacement_pid": 39092,
+      "restarted_at": "2026-11-17T15:10:35.924894+08:00",
+      "reason": "Windows PermissionError replacing status file; local write retries added",
+      "already_saved_successes": 22
+    }
+  ],
+  "finish_reasons": {
+    "stop": 1600
+  },
+  "returned_models": {
+    "gpt-5.6-sol": 1600
+  },
+  "combined_file_sha256": "e30dda3d292b13a1ced587cf2b4f9b9714228d2b023ad2c81567e6fbc63049a7",
+  "judge_calls_made": 0
+}

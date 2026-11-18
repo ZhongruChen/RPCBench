@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658555257149078268d9d6Mc6Dn6ZO",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898736,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "According to the current listings, **both are open**:\n\n- **Firing Line:** Open daily — generally 10:00–21:00 on weekdays, 10:00–17:00 Saturday, and 12:00–17:00 Sunday.\n- **Lock’s Philadelphia Gun Exchange:** Open Tuesday–Saturday, with hours ranging from 10:00–20:00 or 11:00–17:00 depending on the day; it isn’t listed as open Sunday or Monday.\n\n**Firing Line** has the more consistently broad schedule."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 861,
+    "completion_tokens": 214,
+    "total_tokens": 1075,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 861,
+    "output_tokens": 214,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

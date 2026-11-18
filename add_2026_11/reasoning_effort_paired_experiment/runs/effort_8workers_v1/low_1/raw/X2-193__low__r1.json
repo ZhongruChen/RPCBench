@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170739243500768028268d9d6bZf9UUoC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901164,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**R&R BBQ in Meridian** is the best match. It offers barbecue, is open Tuesday from **11:00 AM–9:00 PM**, and fits your preferred mid-range pricing and casual American-food profile.\n\nHowever, the available information does **not confirm that a live band is playing tonight**, so you should call ahead to verify the music schedule before going."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1771,
+    "completion_tokens": 121,
+    "total_tokens": 1892,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1771,
+    "output_tokens": 121,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

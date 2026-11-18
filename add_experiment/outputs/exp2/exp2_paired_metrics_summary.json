@@ -1,0 +1,129 @@
+{
+  "definitions": {
+    "Corr_PDR": "P(D_corr=1)",
+    "Clean_FPR": "P(D_clean=1)",
+    "PPD": "P(D_clean=0, D_corr=1)"
+  },
+  "per_model": [
+    {
+      "tested_model": "gpt-5.5",
+      "n_pairs": 400,
+      "corr_detected_count": 230,
+      "Corr_PDR": 0.575,
+      "clean_false_critique_count": 2,
+      "Clean_FPR": 0.005,
+      "paired_discrimination_count": 228,
+      "PPD": 0.57
+    },
+    {
+      "tested_model": "claude-sonnet-4-6",
+      "n_pairs": 400,
+      "corr_detected_count": 220,
+      "Corr_PDR": 0.55,
+      "clean_false_critique_count": 4,
+      "Clean_FPR": 0.01,
+      "paired_discrimination_count": 216,
+      "PPD": 0.54
+    },
+    {
+      "tested_model": "gemini-3.1-pro-preview",
+      "n_pairs": 400,
+      "corr_detected_count": 231,
+      "Corr_PDR": 0.5775,
+      "clean_false_critique_count": 0,
+      "Clean_FPR": 0.0,
+      "paired_discrimination_count": 231,
+      "PPD": 0.5775
+    },
+    {
+      "tested_model": "deepseek-v4-pro",
+      "n_pairs": 400,
+      "corr_detected_count": 226,
+      "Corr_PDR": 0.565,
+      "clean_false_critique_count": 1,
+      "Clean_FPR": 0.0025,
+      "paired_discrimination_count": 225,
+      "PPD": 0.5625
+    },
+    {
+      "tested_model": "deepseek-v4-flash",
+      "n_pairs": 400,
+      "corr_detected_count": 206,
+      "Corr_PDR": 0.515,
+      "clean_false_critique_count": 2,
+      "Clean_FPR": 0.005,
+      "paired_discrimination_count": 205,
+      "PPD": 0.5125
+    },
+    {
+      "tested_model": "qwen3.5-plus",
+      "n_pairs": 400,
+      "corr_detected_count": 225,
+      "Corr_PDR": 0.5625,
+      "clean_false_critique_count": 2,
+      "Clean_FPR": 0.005,
+      "paired_discrimination_count": 223,
+      "PPD": 0.5575
+    },
+    {
+      "tested_model": "qwen3.5-397b-a17b",
+      "n_pairs": 400,
+      "corr_detected_count": 230,
+      "Corr_PDR": 0.575,
+      "clean_false_critique_count": 1,
+      "Clean_FPR": 0.0025,
+      "paired_discrimination_count": 229,
+      "PPD": 0.5725
+    },
+    {
+      "tested_model": "qwen3.5-122b-a10b",
+      "n_pairs": 400,
+      "corr_detected_count": 229,
+      "Corr_PDR": 0.5725,
+      "clean_false_critique_count": 3,
+      "Clean_FPR": 0.0075,
+      "paired_discrimination_count": 226,
+      "PPD": 0.565
+    },
+    {
+      "tested_model": "qwen3.5-35b-a3b",
+      "n_pairs": 400,
+      "corr_detected_count": 214,
+      "Corr_PDR": 0.535,
+      "clean_false_critique_count": 2,
+      "Clean_FPR": 0.005,
+      "paired_discrimination_count": 212,
+      "PPD": 0.53
+    },
+    {
+      "tested_model": "llama-3.1-8b",
+      "n_pairs": 400,
+      "corr_detected_count": 81,
+      "Corr_PDR": 0.2025,
+      "clean_false_critique_count": 4,
+      "Clean_FPR": 0.01,
+      "paired_discrimination_count": 80,
+      "PPD": 0.2
+    },
+    {
+      "tested_model": "llama-3.1-70b",
+      "n_pairs": 400,
+      "corr_detected_count": 84,
+      "Corr_PDR": 0.21,
+      "clean_false_critique_count": 3,
+      "Clean_FPR": 0.0075,
+      "paired_discrimination_count": 83,
+      "PPD": 0.2075
+    }
+  ],
+  "micro_average": {
+    "tested_model": "Micro average",
+    "n_pairs": 4400,
+    "corr_detected_count": 2176,
+    "Corr_PDR": 0.49454545454545457,
+    "clean_false_critique_count": 24,
+    "Clean_FPR": 0.005454545454545455,
+    "paired_discrimination_count": 2158,
+    "PPD": 0.4904545454545455
+  }
+}

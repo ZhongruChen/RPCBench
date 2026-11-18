@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170813312577395768268d9d62dveObKp",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794903229,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Backbeat (1993)** is the best choice. It’s a **Drama/Musical**, matching your strong ratings for multi-genre films and especially your perfect ratings for musical and blended-genre movies. Your lower ratings for single-genre dramas make *The Man Without a Face* and *What’s Love Got to Do with It?* weaker fits."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 275,
+    "total_tokens": 929,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 654,
+    "output_tokens": 275,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

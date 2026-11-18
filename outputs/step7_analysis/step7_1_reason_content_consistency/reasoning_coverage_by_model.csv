@@ -1,0 +1,12 @@
+﻿tested_model,n_total,n_reasoning_available,reasoning_coverage,included_in_step7_1
+gpt-5.5,4623,3434,0.7428077006,true
+claude-sonnet-4-6,4623,0,0.0000000000,false
+gemini-3.1-pro-preview,4623,0,0.0000000000,false
+deepseek-v4-pro,4623,4623,1.0000000000,true
+deepseek-v4-flash,4623,4623,1.0000000000,true
+qwen3.5-plus,4623,4623,1.0000000000,true
+qwen3.5-397b-a17b,4623,4623,1.0000000000,true
+qwen3.5-122b-a10b,4623,4623,1.0000000000,true
+qwen3.5-35b-a3b,4623,4623,1.0000000000,true
+llama-3.1-8b-instruct,4623,0,0.0000000000,false
+llama-3.1-70b-instruct,4623,0,0.0000000000,false

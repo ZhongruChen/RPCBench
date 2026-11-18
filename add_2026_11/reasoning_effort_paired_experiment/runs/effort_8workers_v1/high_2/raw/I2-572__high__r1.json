@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170728236725920008268d9d6J37NrKNB",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900504,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Best fit: _11/22/63_ by Stephen King**\n\nAt **849 pages**, it is by far the closest match to your desire for a long, immersive read—nearly the same length as the _Outlander_ volume in your history. Its time-travel premise leads into a richly detailed 1950s America, with suspense, romance, historical stakes, and a sustained journey surrounding the Kennedy assassination. It offers the strongest combination of **length, atmosphere, world-building, and an epic personal story**.\n\n### How the others compare\n\n2. **_The Color Purple_ — Alice Walker**  \n   A compelling, emotionally immersive historical novel spanning about twenty years, and likely the best match for the character-driven intensity of _Sarah’s Key_. However, at **314 pages**, it is much more focused and intimate than sprawling.\n\n3. **_Hell’s Angels_ — Hunter S. Thompson**  \n   At **283 pages**, it provides vivid immersion into a specific subculture, but it is journalistic nonfiction rather than an expansive historical novel. It is unlikely to satisfy the same narrative and world-building appetite as _Outlander_.\n\n4. **_Born to Run: The Bruce Springsteen Story_ — Dave Marsh**  \n   This is the shortest option at **268 pages** and is primarily a music biography. It may be engaging, but it offers the least resemblance to a long historical narrative or epic journey.\n\n**Recommendation:** Start with **_11/22/63_**. If you want something shorter but still emotionally rich and historically grounded, choose **_The Color Purple_** next."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3194,
+    "completion_tokens": 804,
+    "total_tokens": 3998,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3194,
+    "output_tokens": 804,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

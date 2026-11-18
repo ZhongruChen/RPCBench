@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170747162223776018268d9d6JXiybXHD",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901637,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "You’d probably enjoy **“Stephen Curry calls out Michael Jordan for being a ‘hater.’”**\n\nYour past reading leans toward personality-driven stories about prominent public figures, and the Curry article has that celebrity-and-controversy angle. The Joe Burrow article is more narrowly focused on a college football award race. There’s no strong sports preference in your history, so this is a moderate-confidence recommendation."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 352,
+    "total_tokens": 1608,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1256,
+    "output_tokens": 352,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

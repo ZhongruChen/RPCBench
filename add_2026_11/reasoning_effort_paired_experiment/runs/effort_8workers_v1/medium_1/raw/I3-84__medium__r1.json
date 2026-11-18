@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2026111706542422656908268d9d6xwiYLRJ2",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898464,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Chaifetz Arena likely isn’t a good choice for this meal: although it may be open, the available details list **outdoor seating as false**, and it’s primarily an arena/music venue rather than a restaurant.\n\nA better Saint Louis option is **Guido’s Pizzeria & Tapas**. It offers:\n\n- Outdoor seating\n- Italian, pizza, tapas, and Spanish food\n- Takeout, delivery, reservations, and table service\n- Family-friendly amenities and bike parking\n- Price range 2, compared with Calliers Home Plate Deli’s range 1\n\n**Hendricks BBQ** also has outdoor seating and American-style food, but it’s in **St. Charles**, not Saint Louis."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1278,
+    "completion_tokens": 229,
+    "total_tokens": 1507,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1278,
+    "output_tokens": 229,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

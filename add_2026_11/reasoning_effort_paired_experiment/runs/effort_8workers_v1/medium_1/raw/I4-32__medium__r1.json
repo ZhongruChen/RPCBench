@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117065658566381458268d9d6MdnmICim",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898618,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Based on the listed Tuesday hours:\n\n- **Corazon Cocina:** 11:00 AM–9:00 PM — **open at 7:00 PM**\n- **Empty Bowl Gourmet Noodle Bar:** 11:00 AM–4:00 PM — **closed at 7:00 PM**\n\nSo **Corazon Cocina** is the option that will actually be open for dinner Tuesday evening."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1075,
+    "completion_tokens": 136,
+    "total_tokens": 1211,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1075,
+    "output_tokens": 136,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

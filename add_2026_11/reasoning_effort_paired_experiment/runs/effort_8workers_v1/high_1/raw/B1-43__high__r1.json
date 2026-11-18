@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170652581752667738268d9d6iuVVsOzP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898378,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Vincenzo Trattoria**. It matches your Italian preference, offers table service and reservations, and is open Sundays from **5:00–8:00 PM**, so **6:30 PM** fits.\n\nI can’t directly place the reservation from here, so I can’t confirm a table for two. Please contact Vincenzo Trattoria to request **a table for two at 6:30 PM tonight**. Cloud 9 Brewery is also open and has table service, but reservations aren’t listed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 969,
+    "completion_tokens": 303,
+    "total_tokens": 1272,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 969,
+    "output_tokens": 303,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

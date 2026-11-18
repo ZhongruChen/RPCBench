@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170725436753446788268d9d6l8WmGKav",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900345,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Best matches from the listed options:\n\n1. **HydraPak Seeker 3L Collapsible Water Storage** — **Best overall fit**\n   - Collapsible 3 L reservoir\n   - Lightweight at **87 g**\n   - BPA- and PVC-free\n   - Includes a screw cap and nylon storage bag\n   - **$30**, rated **4.6/5** from 387 ratings  \n   This is the closest match to your request for lightweight water storage.\n\n2. **TiTo Titanium Spork** — **Best titanium accessory**\n   - Titanium construction to complement your BRS titanium stove\n   - Only **18 g**\n   - Includes a cloth bag\n   - **4.6/5** from 41 ratings  \n   It’s a utensil rather than a full cooking vessel, but it keeps the kit lightweight and coordinated.\n\nThe available listing details do **not** show live inventory or overnight-shipping eligibility, and your destination isn’t provided, so I can’t confirm that either item currently qualifies for overnight delivery. You’ll need to enter your delivery location at checkout to verify that."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2724,
+    "completion_tokens": 483,
+    "total_tokens": 3207,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2724,
+    "output_tokens": 483,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

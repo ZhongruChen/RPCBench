@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170755106541666428268d9d6DkjNudgY",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902111,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "There isn’t an exact match for all those requirements:\n\n- **5 Points Market & Restaurant** — breakfast/brunch-focused and open only in the morning, but it closes at **2:00 PM**, so it won’t work at 3:30.\n- **Cocteleria La Palma Mariscos Y Mas** — best fit for your timing and food preferences: **seafood and Mexican dishes, outdoor seating, and open until 5:00 PM**.\n- **Charro del Rey** — also offers Mexican/seafood and outdoor seating, opening at 3:00 PM, but it’s currently listed as **closed**.\n\nFor a 3:30 PM meal, I’d choose **Cocteleria La Palma Mariscos Y Mas**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1730,
+    "completion_tokens": 454,
+    "total_tokens": 2184,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1730,
+    "output_tokens": 454,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

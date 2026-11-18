@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170743055978043308268d9d6EsGrmTjC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901386,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **Fitbit Flex Wireless Activity + Sleep Wristband** is the best fit for fitness tracking. It includes activity tracking, a pedometer, and sleep monitoring, and it’s the only listed item specifically designed for fitness technology. Price: **$114.99**.\n\nI can’t place the order directly, but you can purchase it from the listed Fitbit store."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 977,
+    "completion_tokens": 184,
+    "total_tokens": 1161,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 977,
+    "output_tokens": 184,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

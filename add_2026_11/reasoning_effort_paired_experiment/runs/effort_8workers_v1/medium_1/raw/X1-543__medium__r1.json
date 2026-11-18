@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170657486634521768268d9d6RgpC7pfQ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898669,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Sejarah Daulah Umawiyah & Abbasiyah** by **Ali Muhammad Ash-Shalabi** is the best match in the current catalog.\n\nIt directly covers the rise, achievements, political transitions, decline, and fall of both the Umayyad and Abbasid dynasties. At **423 pages**, it should also suit your preference for substantial historical works, and its focus on Islamic civilization makes it a natural follow-up to Hitti’s *History of the Arabs* and *Kisah Hidup Ali Ibn Abi Thalib*.\n\nOne caveat: the catalog record lists it as a **2016 Indonesian hardcover edition** from Ummul Qura, but it does **not explicitly confirm the fold-out illustrated map inside the back cover**. I’d recommend verifying that feature with the seller or inspecting the edition before purchasing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3831,
+    "completion_tokens": 249,
+    "total_tokens": 4080,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3831,
+    "output_tokens": 249,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

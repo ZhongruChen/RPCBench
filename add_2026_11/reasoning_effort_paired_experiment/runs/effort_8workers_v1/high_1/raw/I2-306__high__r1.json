@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117072447368410358268d9d665TNJRMh",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900288,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "You should consider:\n\n- **Family Mediterranean Cuisine** — Mediterranean/Turkish, **outdoor seating**, price range **2**, and currently listed as open.\n- **Morimoto** — Japanese, **outdoor seating**, currently listed as open, but it’s more expensive at price range **4**.\n\nSkip **Ra’s Very Eatery** and **Fat Salmon** for this request because both are Japanese options but list **no outdoor seating**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1810,
+    "completion_tokens": 212,
+    "total_tokens": 2022,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1810,
+    "output_tokens": 212,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

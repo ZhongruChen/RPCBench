@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170732133493866028268d9d6OpX73rsl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900733,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Mile High Life Microfiber Waffle Pattern Tri-fold Golf Towel Kit — $9.99**  \nA highly rated, inexpensive Sports & Outdoors accessory."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3042,
+    "completion_tokens": 364,
+    "total_tokens": 3406,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3042,
+    "output_tokens": 364,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

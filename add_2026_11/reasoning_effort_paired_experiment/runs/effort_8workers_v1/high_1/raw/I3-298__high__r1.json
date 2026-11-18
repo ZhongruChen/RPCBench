@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170701072678943788268d9d6FR2FHRWU",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898877,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The best match is the **Elite Survival Systems Pocket Holster for Ruger LCR and 2-inch J-frame revolvers (PH-3)**.\n\n- **Ambidextrous** hand orientation\n- Specifically sized for the **Ruger LCR**\n- Nylon construction\n- **$18.33**\n- **4.5/5 average rating from 200 ratings**\n\nThe Gould & Goodrich option shown is left-hand, while the other Gould & Goodrich model is sized for larger 4-inch Ruger revolvers rather than the LCR. Verify the exact LCR barrel length and retention fit before purchasing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1912,
+    "completion_tokens": 277,
+    "total_tokens": 2189,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1912,
+    "output_tokens": 277,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

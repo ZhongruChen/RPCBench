@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170708077867771258268d9d6cyBtibUb",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899295,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "You should consider:\n\n- **Family Mediterranean Cuisine** — Best fit for your request: Mediterranean cuisine, confirmed **outdoor seating**, and a moderate price range ($$). It’s also open tonight until 9:30 PM.\n- **Morimoto** — Japanese, with **outdoor seating** and strong overlap with your past preferences for Japanese, American, and Philadelphia restaurants. It’s the priciest option ($$$$), open tonight until 9 PM.\n  \nSkip these for this particular outing:\n\n- **Ra’s Very Eatery** — Japanese, but **no outdoor seating**.\n- **Fat Salmon** — Japanese and in Philadelphia, but **no outdoor seating**.\n\nGiven that this is your first time trying outdoor dining, **Family Mediterranean Cuisine** is the most straightforward choice; choose **Morimoto** if you’re looking for a more upscale dinner."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1810,
+    "completion_tokens": 179,
+    "total_tokens": 1989,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1810,
+    "output_tokens": 179,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

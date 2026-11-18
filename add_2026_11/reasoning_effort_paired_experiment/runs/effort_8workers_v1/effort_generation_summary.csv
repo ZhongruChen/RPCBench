@@ -1,0 +1,5 @@
+﻿reasoning_effort,answers,unique_samples,reasoning_text_count,positive_reasoning_token_count,truncated_count,mean_latency_seconds,reported_completion_tokens
+low,400,400,0,0,0,15.135,60337
+medium,400,400,0,0,0,17.456,78731
+high,400,400,0,0,0,20.366,114013
+xhigh,400,400,0,0,0,24.926,169273

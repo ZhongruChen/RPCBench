@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170725492110605088268d9d65UWKFzlF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900350,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your best match is **_Wicked: The Life and Times of the Wicked Witch of the West_ by Gregory Maguire**.\n\nIt is the first installment of **The Wicked Years**, a multi-volume series, and it can also be read as a largely self-contained novel. Like *Memoirs of a Geisha* and *Wuthering Heights*, it offers an immersive world, morally complex characters, intense relationships, and a strong sense of social and political history—though its setting is fantastical rather than real-world historical.\n\nBy comparison:\n\n- **_Wife No. 19_** is a historical memoir/biography, but it is a standalone work rather than the beginning of a long series.\n- **_Girl, Interrupted_** is also a standalone memoir and is much shorter and more autobiographical in focus.\n\nSo, if continuing with characters across multiple volumes is essential, choose **_Wicked_**. If historical biography is more important than a continuing series, **_Wife No. 19_** is the closer fit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1831,
+    "completion_tokens": 313,
+    "total_tokens": 2144,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1831,
+    "output_tokens": 313,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

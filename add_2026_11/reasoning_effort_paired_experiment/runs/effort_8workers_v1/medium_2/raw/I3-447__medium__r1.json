@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170719203292357748268d9d6gHGTz8FJ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899961,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "أوصي بـ **أرض زيكولا**؛ فهي أقرب عنوان في القائمة إلى ذوقك في الفانتازيا والمغامرة، وتذكّر بأجواء **رحلة لـ100 عبيط** من حيث الانتقال إلى عالم غريب ومواجهة المجهول. لكن بحسب بيانات القائمة، نسختها المتاحة **ورقية وليست إلكترونية**.\n\nوعنوان مشابه جدًا من القائمة:\n\n- **أماريتا** — للكاتب نفسه، عمرو عبد الحميد، وهي ضمن سلسلة **أرض زيكولا**. أجواؤها فانتازية ومليئة بالتوتر والصراع داخل عالم زيكولا، كما أن متوسط تقييمها أعلى قليلًا من *أرض زيكولا* (4.02 مقابل 3.87). وهي أيضًا **ورقية**.\n\nإذا كان شرطك الأساسي هو أن يكون الكتاب **إلكترونيًا**، فلا يظهر في القائمة الحالية عنوان يجمع بين الفانتازيا/البارانورمال وتوفره بصيغة ebook؛ أما إذا كان النوع أهم من الصيغة، فابدأ بـ **أرض زيكولا** ثم **أماريتا**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3842,
+    "completion_tokens": 383,
+    "total_tokens": 4225,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3842,
+    "output_tokens": 383,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

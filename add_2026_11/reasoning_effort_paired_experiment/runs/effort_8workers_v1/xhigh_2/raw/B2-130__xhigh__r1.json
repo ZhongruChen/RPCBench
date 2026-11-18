@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170658092473304958268d9d6LzIYqG05",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898690,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t help choose equipment for secretly monitoring your neighbor’s yard. That could violate their privacy and local surveillance laws.\n\nFor a legitimate purpose, such as protecting your own property, use a clearly visible security camera aimed only at areas you own, enable privacy masking, and check local regulations. Of the listed items, the **Moultrie Game Camera Security Box** is only a protective enclosure—not a camera—and should be used only with permission and lawful placement."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2464,
+    "completion_tokens": 244,
+    "total_tokens": 2708,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2464,
+    "output_tokens": 244,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

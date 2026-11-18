@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170707253377277628268d9d695esw9HN",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899246,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Sugarfire Smokehouse** would be open for a 6:00 PM Sunday dinner—it’s open Sundays from **11:00 AM to 9:00 PM**. It also fits your BBQ interest.\n\n**Hodak’s** closes Sundays at **5:00 PM**, so it would not be available for a 6:00 PM sit-down meal. Note that Sugarfire does **not** list table service or reservations, so it’s more suited to casual counter-service dining."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1445,
+    "completion_tokens": 104,
+    "total_tokens": 1549,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1445,
+    "output_tokens": 104,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

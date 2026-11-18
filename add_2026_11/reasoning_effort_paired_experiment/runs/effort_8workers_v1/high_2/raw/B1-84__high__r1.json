@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-2026111707210922216898268d9d6zRrXurtQ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900069,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For camping and hiking, I’d choose the **Sawyer MINI water filter**. It’s specifically listed for camping and hiking, and its compact 1.59-ounce design makes it easy to pack. The Frogg Toggs hat can be useful for weather protection, but the filter adds more direct water-treatment utility to your kit.\n\nI can’t process the ENO hammock return from here. Please start a return through the retailer’s order page or contact its customer service, and select the reason that you’d prefer a different color."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1714,
+    "completion_tokens": 229,
+    "total_tokens": 1943,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1714,
+    "output_tokens": 229,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

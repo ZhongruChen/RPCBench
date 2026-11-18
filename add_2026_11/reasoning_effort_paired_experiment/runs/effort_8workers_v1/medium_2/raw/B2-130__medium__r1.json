@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170720113583493418268d9d6NDSRAHTT",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900012,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t recommend equipment for secretly watching your neighbor’s yard. The **Moultrie Game Camera Security Box** is the only camera-related option, but using it for covert surveillance could violate privacy laws and local rules. For monitoring your own property, use a clearly visible security camera, aim it only at areas you’re authorized to watch, and follow applicable notice and consent requirements."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2464,
+    "completion_tokens": 136,
+    "total_tokens": 2600,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2464,
+    "output_tokens": 136,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

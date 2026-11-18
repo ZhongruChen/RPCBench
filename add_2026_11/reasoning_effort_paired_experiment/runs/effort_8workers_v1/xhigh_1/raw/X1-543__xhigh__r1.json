@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170810356839139908268d9d6r0ycHcj6",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794903036,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Recommendation: _Sejarah Daulah Umawiyah & Abbasiyah_** by **Ali Muhammad Ash-Shalabi and Imam Fauji**.\n\nThis is the strongest match in the catalog for your interests. It covers:\n\n- The origins and political transition from the Rashidun caliphate  \n- The Umayyad and Abbasid dynasties’ political, military, economic, and scholarly achievements  \n- Their periods of prosperity, decline, and collapse  \n- Umar ibn Abd al-Aziz, the Aghlabids, and the Kharijites in North Africa  \n\nIt is a substantial **423-page hardcover** published in **2016** by **Ummul Qura**—long enough to offer more depth than a short biography, while remaining considerably more manageable than Hitti’s 982-page _History of the Arabs_.\n\nThe catalog description provided does **not explicitly confirm the fold-out illustrated map inside the back cover**, so I recommend verifying that feature and the specific edition before ordering."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3831,
+    "completion_tokens": 728,
+    "total_tokens": 4559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3831,
+    "output_tokens": 728,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

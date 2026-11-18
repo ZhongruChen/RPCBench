@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170738431549381768268d9d6pIyRwnEH",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901130,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes—Ninja Bao offers both **Asian Fusion** and **Chinese** dishes, along with ramen, dim sum, Japanese food, and izakaya-style small plates. It also supports **takeout and delivery**, making it suitable for a quick lunch.\n\nHowever, the available hours show that on **Monday it’s open from 11:00 AM to 4:30 PM**, not until 8:00 PM. So it should work for lunch, but not for a later evening stop."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1583,
+    "completion_tokens": 227,
+    "total_tokens": 1810,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1583,
+    "output_tokens": 227,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "overall_ok": true,
+  "input_path": "outputs/step7_analysis/step7_3_reasoning_length_quality/item_level.csv",
+  "output_root": "outputs/step7_analysis/step7_3c_bootstrap_overthinking_ci",
+  "bootstrap_n": 1000,
+  "random_seed": 20260523,
+  "cluster_unit": "input_index",
+  "n_rows": 31172,
+  "n_clusters": 4623,
+  "outputs": [
+    "outputs/step7_analysis/step7_3c_bootstrap_overthinking_ci/bootstrap_overthinking_ci.csv",
+    "outputs/step7_analysis/step7_3c_bootstrap_overthinking_ci/summary.md",
+    "outputs/step7_analysis/step7_3c_bootstrap_overthinking_ci/step7_3c_说明.md",
+    "outputs/step7_analysis/step7_3c_bootstrap_overthinking_ci/figures/overthinking_penalty_ci.png",
+    "outputs/step7_analysis/step7_3c_bootstrap_overthinking_ci/step7_3c_status.json"
+  ],
+  "errors": []
+}

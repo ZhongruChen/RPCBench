@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170710306648582718268d9d6OBY3BEc1",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899431,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Strictly Ballroom** would be my recommendation. It’s a 1992 film matching both your preferred **1990s era** and **comedy/romance** genres, making it the closest fit to *Election* and *Eat Drink Man Woman*. The provided information doesn’t include runtimes, so I can’t verify the under-100-minute requirement."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 214,
+    "total_tokens": 777,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 563,
+    "output_tokens": 214,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

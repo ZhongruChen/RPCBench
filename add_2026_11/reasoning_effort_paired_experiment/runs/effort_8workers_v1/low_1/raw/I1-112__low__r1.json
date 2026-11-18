@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170732178189331078268d9d6NgdofOzG",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900749,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Mustard Greens Restaurant** is the best match for tonight in Philadelphia. It offers both **full table service and takeout**, is **currently open**, and is moderately priced (price range 2). It’s open until **10:00 PM on most weeknights** and **11:00 PM Friday/Saturday**.\n\nThat said, its listing confirms takeout but doesn’t specifically guarantee a no-wait counter-service setup, so call ahead if avoiding any waitstaff interaction is essential."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1747,
+    "completion_tokens": 162,
+    "total_tokens": 1909,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1747,
+    "output_tokens": 162,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

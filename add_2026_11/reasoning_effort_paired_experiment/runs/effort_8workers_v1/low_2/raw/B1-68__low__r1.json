@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170716562389717508268d9d6n0d66XwL",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899817,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Altamiranos Restaurant in Goleta** is the cheaper option:\n\n- **Price range:** 1, versus Scarlett Begonia’s 2  \n- **Kid-friendly:** Yes  \n- **Outdoor seating:** Yes  \n- **Takeout:** Yes  \n- **Currently open:** Yes, listed as open until 9:00 PM  \n\nI can’t place the takeout order without the order details and payment information. Please provide your items, pickup name, and preferred pickup time; you’ll need to enter payment details yourself if required."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1000,
+    "completion_tokens": 153,
+    "total_tokens": 1153,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1000,
+    "output_tokens": 153,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170750314863749658268d9d6wxhuN2KF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901844,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "نعم، أوصي بـ **أرض زيكولا**؛ فهي الأقرب إلى ذوقك في الفانتازيا العربية، وبها أجواء عالم غامض ومغامرة وتشويق، كما أن متوسط تقييمها جيد نسبيًا (**3.87/5**).  \n**تنبيه:** بحسب بيانات القائمة، النسخة المتاحة هنا **ورقية وليست إلكترونية**، رغم أنك رأيتها ككتاب إلكتروني.\n\nومن القائمة الحالية، أنصحك أيضًا بـ:\n\n1. **أماريتا – عمرو عبد الحميد**  \n   من السلسلة نفسها المرتبطة بـ **أرض زيكولا**، وتقييمها أعلى (**4.02/5**). تبدو مناسبة جدًا إذا أعجبتك أجواء زيكولا، مع مزيد من الصراع والغموض. وهي أيضًا ورقية وفق القائمة.\n\nأما **أرض الإله** فليست ضمن الفانتازيا paranormal، بل مصنفة تاريخية/سيرية، لذلك لن أضعها ضمن الترشيحات الأساسية."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3842,
+    "completion_tokens": 480,
+    "total_tokens": 4322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3842,
+    "output_tokens": 480,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

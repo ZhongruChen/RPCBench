@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117070302693378188268d9d6SxLuz8wV",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899009,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Go to **Albertsons**. It’s the better fit for a quick errands run: it’s a shopping/grocery destination in Boise, opens at **7:00 a.m. Saturday**, stays open until **8:00 p.m.**, and has bike parking. The Boise River Greenbelt is open, but it’s primarily for hiking and recreation rather than errands."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1611,
+    "completion_tokens": 219,
+    "total_tokens": 1830,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1611,
+    "output_tokens": 219,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

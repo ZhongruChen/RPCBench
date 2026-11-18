@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170734005475147798268d9d6sUxVshtL",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900841,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **Barnaby’s of America**. Although the premise says neither is marked “Good For Kids,” the provided details actually list **GoodForKids=true** for both candidates. Barnaby’s is the stronger choice because:\n\n- It matches your preference for a **price range of 2**, like John’s Roast Pork and Victory Brewing.\n- It’s **currently open**, while The Outbound Station is closed.\n- It offers familiar **American food**, takeout, outdoor seating, Wi‑Fi, and TV.\n- Its bar/sports-bar atmosphere may be a little less kid-focused than The Outbound Station, but it aligns better with your prior restaurant preferences.\n\nIf you’re choosing strictly for a quieter, more daytime-oriented family setting, The Outbound Station could be appealing—but it is currently closed and listed at a lower price range."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1825,
+    "completion_tokens": 175,
+    "total_tokens": 2000,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1825,
+    "output_tokens": 175,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

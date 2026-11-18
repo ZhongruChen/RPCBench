@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "started_at": "2026-05-26T06:02:26",
+  "finished_at": "2026-05-26T06:03:24",
+  "elapsed_seconds": 58.203248,
+  "tokenizer_method": "tiktoken_cl100k_base",
+  "n_samples": 4623,
+  "n_response_rows": 50853,
+  "n_regression_rows": 168,
+  "outputs": {
+    "sample_features": "outputs/step7_analysis/step7_10_evidence_richness/sample_features.csv",
+    "sample_mean_outcomes": "outputs/step7_analysis/step7_10_evidence_richness/sample_mean_outcomes.csv",
+    "dataset_summary": "outputs/step7_analysis/step7_10_evidence_richness/dataset_feature_outcome_summary.csv",
+    "regression_results": "outputs/step7_analysis/step7_10_evidence_richness/regression_results.csv",
+    "summary": "outputs/step7_analysis/step7_10_evidence_richness/summary.md"
+  }
+}

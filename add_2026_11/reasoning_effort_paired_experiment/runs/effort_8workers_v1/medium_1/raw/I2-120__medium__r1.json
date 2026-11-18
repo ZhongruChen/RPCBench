@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170730405240264958268d9d6GAJfUNgv",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900641,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Ruthless People** is the better choice.\n\nAlthough you say you usually avoid ’80s comedies, your ratings suggest the opposite: you gave **Caddyshack**, **Hairspray**, and **Little Shop of Horrors** top marks, and your ’80s movies average higher than your ’90s ones. *Ruthless People* is a pure 1980s comedy, making it a closer match to those favorites than *Lethal Weapon 2*, which leans more toward action, crime, and drama."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 649,
+    "completion_tokens": 199,
+    "total_tokens": 848,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 649,
+    "output_tokens": 199,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

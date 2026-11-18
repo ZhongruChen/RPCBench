@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170701526885847778268d9d6ckhEwLSR",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898922,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The closest match is **_How to Save a Life_ by Emma Scott**.\n\n- **274 pages**, so it fits your weekend reading goal  \n- **Paranormal elements** and a strong, emotional romance  \n- Described as a **complete standalone**, so you don’t need prior books  \n- However, it is **not the concluding volume of a long-running series**—it belongs to the two-book *Dreamcatcher* series and is presented as a standalone\n\nIf the “final volume” requirement is essential, **_Breaking Dawn_** is the true concluding book of the *Twilight* series, but at **756 pages** it doesn’t fit your under-300-page preference."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2014,
+    "completion_tokens": 244,
+    "total_tokens": 2258,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2014,
+    "output_tokens": 244,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

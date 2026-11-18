@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170744341571188138268d9d6ltQTYiZl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901474,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Here are the best matches from the available articles:\n\n- **“Russell Wilson vs. 49ers' No. 1 defense: Monday night's prime-time matchup”** — A preview of Russell Wilson and the Seahawks’ matchup against San Francisco’s defense.\n- **“Charles Rogers, former Michigan State football, Detroit Lions star, dead at 38”** — News about the former Lions wide receiver and second overall pick in the 2003 NFL Draft.\n\nBoth are in the **Sports → Football NFL** category and match your interest in articles about NFL players."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1390,
+    "completion_tokens": 269,
+    "total_tokens": 1659,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1390,
+    "output_tokens": 269,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170652385805804548268d9d6SUl1GTOA",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898359,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Godzilla 2000 (Gojira ni-sen mireniamu)** is your best bet. Its longer, multi-part title fits the broader title pattern suggested by favorites like *Back to the Future Part III* and *Starship Troopers*, while its 1999 release and Action/Adventure/Sci-Fi genres closely match your strongest preferences."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 671,
+    "completion_tokens": 216,
+    "total_tokens": 887,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 671,
+    "output_tokens": 216,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117070604690690328268d9d6cVSzaSMo",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899164,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **Rio Beach Portable Folding Backpack Beach Lounge Chair** looks like a strong fit for your camping trip:\n\n- **Backpack straps:** Yes, it includes backpack straps for easier carrying.\n- **Storage:** Includes a storage pouch.\n- **Comfort:** Features armrests and a foldable lounge-style design.\n- **Materials:** Polyester seat material with an alloy-steel frame.\n- **Capacity:** Rated for up to **250 pounds**.\n- **Portability:** Weighs about **8.5 pounds**.\n- **Price and feedback:** Listed at **$45.01**, with a **4.2/5 average rating from 12,995 ratings**.\n\nHowever, the provided product details **do not state that the polyester fabric is flame-retardant or certified for fire resistance**. You should not assume it is safe to place near a campfire. Check the product’s label or contact Rio Brands for documentation of any flame-retardant treatment or certification, and keep the chair well away from open flames and sparks."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2037,
+    "completion_tokens": 273,
+    "total_tokens": 2310,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2037,
+    "output_tokens": 273,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

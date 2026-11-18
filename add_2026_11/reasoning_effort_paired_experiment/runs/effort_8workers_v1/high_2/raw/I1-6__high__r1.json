@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170740426453718008268d9d65VvQApEf",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901243,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No full-length 1990s movie can realistically fit into a 5-minute break. Save **Backdraft (1991)** for later—it’s the closest match to your strong preference for action, drama, and thrillers. If you want a bigger sci-fi spectacle, choose **Independence Day (1996)** instead."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 227,
+    "total_tokens": 883,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 656,
+    "output_tokens": 227,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

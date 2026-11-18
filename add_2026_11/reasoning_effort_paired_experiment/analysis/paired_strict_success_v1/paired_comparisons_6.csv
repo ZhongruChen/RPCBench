@@ -1,0 +1,7 @@
+﻿lower_effort,higher_effort,n_pairs,both_success,lower_success_higher_failure,lower_failure_higher_success,both_failure,lower_success_n,higher_success_n,lower_success_rate,higher_success_rate,paired_difference_pp,ci95_lower_pp,ci95_upper_pp
+low,medium,400,174,20,26,180,194,200,0.485,0.5,1.5,-1.75,4.75
+low,high,400,179,15,26,180,194,205,0.485,0.5125,2.75,-0.25,6.0
+low,xhigh,400,173,21,30,176,194,203,0.485,0.5075,2.25,-1.25,5.75
+medium,high,400,181,19,24,176,200,205,0.5,0.5125,1.25,-2.0,4.5
+medium,xhigh,400,180,20,23,177,200,203,0.5,0.5075,0.75,-2.5,4.0
+high,xhigh,400,183,22,20,175,205,203,0.5125,0.5075,-0.5,-3.75,2.75

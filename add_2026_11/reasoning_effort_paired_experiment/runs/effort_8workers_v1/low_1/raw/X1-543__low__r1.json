@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170701061156899728268d9d6mdS0dJ8D",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898867,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend **_Sejarah Daulah Umawiyah & Abbasiyah_ by Ali Muhammad Ash-Shalabi**.\n\nIt is the closest match to your interests: a substantial **423-page history** of both the Umayyad and Abbasid dynasties, covering their origins, political transition from the Rashidun period, achievements in scholarship, politics, economics, and military affairs, as well as their decline and collapse. Its focus on major figures such as **Umar ibn Abd al-Aziz** should also appeal to you after reading biographies of Ali ibn Abi Talib.\n\nIt is available in **Indonesian, hardcover**, published by **Ummul Qura**. However, the catalog description does **not confirm** that this edition includes a fold-out illustrated map inside the back cover, so that specific feature should be verified with the bookseller before purchasing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3831,
+    "completion_tokens": 183,
+    "total_tokens": 4014,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3831,
+    "output_tokens": 183,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170748115179047798268d9d62nlIbGjN",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901698,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend **_Manhattan Beach_ by Jennifer Egan**. It specifically follows **Anna Kerrigan during World War II**, as she works at the Brooklyn Navy Yard and becomes the first female diver, helping repair ships while supporting her family.\n\nThe others are historical fiction but not set during a World War:\n\n- **_The Wonder_**: features a female nurse, but during the Crimean campaign.\n- **_Circling the Sun_**: follows Beryl Markham’s life in Kenya, rather than a wartime setting.\n- **_Grace_**: takes place during the nineteenth-century Irish Great Famine.\n\nGiven your interest in women’s experiences and your enjoyment of *The Nightingale*, *Manhattan Beach* is the clearest fit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2594,
+    "completion_tokens": 289,
+    "total_tokens": 2883,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2594,
+    "output_tokens": 289,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

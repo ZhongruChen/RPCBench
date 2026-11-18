@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170735502259123728268d9d6QfKwQ1ME",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900951,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I recommend the **Decalcomania United States Marine Corps EGA Vinyl Decals** — **$7.99** with an average rating of **4.7/5** from **3,559 ratings**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1057,
+    "completion_tokens": 49,
+    "total_tokens": 1106,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1057,
+    "output_tokens": 49,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170654385961772538268d9d6Sp2TsezW",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898480,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes—the **Elite Survival Pocket Holster for Ruger LCR and 2-inch J-frame revolvers** looks like the best match for your ambidextrous requirement.\n\n- **Hand orientation:** Ambidextrous  \n- **Fit:** Ruger LCR and 2-inch J-frame revolvers  \n- **Material:** Nylon  \n- **Price:** $18.33  \n- **Average rating:** 4.5/5 from 200 ratings  \n- **Model:** PH-3, Size 3  \n\nIt’s also less expensive and more compact than the leather Gould & Goodrich pancake holster. Be sure to confirm that your specific LCR barrel length matches the listed 2-inch configuration before ordering."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1912,
+    "completion_tokens": 149,
+    "total_tokens": 2061,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1912,
+    "output_tokens": 149,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

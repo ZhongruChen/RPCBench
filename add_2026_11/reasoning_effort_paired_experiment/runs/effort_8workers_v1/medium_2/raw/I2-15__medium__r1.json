@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117071636953839418268d9d6lDF6Z8Ya",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899803,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "None of these are truly horror-centric. Based on their genres:\n\n- **Batman (1989)** — **Closest match**: darker crime/drama atmosphere with a gothic edge, though it’s still a superhero film rather than horror.\n- **Batman Forever (1995)** — Action/adventure with comedy; colorful and less horror-like.\n- **Batman & Robin (1997)** — Action/adventure/crime with a campy tone; not a good fit for dark horror.\n- **The Three Musketeers (1993)** — Light action/adventure comedy; furthest from horror.\n\nOne note: your recorded ratings suggest you disliked **The Exorcist** and **The Haunting**, with horror averaging 1.5/5, despite describing yourself as a horror fan. If you’re specifically seeking a darker mood, choose **Batman (1989)**; if you want actual horror, none of these appear to fit."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 695,
+    "completion_tokens": 332,
+    "total_tokens": 1027,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 695,
+    "output_tokens": 332,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-07-11T16:09:53+0800",
+  "tested_model": "qwen3.5-plus",
+  "judge_model": "gpt-5.5",
+  "stage": "paused",
+  "tested_success_count": 310,
+  "judge_success_count": 0,
+  "target_count": 400,
+  "state": "paused_by_user",
+  "error": null
+}

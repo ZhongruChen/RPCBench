@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170730326729751718268d9d6CfTcV1Bc",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900633,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**13th Child Brewery** fits the venue criteria: it’s kid-friendly and open Saturdays from **12:00–22:00**. However, a 16-year-old cannot legally drink beer, so they would need a nonalcoholic option."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 901,
+    "completion_tokens": 130,
+    "total_tokens": 1031,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 901,
+    "output_tokens": 130,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

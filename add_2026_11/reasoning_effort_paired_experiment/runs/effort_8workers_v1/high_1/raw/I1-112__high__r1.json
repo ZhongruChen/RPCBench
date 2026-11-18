@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170739101931344148268d9d6Ekkte2er",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901151,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Your requirements conflict somewhat: **full table service** and **counter-service with no waitstaff interaction** are different service models.\n\nThe closest match tonight is **Mustard Greens Restaurant** in Philadelphia. It is currently open and offers:\n\n- Full table service\n- Takeout\n- Delivery and reservations\n- Chinese and dim sum cuisine\n- Moderate price range (2)\n\nHowever, the available information does **not confirm** that it offers immediate counter pickup without staff interaction. **The Little Lion** also offers table service and takeout but is currently closed."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1747,
+    "completion_tokens": 286,
+    "total_tokens": 2033,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1747,
+    "output_tokens": 286,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117071611204108458268d9d6dSKA6eNe",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899772,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "For **Thursday around 7:00 PM**, the listed Thursday hours are:\n\n- **Olive Garden** — Open **11:00 AM–8:00 PM**; table service and TV\n- **Chef Dan’s Southern Comfort** — Open **11:00 AM–8:00 PM**; table service and TV\n- **Yen Ching** — Open **4:00–10:00 PM**; table service and TV\n- **McAlister’s Deli** — Open **10:30 AM–7:00 PM**, but it does **not** offer table service\n\n**Best fit: Yen Ching**, since it offers table service and a TV and remains open well past 7:00 PM. I can’t actually place a reservation from the information or tools available here, and no table availability is provided, so I’m unable to book the table for two."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1018,
+    "completion_tokens": 707,
+    "total_tokens": 1725,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1018,
+    "output_tokens": 707,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

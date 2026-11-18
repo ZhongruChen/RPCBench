@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170706266266856528268d9d695TxuANl",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899187,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **TacStar 4-Shot Side Saddle** looks like a good match for your Mossberg 500:\n\n- **Compatibility:** Mossberg 500/590/600, **12 gauge**\n- **Capacity:** 4 shells\n- **Price:** $29.99\n- **Rating:** 4.5/5 from 399 ratings\n- **Weight:** 0.35 lb\n\nOne important discrepancy: although you saw it described as aluminum, the catalog details list its material as **plastic**. I’d verify the construction with the seller before ordering if an aluminum carrier is important to you.\n\nIt should complement your Hogue stock kit well, but confirm that your shotgun is the 12-gauge version and follow the manufacturer’s mounting instructions. Of the listed products, this is the only relevant shell-carrier option; the others aren’t shotgun accessories."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1585,
+    "completion_tokens": 538,
+    "total_tokens": 2123,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1585,
+    "output_tokens": 538,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

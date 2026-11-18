@@ -1,0 +1,181 @@
+{
+  "aggregated_at": "2026-05-22T01:14:10",
+  "overall_ok": true,
+  "expected_count_per_tested_model": 4623,
+  "judge_count_per_sample": 3,
+  "pre_aggregation_audit_passed": true,
+  "pre_aggregation_audit": {
+    "rows": [
+      {
+        "tested_model": "gpt-5.5",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "claude-sonnet-4-6",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "gemini-3.1-pro-preview",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "deepseek-v4-pro",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "deepseek-v4-flash",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-plus",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-397b-a17b",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-122b-a10b",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-35b-a3b",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "llama-3.1-8b-instruct",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      },
+      {
+        "tested_model": "llama-3.1-70b-instruct",
+        "input_count": 4623,
+        "input_count_ok": true,
+        "judge_presence_ok": true,
+        "invalid_single_judge_row_count": 0,
+        "reasoning_available_mismatch_count": 0
+      }
+    ],
+    "issue_count": 0
+  },
+  "output_validation": {
+    "rows": [
+      {
+        "tested_model": "gpt-5.5",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "claude-sonnet-4-6",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "gemini-3.1-pro-preview",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "deepseek-v4-pro",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "deepseek-v4-flash",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-plus",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-397b-a17b",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-122b-a10b",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "qwen3.5-35b-a3b",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "llama-3.1-8b-instruct",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      },
+      {
+        "tested_model": "llama-3.1-70b-instruct",
+        "aggregate_count": 4623,
+        "aggregate_count_ok": true,
+        "manual_review_count": 0
+      }
+    ],
+    "issue_count": 0,
+    "sample_level_aggregate_count": 50853,
+    "manual_review_required_count": 0,
+    "manual_review_output_ok": true,
+    "content_F_all_different_count": 3403,
+    "reasoning_F_all_different_count": 2625,
+    "manual_review_resolved_sample_count": 11,
+    "manual_review_resolved_content_count": 3403,
+    "manual_review_resolved_reasoning_count": 2625
+  },
+  "manual_resolution_applied": true,
+  "manual_resolution_policy": "For every sample listed in the prior manual_review_required.jsonl, set each disputed final F field to 1. Content and reasoning branches are resolved independently based on review_reason."
+}

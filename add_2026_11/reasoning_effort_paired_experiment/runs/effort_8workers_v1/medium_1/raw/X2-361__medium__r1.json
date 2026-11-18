@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170728344487091078268d9d6b7N0k4uC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900515,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Two good matches from the current options:\n\n1. **HydraPak Seeker 3L Collapsible Water Storage Reservoir — $30**\n   - Collapsible 3-liter capacity\n   - Lightweight: 87 g\n   - BPA- and PVC-free\n   - Includes a screw cap and nylon storage bag\n   - Average rating: **4.6/5**\n   \n   This is the best fit if your priority is compact water storage for backpacking.\n\n2. **TiTo Titanium Spork — $[price not listed]**\n   - Made from titanium to match your BRS titanium stove\n   - Only 18 g\n   - Compact and includes a cloth bag\n   - Average rating: **4.6/5**\n   \n   This is a useful lightweight addition to a titanium cooking setup.\n\nThe provided listing details do not confirm **current stock or overnight-delivery eligibility**, and those depend on your location. Check the product page with your delivery address before ordering."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2724,
+    "completion_tokens": 285,
+    "total_tokens": 3009,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2724,
+    "output_tokens": 285,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

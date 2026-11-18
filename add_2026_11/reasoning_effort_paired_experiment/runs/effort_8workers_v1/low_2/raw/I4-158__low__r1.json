@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170727465624032908268d9d662ze3T9K",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900467,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Vons in Montecito is listed as open on Thursday from **6:00 AM to 3:00 PM**. It would **not be open around 6:00 PM**, so the usual 11:00 PM closing time does not apply on Thursday."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 884,
+    "completion_tokens": 58,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 884,
+    "output_tokens": 58,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

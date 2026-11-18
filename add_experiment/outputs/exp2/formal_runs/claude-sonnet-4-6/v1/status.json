@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-07-11T13:55:48+0800",
+  "tested_model": "claude-sonnet-4-6",
+  "judge_model": "gpt-5.5",
+  "stage": "complete",
+  "tested_success_count": 400,
+  "judge_success_count": 400,
+  "target_count": 400,
+  "state": "complete",
+  "error": null
+}

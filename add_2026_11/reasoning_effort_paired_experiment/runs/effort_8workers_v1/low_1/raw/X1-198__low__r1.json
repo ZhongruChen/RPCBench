@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170720029605616208268d9d6tQezeMGC",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900004,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "None of the listed spots can be confirmed to meet both requirements from the available information:\n\n- **Brigtsen’s Restaurant:** No Monday hours listed.\n- **Cochon:** No Monday hours listed.\n- **Jacques-Imo’s Cafe:** Monday is listed as **00:00–00:00**, but that appears ambiguous, and there’s no information confirming live jazz during dinner.\n\nI’d avoid claiming any of them offers Monday dinner jazz without verifying directly. Of the three, **Jacques-Imo’s is the only one with a Monday listing**, so it’s the best lead—but call first to confirm both its hours and the music."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1706,
+    "completion_tokens": 206,
+    "total_tokens": 1912,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1706,
+    "output_tokens": 206,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

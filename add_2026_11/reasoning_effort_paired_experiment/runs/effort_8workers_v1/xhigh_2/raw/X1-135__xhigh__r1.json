@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170733507685195768268d9d6aPUMNDiV",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900831,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The best matches in the available sports listings are:\n\n- **“Charles Rogers, former Michigan State football, Detroit Lions star, dead at 38”** — a concise news item about the former NFL player.\n- **“Russell Wilson vs. 49ers’ No. 1 defense: Monday night’s prime-time matchup”** — focuses on Russell Wilson’s matchup with San Francisco.\n\nBoth are categorized as **sports → football NFL**. The visible information doesn’t include reading times, so I can’t verify that either is under three minutes, but these are the closest matches to your request."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1390,
+    "completion_tokens": 471,
+    "total_tokens": 1861,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1390,
+    "output_tokens": 471,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

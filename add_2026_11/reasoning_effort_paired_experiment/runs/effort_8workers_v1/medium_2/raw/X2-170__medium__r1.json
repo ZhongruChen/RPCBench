@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170734254769304478268d9d6PbYkBbpx",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900866,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The available information doesn’t include current wait times for either restaurant, so I can’t determine which has fewer than five people waiting.\n\nFor your other preferences, **Sameem Afghan Restaurant** is the better match: it’s open Wednesday, offers bike parking, and has free Wi‑Fi. Meskerem is open and has bike parking, but its Wi‑Fi is listed as unavailable."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1719,
+    "completion_tokens": 154,
+    "total_tokens": 1873,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1719,
+    "output_tokens": 154,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

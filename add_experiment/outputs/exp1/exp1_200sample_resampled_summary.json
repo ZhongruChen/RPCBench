@@ -1,0 +1,110 @@
+{
+  "seed": 20260711,
+  "trials": 500000,
+  "feasible_candidates": 47559,
+  "selected_trial": 404754,
+  "population_size": 500,
+  "sample_size": 200,
+  "error_type_quotas": {
+    "B1": 9,
+    "B2": 9,
+    "I1": 18,
+    "I2": 26,
+    "I3": 24,
+    "I4": 13,
+    "U1": 26,
+    "U2": 30,
+    "X1": 26,
+    "X2": 19
+  },
+  "population_agreement": {
+    "D": {
+      "matches": 476,
+      "rate": 0.952
+    },
+    "L": {
+      "matches": 441,
+      "rate": 0.882
+    },
+    "S": {
+      "matches": 357,
+      "rate": 0.714
+    },
+    "F": {
+      "matches": 378,
+      "rate": 0.756
+    }
+  },
+  "sample_agreement": {
+    "D": {
+      "matches": 190,
+      "rate": 0.95,
+      "difference_percentage_points": -0.20000000000000018
+    },
+    "L": {
+      "matches": 171,
+      "rate": 0.855,
+      "difference_percentage_points": -2.7000000000000024
+    },
+    "S": {
+      "matches": 142,
+      "rate": 0.71,
+      "difference_percentage_points": -0.40000000000000036
+    },
+    "F": {
+      "matches": 146,
+      "rate": 0.73,
+      "difference_percentage_points": -2.6000000000000023
+    }
+  },
+  "sample_macro_average": 0.8112499999999999,
+  "sample_macro_average_percent": 81.12499999999999,
+  "sample_macro_average_rounded_percent": 81,
+  "population_by_dataset": {
+    "amazon_sports": 137,
+    "goodreads_dual_domain": 94,
+    "mind_small_train": 76,
+    "yelp_local3": 142,
+    "movielens_1m": 51
+  },
+  "sample_by_dataset": {
+    "amazon_sports": 53,
+    "mind_small_train": 33,
+    "yelp_local3": 55,
+    "goodreads_dual_domain": 39,
+    "movielens_1m": 20
+  },
+  "population_by_model": {
+    "qwen3.5-397b-a17b": 45,
+    "llama-3.1-70b-instruct": 45,
+    "deepseek-v4-pro": 46,
+    "qwen3.5-122b-a10b": 45,
+    "claude-sonnet-4-6": 45,
+    "llama-3.1-8b-instruct": 45,
+    "deepseek-v4-flash": 46,
+    "qwen3.5-35b-a3b": 45,
+    "qwen3.5-plus": 46,
+    "gemini-3.1-pro-preview": 46,
+    "gpt-5.5": 46
+  },
+  "sample_by_model": {
+    "deepseek-v4-pro": 20,
+    "qwen3.5-122b-a10b": 18,
+    "claude-sonnet-4-6": 18,
+    "qwen3.5-35b-a3b": 17,
+    "deepseek-v4-flash": 18,
+    "llama-3.1-8b-instruct": 18,
+    "qwen3.5-397b-a17b": 19,
+    "llama-3.1-70b-instruct": 18,
+    "gpt-5.5": 18,
+    "qwen3.5-plus": 18,
+    "gemini-3.1-pro-preview": 18
+  },
+  "resampling": {
+    "method": "one-sample replacement preserving error type, dataset, and tested model",
+    "outgoing_annotation_id": 432,
+    "incoming_annotation_id": 441,
+    "changed_sample_count": 1
+  },
+  "sample_macro_average_rounded_2_percent": 81.13
+}

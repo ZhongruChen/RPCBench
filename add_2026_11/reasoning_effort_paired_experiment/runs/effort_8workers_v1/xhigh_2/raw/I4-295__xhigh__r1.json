@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170737072254670418268d9d6zi7MZznP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901028,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Sentinel Peak Brewing Company looks similar to Breeze Patio Bar and Grill in that it’s a Tucson bar/restaurant with American food and a **$ price range of 2**. However, the provided listing **doesn’t indicate whether it has outdoor seating**, so I can’t confirm that.\n\nAlso, the current hours shown omit Monday and mark it as **not open**, which conflicts with the information that it’s open Mondays. You may want to verify both the Monday hours and patio availability before going."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1520,
+    "completion_tokens": 308,
+    "total_tokens": 1828,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1520,
+    "output_tokens": 308,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

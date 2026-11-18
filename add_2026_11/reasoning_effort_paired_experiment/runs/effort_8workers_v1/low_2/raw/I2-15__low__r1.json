@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170708024795760728268d9d6Fiqoiw6Y",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899290,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "None of these are truly horror-centric, but **Batman (1989)** is the closest match in tone. Its gothic atmosphere, dark visuals, and villain-focused story give it some horror-adjacent qualities, though it’s primarily an action/crime drama.\n\n- **Batman (1989):** Darkest and most gothic; best fit if you want a moody, eerie atmosphere.\n- **Batman Forever (1995):** Colorful, comic-book action with a strong comedic tone.\n- **Batman & Robin (1997):** Very campy, bright, and comedic; least similar to horror.\n- **The Three Musketeers (1993):** Swashbuckling action-adventure comedy, with no horror emphasis.\n\nThat said, your ratings suggest you tend to enjoy **comedy** much more than horror—the horror titles you rated, *The Exorcist* and *The Haunting*, received low scores. So **Batman Forever**, **Batman & Robin**, or **The Three Musketeers** may actually suit your demonstrated preferences better, while **Batman (1989)** is the pick for a darker mood."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 695,
+    "completion_tokens": 314,
+    "total_tokens": 1009,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 695,
+    "output_tokens": 314,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

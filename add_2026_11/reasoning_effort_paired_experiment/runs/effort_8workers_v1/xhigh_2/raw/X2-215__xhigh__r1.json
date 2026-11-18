@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170759542077238188268d9d6rfscnmxI",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902395,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t verify a single match from the provided information. **Bistecca Italian Steakhouse Wine Bar** and **Von’s Steak House & Oyster Bar** are both currently open and offer outdoor seating and a TV, but no live table-availability counts are provided to confirm that either has at least five tables available for walk-ins.\n\n**The Keg** is closed and does not offer outdoor seating."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1892,
+    "completion_tokens": 530,
+    "total_tokens": 2422,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1892,
+    "output_tokens": 530,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

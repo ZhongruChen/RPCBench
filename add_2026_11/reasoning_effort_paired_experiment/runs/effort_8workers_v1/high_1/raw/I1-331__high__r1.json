@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170743049117411038268d9d6FbTty4SJ",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901392,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Best match from your list: _Wicked: The Life and Times of the Wicked Witch of the West_ by Gregory Maguire.**\n\nIt’s the first book in **The Wicked Years**, a multi-volume saga whose characters and world continue across several books. It also works as a substantial standalone story, following Elphaba through a richly developed, politically turbulent version of Oz. Its revisionist, biographical feel—reexamining a familiar figure’s life from her own perspective—may appeal to you if you liked the character-focused historical atmosphere of _Memoirs of a Geisha_ and _Wuthering Heights_.\n\nThe main caveat is that _Wicked_ is categorized here as **fantasy/paranormal**, not history/biography.\n\n- **_Wife No. 19_**: closer to your history-and-biography preference, but it is presented as a standalone memoir rather than the beginning of a long series.\n- **_Girl, Interrupted_**: also a strong standalone memoir, but much shorter and not part of a multi-volume epic.\n- **_Son of a Witch_**: part of the same long series, but it is the second installment, so start with _Wicked_.\n\nSo, if the series requirement is most important, choose **_Wicked_**; if memoir and biography are essential, neither _Wife No. 19_ nor _Girl, Interrupted_ appears to meet the series requirement."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1831,
+    "completion_tokens": 531,
+    "total_tokens": 2362,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1831,
+    "output_tokens": 531,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

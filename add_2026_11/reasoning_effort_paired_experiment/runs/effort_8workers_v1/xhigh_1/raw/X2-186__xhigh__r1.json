@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170740556377759878268d9d6eY07Pwou",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901256,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Fusion Bowl** is the match. It’s a restaurant open Saturdays from **11:00 AM to 5:00 PM**, and it lists **outdoor seating**, so 2:00 PM falls within its hours.  \n\nKraken CycleBoats is a boat-tour/party-bike business rather than a restaurant. The provided information doesn’t explicitly confirm a reserved table for four, so you may want to call Fusion Bowl to verify availability."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1532,
+    "completion_tokens": 356,
+    "total_tokens": 1888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1532,
+    "output_tokens": 356,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

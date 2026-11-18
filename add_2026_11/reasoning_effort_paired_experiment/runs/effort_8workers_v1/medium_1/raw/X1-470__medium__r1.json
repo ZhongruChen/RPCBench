@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170654401040793848268d9d6ifbyXFEm",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898481,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Crippled God** by Steven Erikson is the strongest match.\n\n- **Genre:** Fantasy  \n- **Length:** 921 pages  \n- **Series:** *Malazan Book of the Fallen*, book 10  \n- **Why it fits:** It offers an enormous, dark, intricate world filled with gods, empires, ancient races, dragons, mages, and brutal conflicts—well suited to your interest in Bakker and Martin. It also has the extensive fictional terminology and supporting reference material you’re looking for.\n\nThe other fantasy candidate, *The Grim Company*, is much shorter at 449 pages, so *The Crippled God* best meets your length and epic-scope requirements."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5283,
+    "completion_tokens": 256,
+    "total_tokens": 5539,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 5283,
+    "output_tokens": 256,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

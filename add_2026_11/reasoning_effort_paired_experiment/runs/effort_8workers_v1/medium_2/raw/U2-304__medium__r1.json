@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170800448124928678268d9d6tvxeVl6K",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902452,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Pat’s King of Steaks** is the best fit. It’s in Philadelphia, open 24/7, and offers both takeout and delivery—matching your usual preference for convenient takeout. Its cheesesteak and sandwich options also align well with your strong rating for John’s Roast Pork."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1880,
+    "completion_tokens": 152,
+    "total_tokens": 2032,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1880,
+    "output_tokens": 152,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

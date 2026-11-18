@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170714076513931058268d9d6BimxFER3",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794899648,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Harbor Bar & Grill** generally stays open later:\n\n- **Sunday–Wednesday:** Harbor until **2:00 AM**; NOLA Poboys until **midnight**\n- **Thursday:** Harbor until **2:00 AM**; NOLA until **1:00 AM**\n- **Friday–Saturday:** Both stay open until **3:00 AM**\n\nBoth offer **free WiFi**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1050,
+    "completion_tokens": 262,
+    "total_tokens": 1312,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1050,
+    "output_tokens": 262,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

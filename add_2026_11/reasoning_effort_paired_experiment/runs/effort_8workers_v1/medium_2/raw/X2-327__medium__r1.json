@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170729535620070368268d9d6tTeR4tuF",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900594,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The **King Koil Twin Air Mattress** looks like a good fit for your CORE 10-person tent: it’s a raised twin-size airbed measuring **76\" × 38\" × 20\"**, has a built-in pump, a plush top, and a **350 lb. weight limit**. Since it sleeps one person, you’d need several for a large group.\n\nThe **Allen Sports Premier Hitch-Mounted 5-Bike Carrier (S555)** is also well suited to transporting five bikes. It weighs **30.6 lb**, measures **32\" × 14\" × 4\"**, and mounts to a vehicle hitch. Before buying, verify that your vehicle has a compatible hitch and that the bikes fit the carrier’s tie-down system.\n\nI **can’t confirm that the Allen rack is currently in stock for pickup today at your local REI** because no store location or live inventory information is provided. Check the product page with your selected REI store—or contact the store directly—to confirm same-day pickup availability."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2624,
+    "completion_tokens": 284,
+    "total_tokens": 2908,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 2624,
+    "output_tokens": 284,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

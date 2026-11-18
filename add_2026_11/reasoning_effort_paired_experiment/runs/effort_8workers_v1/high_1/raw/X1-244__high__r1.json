@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170736574457938298268d9d6wyUrtDnT",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901027,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t confirm a fully matching option from the provided data. **Savas** is the only candidate that is:\n\n- In Philadelphia\n- Currently open\n- A restaurant\n- Offers outdoor seating\n- Price range 2, like Kaufman’s\n\nHowever, its **carbon-neutral certification isn’t listed**, so I can’t verify that requirement."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1325,
+    "completion_tokens": 216,
+    "total_tokens": 1541,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1325,
+    "output_tokens": 216,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170813124070262728268d9d6Yp8ZPwiY",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794903193,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**PokeCeviche** is the better choice for a 7:00 PM Friday dinner. Its listed Friday hours are **11:00 AM–1:00 AM**, and it offers both **kid-friendly dining and outdoor seating**.\n\nAlthough Pickles & Swiss is kid-friendly with outdoor seating, its listed Friday hours are **11:00 AM–6:00 PM**, so it would be closed by 7:00 PM."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1646,
+    "completion_tokens": 301,
+    "total_tokens": 1947,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1646,
+    "output_tokens": 301,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

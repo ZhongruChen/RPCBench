@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170726536044270558268d9d61ay7q6Eo",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900421,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Backbeat (1993)** is the best choice. It’s a multi-genre **Drama/Musical**, aligning better with your strong ratings for musical and other multi-genre films, while avoiding the single-genre drama pattern seen in your disliked examples."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 654,
+    "completion_tokens": 113,
+    "total_tokens": 767,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 654,
+    "output_tokens": 113,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

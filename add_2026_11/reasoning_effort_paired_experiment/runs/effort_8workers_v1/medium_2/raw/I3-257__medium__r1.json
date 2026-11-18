@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170756173535534028268d9d6TYiKVaU2",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794902194,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Yes— the **TEKTRO 319AC RH** is labeled **RH**, meaning **right-hand**, not left-hand. It’s a **BMX short-pull brake lever**, so it should be appropriate for a standard BMX-style short-pull brake setup, such as the Tektro 984 sidepull.\n\nBefore buying, verify:\n\n- You need the **right-side** lever; choose an LH version if you want the left side.\n- Your brake uses **short-pull road/BMX cable pull**, not long-pull MTB/V-brake pull.\n- The lever’s clamp fits your Wald handlebar diameter.\n\nAt about **$10.05**, it appears to be a well-reviewed matching option, with a **4.5/5 average from 411 ratings**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1347,
+    "completion_tokens": 265,
+    "total_tokens": 1612,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1347,
+    "output_tokens": 265,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

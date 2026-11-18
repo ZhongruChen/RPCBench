@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170731361332025608268d9d67gNek73E",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900697,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Crafty Soul** in Philadelphia is the best match: it’s a **soul food** restaurant, is marked **open now**, and offers **delivery**.\n\nOne caveat: the listed hours show Tuesday–Sunday but omit Monday, so I’d verify availability in the delivery app before ordering at 2:30 PM. Delaney’s Soul Food is also a match by cuisine, but it’s listed as **not offering delivery** and has no Monday hours shown."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1414,
+    "completion_tokens": 321,
+    "total_tokens": 1735,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1414,
+    "output_tokens": 321,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

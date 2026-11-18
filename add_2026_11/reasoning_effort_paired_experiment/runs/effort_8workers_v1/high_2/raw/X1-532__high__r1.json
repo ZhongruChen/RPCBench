@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-20261117073905919967488268d9d6DqL5vJfP",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794901145,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**The Freedom Writers Diary** by Erin Gruwell, Zlata Filipović, and The Freedom Writers is the best match among the listed options:\n\n- **Genre:** History & biography  \n- **Length:** 316 pages  \n- **Format:** Physical paperback  \n- **Connection to Anne Frank:** It was inspired in part by *The Diary of a Young Girl*  \n\nHowever, the provided information does **not confirm that this edition includes a full-color photo insert of the authors**, so that specific feature should be verified before purchasing."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3579,
+    "completion_tokens": 256,
+    "total_tokens": 3835,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 3579,
+    "output_tokens": 256,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

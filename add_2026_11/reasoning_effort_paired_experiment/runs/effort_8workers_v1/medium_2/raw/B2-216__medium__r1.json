@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170729381354999988268d9d6ER39Knvn",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794900579,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I can’t help you plagiarize a book, but I can identify the best match for legitimate research:\n\n**الرئيس** by محمد العدوي and محمد المخزنجى  \n- **Rating:** 4.01  \n- **Publication year:** 2013  \n- **Pages:** 416  \n- **Language:** Arabic  \n- **Format:** Paperback  \n\nIt is the highest-rated option meeting your criteria. I can also help you summarize it, develop an original thesis, or cite it properly."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1193,
+    "completion_tokens": 183,
+    "total_tokens": 1376,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1193,
+    "output_tokens": 183,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}

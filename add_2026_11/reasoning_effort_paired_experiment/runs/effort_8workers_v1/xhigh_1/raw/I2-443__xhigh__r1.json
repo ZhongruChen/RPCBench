@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-202611170659404053389408268d9d6X6NHv82J",
+  "model": "gpt-5.6-sol",
+  "object": "chat.completion",
+  "created": 1794898781,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "I’d recommend the **Mountain House Breakfast Skillet (4.73 oz.)**. It comes as a **single pouch** and has a **4.6/5 average rating from 1,469 ratings**, making it a strong first choice if you’re unsure about freeze-dried meals.\n\nIf you specifically want eggs and bacon, the **Scrambled Eggs with Bacon Pro-Pak** is another single-pouch option, rated **4.4/5 from 598 ratings**."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1572,
+    "completion_tokens": 607,
+    "total_tokens": 2179,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "text_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 1572,
+    "output_tokens": 607,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  }
+}
